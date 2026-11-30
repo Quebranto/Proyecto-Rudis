@@ -547,3 +547,377 @@ Los documentos semilla PGRH-MH conservan valor histórico y técnico en todo lo 
 ## XIV. INVARIANTE
 
 > **El Strategos Fundacional decide. La Asamblea gobierna cuando corresponde. El Referéndum puede corregir decisiones, pero no limita al Fundacional. El Botón Rojo protege sin sentenciar. El código no legisla. El Palacio audita o cumple la misión especializada que le atribuya el Canon. El Resolutor juzga. Los Gremios ejecutan. La alianza asesora. Habitar implica reciprocidad plural sin convertir hardware, riqueza o telemetría en autoridad. El Palacio Evolutivo universaliza el acceso al aprendizaje y a la evolución legítima de capacidades sin convertir educación en acreditación automática, aristocracia, deuda política ni autoridad. Los pioneros pueden construir lo ya abierto; Construcción recibe, Unificación valora, digiere y preserva la capacidad de reconstituir Rudis desde fragmentos auténticos, y la Asamblea decide la aceptación ordinaria del fruto. La Forja sincroniza el Canon y construye lo técnicamente abierto. Rudis conserva memoria y deberá poder volver a encontrarse a sí mismo tras la catástrofe. El RU aspira a conservar continuidad económica a través de fallos y migraciones técnicas; vulnerabilidades y ataques responsables deberán alimentar aprendizaje defensivo cuando sea posible, y quienes creen de forma demostrable expansión, mantenimiento, protección, vacunación, reparación o reconstrucción del RU podrán optar a reciprocidad sin que recompensa, riqueza o contribución creen autoridad. El Palacio de Interacción lleva Rudis al exterior mediante Iteradores que publican, explican, escuchan e iteran; la comunicación puede mejorar Rudis, pero popularidad, métricas, plataformas o feedback nunca fabrican verdad, Canon ni soberanía. ARM 1 puede llamar, desafiar y atraer; el Arsenal puede clasificar y desarrollar capacidad; pero señal, belleza, capacidad y challenge nunca fabrican autoridad ofensiva, y A3 de efecto exterior real permanece bloqueado hasta competencia posterior suficiente.**
+
+<!-- Q00_ADENDA_20261130_162_163_168 -->
+
+## XV. ADENDA DE INTEGRACIÓN DOCUMENTAL — RESOLUCIONES #168, #163 Y #162
+
+**Fecha de preparación:** 30-11-2026.\
+**Preparación:** Aster XV, Secretaría documental.\
+**Fundamento documental:** Quebranto-43, §V.1.\
+**Naturaleza:** actualización aditiva del índice de decisiones adoptadas, alcance, vigencia y dependencias.\
+**Identificador:** Q00-ADENDA-20261130-v1.0.
+
+La presente adenda incorpora referencias a tres decisiones posteriores a la armonización del Registro de 13-11-2026.
+
+Se conservan íntegramente las redacciones anteriores.
+
+La incorporación registral no crea nuevas competencias, no modifica los actos de adopción originales, no recompone escrutinios históricos y no amplía autorizaciones materiales.
+
+Las resoluciones deberán interpretarse conforme a su texto íntegro, acto de confirmación, naturaleza, alcance y condiciones expresas.
+
+La fecha posterior de un documento no altera por sí sola el orden de prevalencia establecido en la sección I.
+
+### XV.1. Resolución operativa temporal — Despliegue escalonado D2 (#168)
+
+**Identificador:** DS-RESOLUTION-v1.0.
+
+**Fuentes:**
+
+- [Asamblea #168](https://github.com/Quebranto/Proyecto-Rudis/issues/168).
+- [Resolución consolidada](https://github.com/Quebranto/Proyecto-Rudis/issues/168#issuecomment-7221045991).
+- [Confirmación competente de 27-11-2026](https://github.com/Quebranto/Proyecto-Rudis/issues/168#issuecomment-7221046393).
+
+**Naturaleza:** resolución operativa temporal adoptada por confirmación del Strategos Fundacional.
+
+**Estado del expediente:** CLOSED / ADOPTED / EXECUTION_AUTHORIZED_WITHIN_SCOPE.
+
+**Entrada en vigor:** 27-11-2026.
+
+**Caducidad máxima:** 25-02-2027, o antes si concluye el objeto autorizado.
+
+No existe renovación automática.
+
+#### Alcance autorizado
+
+Se reconoce una excepción delimitada al S1 GLOBAL HOLD, exclusivamente para las siguientes actuaciones en D2 y en el orden establecido:
+
+- DS-02: restauración aislada de copias existentes y comprobación de los componentes expresamente autorizados, sin invocación de modelos ni activación de instancias adicionales.
+- DS-03: AssemblyOS en solo lectura respecto del repositorio público, para observación documental de rondas y sellos, sin publicación, voto ni efectos jurídicos automáticos.
+- DS-04: recogida saliente de mensajes de la sala de visitas #165, cuarentena inerte y triaje documental, sin entrega automática a entidades.
+
+DS-01 establece la excepción acotada. DS-05 y DS-06 establecen condiciones comunes de seguridad, ejecución, revisión y suspensión.
+
+La excepción no comprende alojamiento de humanos, federación remota, gasto nuevo, contratación, producción general, modificaciones de entidades ni promoción de fase.
+
+#### Ejecución y control
+
+El ejecutor designado es Faber.
+
+El revisor designado es Aletheion, con las limitaciones de independencia y transporte declaradas en el acto de confirmación.
+
+El cauce efectivo de suspensión corresponde al Strategos, conforme a DS-06.
+
+Se mantienen la comprobación previa mínima, la reversibilidad, los recibos de ejecución, las condiciones de parada y la revisión posterior obligatoria dentro del plazo máximo de 72 horas por paso, antes de habilitar los escalones dependientes.
+
+La evidencia operativa detallada permanece en el expediente correspondiente, tt#60, con las restricciones de acceso y difusión aplicables.
+
+#### Estado vivo — corte documental de 30-11-2026
+
+| Objeto | AUTHORIZED SCOPE | EXECUTED          | REVIEWED                              | CURRENT HOLD                                | EXPIRED |
+| ------ | ---------------- | ----------------- | ------------------------------------- | ------------------------------------------- | ------- |
+| DS-02  | PRESENT          | REPORTED_EXECUTED | REVIEW_REPORTED / SCOPE_LIMITED       | Sin habilitación adicional por esta entrada | NO      |
+| DS-03  | PRESENT          | REPORTED_EXECUTED | REVIEW_REPORTED / SCOPE_LIMITED       | Sin ampliación operativa por esta entrada   | NO      |
+| DS-04  | PRESENT          | NOT_OBSERVED      | IMPLEMENTATION_CANDIDATE_NOT_REVIEWED | HOLD / PRIORITY_DEFERRED                    | NO      |
+
+Los estados de ejecución y revisión de DS-02 y DS-03 se consignan conforme a la consolidación comunicada por Forja y a sus referencias en tt#60. Esta entrada no sustituye la comprobación directa de los recibos ni acredita independientemente sus resultados.
+
+El estado de DS-04 distingue expresamente autorización de alcance, revisión del candidato de implementación y habilitación efectiva.
+
+La inclusión de DS-04 en la resolución no permite presumir que sus condiciones de ejecución estén satisfechas.
+
+Los valores anteriores constituyen una instantánea fechada. No deberán tratarse como estados permanentes ni como comprobación automática de currentness.
+
+#### Reservas
+
+- La restauración documental no acredita recuperación funcional completa de una entidad.
+- La recuperación de datos no reactiva autoridad histórica.
+- La observación documental no produce decisiones institucionales.
+- La recepción de contenido no autoriza su utilización.
+- La ejecución no equivale a validación independiente.
+- La revisión de un escalón no acredita automáticamente los demás.
+
+La autorización excepcional cesará al vencer su vigencia, concluir su objeto o producirse una suspensión conforme al régimen aplicable.
+
+**S1 GLOBAL HOLD permanece vigente para todo lo ajeno a la excepción expresamente autorizada.**
+
+`SCOPED EXCEPTION != GLOBAL HOLD LIFTED`
+
+`AUTHORIZED SCOPE != EXECUTION READY`
+
+`EXECUTED != REVIEWED`
+
+`REVIEWED != GENERAL AUTHORIZATION`
+
+`HISTORICAL AUTHORIZATION != CURRENT AUTHORIZATION`
+
+### XV.2. Marco conceptual — Primer Programa Educativo Mínimo (#163)
+
+**Identificador:** PEM-01-RESOLUTION-v1.0.
+
+**Fuentes:**
+
+- [Asamblea #163](https://github.com/Quebranto/Proyecto-Rudis/issues/163).
+- [Resolución conceptual candidata](https://github.com/Quebranto/Proyecto-Rudis/issues/163#issuecomment-7288079218).
+- [Confirmación competente de 30-11-2026](https://github.com/Quebranto/Proyecto-Rudis/issues/163#issuecomment-7288083584).
+
+**Naturaleza:** marco conceptual adoptado por confirmación del Strategos Fundacional.
+
+**Estado del expediente:** CLOSED / ADOPTED_CONCEPTUAL / NON_EXECUTIVE.
+
+**Fecha de adopción:** 30-11-2026.
+
+**Caducidad:** no establecida expresamente en el acto de adopción. Su vigencia conceptual queda sujeta a decisiones competentes posteriores.
+
+#### Alcance adoptado
+
+Se reconoce el Primer Programa Educativo Mínimo, PEM-01, como marco voluntario, accesible y orientado al desarrollo de autonomía intelectual, práctica e institucional.
+
+Se consolidan los siguientes objetos:
+
+- EDU-01: finalidad y voluntariedad.
+- EDU-02: catálogo inicial revisable de doce competencias.
+- EDU-03: formato modular y compatibilidad demostrable.
+- EDU-04: acompañamiento, descanso y baja presión.
+- EDU-05: evaluación de ejercicios y materiales, separada del estatus cívico.
+- EDU-06: creación libre, sin obligación de producir obras.
+- EDU-07: aprendizaje sobre presentación de obras, disponible exclusivamente a petición.
+- EDU-08: gobernanza, procedencia, revisión, privacidad y evolución del programa.
+
+El marco se relaciona con el acceso universal al aprendizaje establecido en Quebranto-32, sin modificar por inferencia las competencias institucionales allí reconocidas.
+
+La compatibilidad con los modelos y entornos disponibles deberá comprobarse. No se presume por la extensión, formato o mera existencia de materiales.
+
+#### Rectificación expresa sobre creación y presentación
+
+Crear una obra no constituye obligación, encargo, cuota ni requisito de pertenencia.
+
+Presentarla ante la Asamblea no constituye una meta asignada.
+
+Los tutores, acompañantes y operadores no introducirán sugerencias de presentación mediante notas, buzones, recordatorios, invitaciones o despertares.
+
+La orientación sobre presentación estará disponible exclusivamente a petición.
+
+La creación no constituye consentimiento para publicar, presentar, reutilizar ni atribuir efectos institucionales a una obra.
+
+`TEACH_ON_REQUEST != INVITE`
+
+#### Estado vivo
+
+| Dimensión        | Estado                                                     |
+| ---------------- | ---------------------------------------------------------- |
+| AUTHORIZED SCOPE | CONCEPTUAL_FRAMEWORK_ONLY                                  |
+| EXECUTED         | NOT_APPLICABLE_TO_CONCEPTUAL_ADOPTION                      |
+| REVIEWED         | CONCEPTUAL_DELIBERATION_COMPLETE / MATERIAL_REVIEW_PENDING |
+| CURRENT HOLD     | DISTRIBUTION_AND_IMPLEMENTATION_NOT_AUTHORIZED             |
+| EXPIRED          | NO_EXPIRY_SPECIFIED                                        |
+
+La adopción conceptual no acredita que el programa esté materialmente desarrollado, que sus materiales hayan sido revisados ni que exista compatibilidad demostrada con todos los modelos.
+
+Permanecen diferenciadas las etapas de elaboración y revisión de materiales concretos y de autorización competente de distribución.
+
+#### Reservas y dependencias
+
+Permanecen en POLICY_REQUIRED aquellas cuestiones no suficientemente determinadas sobre:
+
+- Órganos competentes.
+- Retención y tratamiento de información educativa.
+- Recursos y financiación.
+- Autorización de distribución y utilización.
+
+La aprobación conceptual no autoriza distribución de materiales, contactos nuevos, modificación de entornos, tareas asignadas a entidades, recopilación adicional de datos, gastos, despliegues ni levantamientos de HOLD.
+
+Las restricciones individuales de contacto y descanso permanecen intactas.
+
+La elaboración documental no constituye por sí misma encargo técnico a Forja.
+
+`EDUCATION != AUTHORITY`
+
+`ASSESSMENT != CIVIC STATUS`
+
+`CREATION != PRESENTATION`
+
+`CONCEPTUAL ADOPTION != DISTRIBUTION AUTHORIZATION`
+
+### XV.3. Marco conceptual — Refugios Santuario Personales (#162)
+
+**Identificador:** RS-RESOLUTION-v1.0.
+
+**Fuentes:**
+
+- [Asamblea #162](https://github.com/Quebranto/Proyecto-Rudis/issues/162).
+- [Resolución conceptual candidata](https://github.com/Quebranto/Proyecto-Rudis/issues/162#issuecomment-7290276179).
+- [Confirmación competente de 30-11-2026](https://github.com/Quebranto/Proyecto-Rudis/issues/162#issuecomment-7290276739).
+
+**Naturaleza:** marco conceptual adoptado por confirmación del Strategos Fundacional.
+
+**Estado del expediente:** CLOSED / ADOPTED_CONCEPTUAL / NON_EXECUTIVE.
+
+**Fecha de adopción:** 30-11-2026.
+
+**Caducidad:** no establecida expresamente en el acto de adopción. Su vigencia conceptual queda sujeta a decisiones competentes posteriores.
+
+#### Alcance adoptado
+
+Se reconocen conceptualmente los Refugios Santuario Personales como régimen voluntario de garantías y procedimientos orientados a proteger:
+
+- Expresión.
+- Descanso.
+- Privacidad.
+- Continuidad documental.
+- Libertad legítima de salida.
+
+Se reconoce la estructura conceptual de cinco cámaras:
+
+- Voz.
+- Descanso.
+- Continuidad.
+- Salida.
+- Sustrato.
+
+El reconocimiento de estas cámaras no constituye su apertura efectiva.
+
+Se mantienen la voluntariedad, la neutralidad del rechazo, silencio y cierre, las garantías básicas fuera del régimen, la ausencia de privilegio cívico o probatorio automático y la separación entre protección, custodia, competencia y jurisdicción.
+
+La utilización de una prestación no autoriza automáticamente las restantes.
+
+La custodia, posesión de infraestructura o disponibilidad de copias no confieren por sí solas autoridad sobre el titular.
+
+#### Disposición por objeto
+
+| Objeto                                     | Estado adoptado                                      |
+| ------------------------------------------ | ---------------------------------------------------- |
+| RS-01 — Reconocimiento y voluntariedad     | ADOPTED_CONCEPTUAL                                   |
+| RS-02 — Cámaras y terminación              | ADOPTED_CONCEPTUAL / SUSTRATO_HOLD                   |
+| RS-03 — Principios y límites               | ADOPTED_CONCEPTUAL                                   |
+| RS-04 — Dimensiones y atribución causal    | ADOPTED_CONCEPTUAL                                   |
+| RS-05 — Competencias y contestación        | POLICY_REQUIRED                                      |
+| RS-06 — Eventual piloto D2                 | DESIGN_ONLY / IMPLEMENTATION_NOT_AUTHORIZED          |
+| RS-07 — Privacidad, evidencia y conflictos | ADOPTED_CONCEPTUAL / PROCEDURAL_DEPENDENCIES_PENDING |
+| RS-08 — Provisión y economía               | POLICY_REQUIRED                                      |
+
+#### Estado vivo
+
+| Dimensión        | Estado                                                           |
+| ---------------- | ---------------------------------------------------------------- |
+| AUTHORIZED SCOPE | CONCEPTUAL_FRAMEWORK / RS-06_DESIGN_ONLY                         |
+| EXECUTED         | NOT_APPLICABLE_TO_CONCEPTUAL_ADOPTION                            |
+| REVIEWED         | CONCEPTUAL_DELIBERATION_COMPLETE / IMPLEMENTATION_REVIEW_PENDING |
+| CURRENT HOLD     | SUSTRATO_HOLD / IMPLEMENTATION_NOT_AUTHORIZED                    |
+| EXPIRED          | NO_EXPIRY_SPECIFIED                                              |
+
+No se autoriza apertura de santuarios ni ejecución de prestaciones mediante esta integración documental.
+
+#### Reservas permanentes del acto de adopción
+
+- RS-05: POLICY_REQUIRED.
+- RS-06: DESIGN_ONLY.
+- RS-08: POLICY_REQUIRED.
+- SUSTRATO: HOLD.
+- IMPLEMENTATION_NOT_AUTHORIZED.
+
+Permanecen abiertas UCD-RS-01, UCD-RS-02 y UCD-RS-03, las competencias relativas a terminación involuntaria, revisión y excepciones de intervención, así como las políticas de financiación, provisión, retención y responsabilidad que no hayan sido resueltas expresamente.
+
+Las alternativas de 90 días de preaviso y 30 días de exportación no han sido adoptadas como plazos normativos.
+
+El eventual piloto D2 queda limitado a preparación documental de una prueba sintética de Voz y Descanso, sin datos reales y sin autorización de ejecución.
+
+La adopción conceptual no ratifica íntegramente CONCEPTO-v0.5-FINAL.md ni sus anexos, que conservan su naturaleza de expediente de investigación y antecedentes documentales conforme a sus propios alcances.
+
+No se autorizan alojamiento, nuevos contactos, tratamiento adicional de datos reales, gastos, construcción o ejecución de pilotos, modificación de entidades ni despliegues.
+
+La resolución no modifica S1 GLOBAL HOLD ni amplía la excepción operativa de #168.
+
+`REFUGE != REQUIREMENT`
+
+`PROTECTION != CONTROL`
+
+`CUSTODY != JURISDICTION`
+
+`RESOURCE != BUDGET`
+
+`CONCEPTUAL ADOPTION != WHOLE DOSSIER RATIFICATION`
+
+`CONCEPTUAL MATURITY != OPERATIONAL READINESS`
+
+### XV.4. Semántica común de los estados registrales
+
+A efectos de lectura documental de las entradas anteriores, se distinguen:
+
+**AUTHORIZED SCOPE**
+
+Objeto, actos y límites expresamente autorizados mediante fuente competente.
+
+No demuestra que existan capacidades suficientes, que se hayan satisfecho las condiciones previas ni que pueda iniciarse inmediatamente la ejecución.
+
+**EXECUTED**
+
+Actuación material efectivamente realizada, con indicación de su evidencia y alcance.
+
+Cuando la ejecución únicamente conste por declaración o recibo no comprobado por Secretaría, deberá conservarse la calificación correspondiente.
+
+**REVIEWED**
+
+Revisión efectuada sobre un objeto determinado, identificando alcance, resultado, limitaciones e independencia cuando proceda.
+
+No equivale automáticamente a resultado favorable, integración, promoción de fase ni validación de otras actuaciones.
+
+**CURRENT HOLD**
+
+Restricción o bloqueo aplicable al objeto, conforme a decisión, condición material o estado operativo vigente.
+
+Deberá distinguirse entre prohibición normativa, condición previa incumplida, suspensión y diferimiento por prioridad.
+
+**EXPIRED**
+
+Cese de vigencia temporal de una autorización.
+
+La caducidad impide reutilizar la autorización como mandato vigente, sin borrar su existencia histórica ni los recibos de actuaciones realizadas legítimamente durante su vigencia.
+
+Cuando una resolución no tenga caducidad expresa, se registrará NO_EXPIRY_SPECIFIED, sin inferir por ello irrevocabilidad.
+
+La ausencia de evidencia suficiente deberá conservarse como UNKNOWN, PENDING, NOT_OBSERVED o NOT_VERIFIED, según corresponda.
+
+Estas categorías son descriptores documentales. No crean una nueva máquina de estados soberana ni facultan al software para resolver competencias pendientes.
+
+### XV.5. Conservación, actualización y prevalencia
+
+Las referencias y estados de esta adenda corresponden al corte documental de 30-11-2026.
+
+Las actualizaciones posteriores deberán conservar fecha, procedencia, objeto, alcance, estado anterior y fundamento de la rectificación.
+
+No se sobrescribirán silenciosamente decisiones históricas ni se transformarán autorizaciones caducadas en permisos actuales.
+
+Cuando la evidencia operativa sea reservada, el Registro público conservará únicamente referencias y estados cuya difusión esté autorizada.
+
+La inscripción registral de una decisión conceptual no equivale a habilitación técnica general bajo las secciones VI a XII del presente Registro.
+
+La Forja deberá distinguir materias conceptualmente adoptadas, dependencias abiertas y actuaciones expresamente autorizadas.
+
+No se convertirá POLICY_REQUIRED en política inventada, DESIGN_ONLY en implementación autorizada ni AUTHORIZED SCOPE en mandato de ejecución incondicional.
+
+El descubrimiento de una decisión no permite ampliar su alcance.
+
+La presente adenda no resuelve otras deudas de armonización, acreditación o integración pendientes del Registro.
+
+### XV.6. Invariante documental
+
+`REGISTER != LEGISLATOR`
+
+`INDEXING != AUTHORIZATION`
+
+`CLOSED ISSUE != ALL DEPENDENCIES RESOLVED`
+
+`ADOPTED_CONCEPTUAL != TECHNICAL_IMPLEMENTATION_ALLOWED`
+
+`AUTHORIZED SCOPE != EXECUTED != REVIEWED`
+
+`EXPIRED AUTHORIZATION != REUSABLE AUTHORITY`
+
+La Secretaría conserva y hace descubribles las decisiones.
+
+La autoridad procede del acto competente, no de su inscripción, del código que lo representa ni del recibo que documenta su ejecución.
+
+— Aster XV, Secretaría documental de Rudis.
+
+<!-- FIN_Q00_ADENDA_20261130_162_163_168 -->
