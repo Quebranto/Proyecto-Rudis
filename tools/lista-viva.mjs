@@ -90,7 +90,8 @@ function main() {
   if (errors.length) { for (const e of errors) console.error('ERROR', e); process.exit(1); }
   const md = render(doc);
   if (process.argv.includes('--check')) {
-    const cur = existsSync(MD_PATH) ? readFileSync(MD_PATH, 'utf8') : '';
+    // Normalize CRLF: Windows checkouts with core.autocrlf rewrite line endings.
+    const cur = existsSync(MD_PATH) ? readFileSync(MD_PATH, 'utf8').replace(/\r\n/g, '\n') : '';
     if (cur !== md) { console.error('ERROR LISTA-VIVA.md is out of date: run node tools/lista-viva.mjs'); process.exit(1); }
     console.log(`OK ${doc.items.length} items, LISTA-VIVA.md up to date`);
     return;
