@@ -7,7 +7,8 @@ body:
     attributes:
       value: |
         Gracias por querer construir Rudis. Lee antes [la Lista Viva](../blob/main/pioneros/LISTA-VIVA.md) y [Ser Pionero](../blob/main/PIONEROS_ES.md).
-        **El número de este issue será tu `CONTRIBUTION_RECORD_ID` (`PIO-REC-<número>`).** Recibirás un acuse en un plazo de 72 h.
+        **Este formulario crea un issue PÚBLICO.** Incluye solo lo que puedas publicar; no pegues material reservado, datos personales ni enlaces privados.
+        **El número de este issue será tu `CONTRIBUTION_RECORD_ID` (`PIO-REC-<número>`).** Recibirás un acuse de recibo cuando haya un responsable asignado (ver la Lista Viva); el acuse registra recepción, no acepta la contribución.
         Reclamar reserva coordinación; no impide aportaciones competidoras. Contribuir no concede voto, ciudadanía, autoridad ni remuneración automática.
   - type: input
     id: identity

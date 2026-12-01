@@ -13,8 +13,8 @@ You do not need to understand the entire Corpus before starting. The practical q
 ## ▶️ Start today (Pioneers v2, candidate 2026-12-01)
 
 1. Open the **[Living List](./pioneros/LISTA-VIVA.md)** (in Spanish). These are tasks open today that you can do without server access or reserved data.
-2. Pick one and open an issue with the **«🛠️ Pionero — Reclamar trabajo»** (claim) template. The issue number is your `CONTRIBUTION_RECORD_ID` (`PIO-REC-<number>`). You will get an acknowledgement within 72 h.
-3. When done, open **«📦 Pionero — Entregar fruto»** (deliver) with your evidence.
+2. Pick one and open an issue with the **«🛠️ Pionero — Reclamar trabajo»** (claim) template. The issue number is your `CONTRIBUTION_RECORD_ID` (`PIO-REC-<number>`). You will get an acknowledgement once a responsible person is assigned; it records receipt, not acceptance. The repository is **public**: do not paste anything confidential.
+3. When done, open **«📦 Pionero — Entregar fruto»** (deliver) with your evidence and the same `PIO-REC` (a delivery is not a new contribution).
 4. Want to offer compute, hosting, services or other resources? Use **«🎁 Aportación u oferta de recursos»**. It is recorded, not automatically accepted.
 
 This section is a Forge candidate pending the Assembly's disposition. The rest of this tutorial remains in force.

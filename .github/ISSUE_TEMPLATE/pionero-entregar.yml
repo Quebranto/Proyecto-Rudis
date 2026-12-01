@@ -6,13 +6,20 @@ body:
   - type: markdown
     attributes:
       value: |
-        Indica el número de tu issue de reclamación (`PIO-REC-<número>`). Si no reclamaste antes, este issue sirve como registro: su número será tu `CONTRIBUTION_RECORD_ID`.
+        **Este formulario crea un issue PÚBLICO.** Incluye solo material que puedas publicar. Si tu aportación necesita revisión reservada, no pegues contenido ni enlaces privados aquí: elige abajo «Necesito un cauce reservado» y se te propondrá uno.
+        Si reclamaste antes, indica tu `PIO-REC-<número>`: esta entrega no crea una aportación nueva. Si no reclamaste, el número de este issue será tu `PIO-REC`.
         Cadena: registro → revisión técnica por alguien distinto del autor → digestión → recomendación → Asamblea → disposición (`ACCEPT / ACCEPT_PARTIAL / RETURN_FOR_REWORK / REQUEST_REDIGESTION / HOLD / REJECT`). Rechazar el fruto no borra tu autoría.
   - type: input
     id: record
     attributes:
-      label: CONTRIBUTION_RECORD_ID y trabajo
-      placeholder: PIO-REC-170 · PIO-002
+      label: PIO-REC de tu reclamación (si la hubo)
+      placeholder: PIO-REC-170
+    validations: { required: false }
+  - type: input
+    id: project
+    attributes:
+      label: Trabajo de la Lista Viva (PIO-NNN)
+      placeholder: PIO-002
     validations: { required: true }
   - type: textarea
     id: artifacts
@@ -54,6 +61,5 @@ body:
       label: Difusión
       options:
         - Autorizo publicar este fruto íntegro
-        - Autorizo publicar solo partes (las indico abajo)
-        - No autorizo publicar; solo revisión interna
+        - Necesito un cauce reservado (no he adjuntado nada reservado aquí)
     validations: { required: true }

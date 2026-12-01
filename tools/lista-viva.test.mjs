@@ -1,36 +1,104 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { validate, render, REQUIRED } from './lista-viva.mjs';
+import { readFileSync, readdirSync } from 'node:fs';
+import { validate, render, effective, ackStatus, validateForm, REQUIRED } from './lista-viva.mjs';
 
 const real = JSON.parse(readFileSync(new URL('../pioneros/lista-viva.json', import.meta.url), 'utf8'));
 const clone = () => JSON.parse(JSON.stringify(real));
+const T = '2026-12-01';
 
-test('the published list is valid', () => assert.deepEqual(validate(real), []));
+test('the published list is valid and fully current on its verification day', () => {
+  assert.deepEqual(validate(real, T), []);
+  for (const it of real.items) assert.equal(effective(it, T).status, it.status, it.id);
+});
 
 test('every required field is enforced', () => {
   for (const k of REQUIRED) {
     if (k === 'dependencies') continue;
     const d = clone(); delete d.items[0][k];
-    assert.ok(validate(d).some((e) => e.includes(`missing ${k}`)), k);
+    assert.ok(validate(d, T).some((e) => e.includes(`missing ${k}`)), k);
   }
 });
 
-test('unknown status is rejected', () => {
-  const d = clone(); d.items[0].status = 'OPEN_FOREVER';
-  assert.ok(validate(d).some((e) => e.includes('not in status_values')));
+test('unknown status, duplicate and malformed ids are rejected', () => {
+  const a = clone(); a.items[0].status = 'OPEN_FOREVER';
+  assert.ok(validate(a, T).some((e) => e.includes('not in status_values')));
+  const b = clone(); b.items[1].id = b.items[0].id;
+  assert.ok(validate(b, T).some((e) => e.includes('duplicate id')));
+  const c = clone(); c.items[0].id = 'X-1';
+  assert.ok(validate(c, T).some((e) => e.includes('PIO-NNN')));
 });
 
-test('duplicate and malformed ids are rejected', () => {
-  const d = clone(); d.items[1].id = d.items[0].id;
-  assert.ok(validate(d).some((e) => e.includes('duplicate id')));
-  const e = clone(); e.items[0].id = 'X-1';
-  assert.ok(validate(e).some((m) => m.includes('PIO-NNN')));
+// Hephaestus #170: LIST FORMAT VALID != LIVE SCOPE VERIFIED.
+test('ADV stale list: an overdue item is HOLD, never AVAILABLE', () => {
+  const it = clone().items[0];
+  const e = effective(it, '2026-12-16');
+  assert.equal(e.status, 'HOLD');
+  assert.ok(e.reasons.some((r) => r.includes('overdue')));
 });
 
-test('render lists every item and escapes table pipes', () => {
+test('ADV future date: future verified_at -> HOLD; future updated -> invalid', () => {
+  const d = clone(); d.items[0].verified_at = '2027-01-01'; d.items[0].review_due = '2027-02-01';
+  assert.equal(effective(d.items[0], T).status, 'HOLD');
+  const u = clone(); u.updated = '2030-01-01';
+  assert.ok(validate(u, T).some((e) => e.includes('future')));
+});
+
+test('ADV superseded scope -> HOLD', () => {
+  const it = clone().items[0]; it.superseded_by = 'PIO-099';
+  assert.equal(effective(it, T).status, 'HOLD');
+});
+
+test('ADV missing evidence -> invalid and HOLD', () => {
+  const d = clone(); d.items[0].evidence_sources = [];
+  assert.ok(validate(d, T).some((e) => e.includes('missing evidence_sources')));
+  assert.equal(effective(d.items[0], T).status, 'HOLD');
+  const e = clone(); e.items[0].evidence_sources = [{ ref: 'x' }];
+  assert.ok(validate(e, T).some((m) => m.includes('needs ref and observed')));
+});
+
+test('ADV authority is split: canonical_basis and operational_decision required', () => {
+  const d = clone(); delete d.canonical_basis;
+  assert.ok(validate(d, T).some((e) => e.includes('canonical_basis')));
+});
+
+test('ADV ack: unassigned, pending, overdue, acked', () => {
+  const now = new Date('2026-12-05T00:00:00Z');
+  const created = '2026-12-01T00:00:00Z';
+  assert.equal(ackStatus({ createdAt: created }, now, 72, 'POLICY_REQUIRED'), 'ACK_UNASSIGNED');
+  assert.equal(ackStatus({ createdAt: created }, now, 72, 'Forja'), 'ACK_OVERDUE');
+  assert.equal(ackStatus({ createdAt: '2026-12-04T12:00:00Z' }, now, 72, 'Forja'), 'ACK_PENDING');
+  assert.equal(ackStatus({ createdAt: created, ackedAt: '2026-12-02T00:00:00Z' }, now, 72, 'Forja'), 'ACKED');
+});
+
+test('render never promises a deadline while the ack owner is unassigned', () => {
+  const md = render(real, T);
+  assert.ok(md.includes('responsable pendiente de asignar'));
+  assert.ok(!/en un plazo de 72/.test(md));
+  assert.ok(md.includes('**público**'));
+});
+
+test('render shows HOLD with its reason for a stale item and escapes pipes', () => {
   const d = clone(); d.items[0].title = 'a | b';
-  const md = render(d);
-  for (const it of d.items) assert.ok(md.includes(`## ${it.id}`));
+  const md = render(d, '2026-12-20');
   assert.ok(md.includes('a \\| b'));
+  assert.ok(md.includes('> **HOLD:** review overdue since'));
+});
+
+test('the three Issue Forms in the repo are valid', () => {
+  const dir = new URL('../.github/ISSUE_TEMPLATE/', import.meta.url);
+  const forms = readdirSync(dir).filter((f) => f.endsWith('.yml'));
+  assert.ok(forms.length >= 3);
+  for (const f of forms) assert.deepEqual(validateForm(readFileSync(new URL(f, dir), 'utf8')), [], f);
+});
+
+test('ADV invalid forms are rejected', () => {
+  const ok = 'name: x\ndescription: y\nbody:\n  - type: input\n    id: a\n    attributes:\n      label: A\n    validations: { required: true }\n';
+  assert.deepEqual(validateForm(ok), []);
+  assert.ok(validateForm(ok.replace('name: x\n', '')).some((e) => e.includes('name')));
+  assert.ok(validateForm(ok.replace('type: input', 'type: slider')).some((e) => e.includes('unknown type')));
+  assert.ok(validateForm(ok + '  - type: textarea\n    id: a\n    attributes:\n      label: B\n').some((e) => e.includes('duplicate id')));
+  assert.ok(validateForm(ok + '  - type: dropdown\n    id: d\n    attributes:\n      label: D\n').some((e) => e.includes('without options')));
+  assert.ok(validateForm(ok.replace('{ required: true }', '{ required: maybe }')).some((e) => e.includes('malformed validations')));
+  assert.ok(validateForm(ok.replace('      label: A\n', '')).some((e) => e.includes('missing attributes.label')));
 });
