@@ -1,0 +1,62 @@
+name: "🛠️ Pionero — Reclamar trabajo"
+description: Reserva coordinación sobre un trabajo de la Lista Viva (pioneros/LISTA-VIVA.md). No concede exclusividad.
+title: "[PIONERO · RECLAMO] PIO-___ — "
+labels: ["pionero", "pionero-reclamo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por querer construir Rudis. Lee antes [la Lista Viva](../blob/main/pioneros/LISTA-VIVA.md) y [Ser Pionero](../blob/main/PIONEROS_ES.md).
+        **El número de este issue será tu `CONTRIBUTION_RECORD_ID` (`PIO-REC-<número>`).** Recibirás un acuse en un plazo de 72 h.
+        Reclamar reserva coordinación; no impide aportaciones competidoras. Contribuir no concede voto, ciudadanía, autoridad ni remuneración automática.
+  - type: input
+    id: identity
+    attributes:
+      label: Identidad (persona, equipo o entidad)
+      description: Como quieres figurar. Puede ser un seudónimo estable.
+    validations: { required: true }
+  - type: input
+    id: project
+    attributes:
+      label: Trabajo de la Lista Viva (PIO-NNN)
+      placeholder: PIO-002
+    validations: { required: true }
+  - type: textarea
+    id: plan
+    attributes:
+      label: Qué piensas construir
+    validations: { required: true }
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Artefactos esperados
+  - type: textarea
+    id: test_plan
+    attributes:
+      label: Cómo se podrá comprobar (plan de prueba o evidencia)
+    validations: { required: true }
+  - type: input
+    id: license
+    attributes:
+      label: Licencia o condiciones que ofreces a Rudis
+      description: Ver CONTRIBUTING.md, DOCUMENTATION-LICENSE.md y CONTRIBUTOR-AGREEMENT.md.
+    validations: { required: true }
+  - type: textarea
+    id: deps
+    attributes:
+      label: Dependencias de terceros y conflictos de interés
+  - type: input
+    id: scope
+    attributes:
+      label: Alcance estimado (horas o días)
+  - type: checkboxes
+    id: accept
+    attributes:
+      label: Aceptaciones
+      options:
+        - label: Acepto los límites D2 del trabajo (lo que NO se debe construir).
+          required: true
+        - label: Acepto la digestión competitiva (mi fruto puede compararse con otros, combinarse, reimplementarse o rechazarse, conservando mi autoría).
+          required: true
+        - label: Entiendo que contribuir no concede voto, ciudadanía, autoridad ni remuneración automática.
+          required: true

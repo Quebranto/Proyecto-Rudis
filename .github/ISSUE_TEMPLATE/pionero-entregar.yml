@@ -1,0 +1,59 @@
+name: "📦 Pionero — Entregar fruto"
+description: Entrega una aportación terminada para revisión y digestión competitiva.
+title: "[PIONERO · FRUTO] PIO-REC-___ — "
+labels: ["pionero", "pionero-fruto"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Indica el número de tu issue de reclamación (`PIO-REC-<número>`). Si no reclamaste antes, este issue sirve como registro: su número será tu `CONTRIBUTION_RECORD_ID`.
+        Cadena: registro → revisión técnica por alguien distinto del autor → digestión → recomendación → Asamblea → disposición (`ACCEPT / ACCEPT_PARTIAL / RETURN_FOR_REWORK / REQUEST_REDIGESTION / HOLD / REJECT`). Rechazar el fruto no borra tu autoría.
+  - type: input
+    id: record
+    attributes:
+      label: CONTRIBUTION_RECORD_ID y trabajo
+      placeholder: PIO-REC-170 · PIO-002
+    validations: { required: true }
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Artefactos (enlaces, archivos, PR)
+    validations: { required: true }
+  - type: input
+    id: baseline
+    attributes:
+      label: Base sobre la que trabajaste (commit, versión o fecha del documento)
+    validations: { required: true }
+  - type: textarea
+    id: changed
+    attributes:
+      label: Qué cambia o qué aportas
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Pruebas, reproductores y resultados
+    validations: { required: true }
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limitaciones conocidas y lo que NO afirmas
+    validations: { required: true }
+  - type: textarea
+    id: claim
+    attributes:
+      label: Qué afirmas que es mejor
+  - type: input
+    id: provenance
+    attributes:
+      label: Procedencia y licencia
+    validations: { required: true }
+  - type: dropdown
+    id: publish
+    attributes:
+      label: Difusión
+      options:
+        - Autorizo publicar este fruto íntegro
+        - Autorizo publicar solo partes (las indico abajo)
+        - No autorizo publicar; solo revisión interna
+    validations: { required: true }

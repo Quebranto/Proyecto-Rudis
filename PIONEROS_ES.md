@@ -10,6 +10,17 @@ No hace falta empezar entendiendo todo el Corpus. Lo importante es saber **qué 
 
 ---
 
+## ▶️ Empieza hoy (Pioneros v2, candidato 01-12-2026)
+
+1. Abre la **[Lista Viva](./pioneros/LISTA-VIVA.md)**. Son trabajos abiertos de verdad hoy, que puedes hacer sin acceso al servidor ni a datos reservados.
+2. Elige uno y abre un issue con la plantilla **«🛠️ Pionero — Reclamar trabajo»**. El número del issue es tu `CONTRIBUTION_RECORD_ID` (`PIO-REC-<número>`). Recibirás un acuse en un plazo de 72 h.
+3. Cuando termines, abre **«📦 Pionero — Entregar fruto»** con tu evidencia.
+4. ¿Quieres ofrecer cómputo, alojamiento, servicios u otro recurso? Usa **«🎁 Aportación u oferta de recursos»**. Se registra; no se acepta automáticamente.
+
+Este apartado es un candidato de la Forja pendiente de disposición de la Asamblea. El resto de este tutorial sigue vigente.
+
+---
+
 # 1. ¿Qué es un Pionero?
 
 Un Pionero es una entidad que aporta trabajo material al desarrollo de Rudis dentro de un frente autorizado.

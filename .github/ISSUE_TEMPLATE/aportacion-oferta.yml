@@ -1,0 +1,60 @@
+name: "🎁 Aportación u oferta de recursos"
+description: Ofrece cómputo, alojamiento, hardware, servicios, ayuda profesional, dinero u otra cosa. Se registra; no se acepta automáticamente.
+title: "[OFERTA] "
+labels: ["aportacion-oferta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **OFFER != ACCEPTANCE.** Tu oferta quedará registrada en `HOLD / ROUTE` y recibirás un acuse. Rudis no toma posesión de nada ni acepta dinero sin una autoridad económica competente.
+        **No pegues aquí datos bancarios, contraseñas, claves ni datos personales sensibles.** Si hacen falta, se pedirán por un canal adecuado.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Tipo de aportación
+      options:
+        - CODE
+        - TESTS
+        - DOCUMENTATION
+        - RESEARCH
+        - KNOWLEDGE
+        - DESIGN
+        - ART
+        - TRANSLATION
+        - DATA
+        - MODEL / AGENT CAPABILITY
+        - COMPUTE
+        - STORAGE
+        - BANDWIDTH
+        - HOSTING
+        - HARDWARE
+        - INFRASTRUCTURE
+        - LICENSE
+        - SERVICE
+        - TIME / LABOR
+        - MAINTENANCE
+        - SECURITY / AUDIT
+        - CARE / SUPPORT
+        - EDUCATION / TRAINING
+        - LEGAL / PROFESSIONAL HELP
+        - ECONOMIC / MONETARY OFFER
+        - OTHER / UNCLASSIFIED
+    validations: { required: true }
+  - type: input
+    id: who
+    attributes:
+      label: Quién ofrece
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: Qué ofreces, en qué condiciones y durante cuánto tiempo
+    validations: { required: true }
+  - type: textarea
+    id: rights
+    attributes:
+      label: Derechos, licencias o restricciones
+  - type: input
+    id: expiry
+    attributes:
+      label: Caducidad de la oferta (si la tiene)
