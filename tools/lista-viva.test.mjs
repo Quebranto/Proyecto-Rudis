@@ -71,6 +71,45 @@ test('ADV ack: unassigned, pending, overdue, acked', () => {
   assert.equal(ackStatus({ createdAt: created, ackedAt: '2026-12-02T00:00:00Z' }, now, 72, 'Forja'), 'ACKED');
 });
 
+test('P170-H01: impossible calendar dates are invalid and never keep an item AVAILABLE', () => {
+  for (const bad of ['2026-02-31', '2026-13-01', '2026-99-99', '2026-00-10', '2025-02-29']) {
+    const d = clone(); d.items[0].review_due = bad;
+    assert.ok(validate(d, T).some((e) => e.includes('review_due must be a real')), bad);
+    assert.equal(effective(d.items[0], T).status, 'HOLD', bad);
+    const v = clone(); v.items[0].verified_at = bad;
+    assert.equal(effective(v.items[0], T).status, 'HOLD', `verified_at ${bad}`);
+    const u = clone(); u.updated = bad;
+    assert.ok(validate(u, T).some((e) => e.includes('updated must be a real')), `updated ${bad}`);
+  }
+  const leap = clone(); leap.items[0].review_due = '2028-02-29';
+  assert.ok(!validate(leap, T).some((e) => e.includes('review_due')));
+});
+
+test('P170-H01: scope_version must be a positive integer', () => {
+  for (const bad of [0, -1, 1.5, '1']) {
+    const d = clone(); d.items[0].scope_version = bad;
+    assert.ok(validate(d, T).some((e) => e.includes('scope_version must be a positive integer')), String(bad));
+  }
+});
+
+test('P170-H02: invalid or out-of-order timestamps are ACK_INVALID, never PENDING or ACKED', () => {
+  const now = new Date('2026-12-05T00:00:00Z');
+  const c = '2026-12-01T00:00:00Z';
+  for (const [args, why] of [
+    [{ createdAt: 'not-a-date' }, 'invalid createdAt'],
+    [{ createdAt: '2026-02-31T00:00:00Z' }, 'impossible createdAt'],
+    [{ createdAt: '2026-12-01' }, 'createdAt without time/zone'],
+    [{ createdAt: '2026-12-06T00:00:00Z' }, 'createdAt after now'],
+    [{ createdAt: c, ackedAt: 'not-a-date' }, 'invalid ackedAt'],
+    [{ createdAt: c, ackedAt: '2026-11-30T00:00:00Z' }, 'ack before creation'],
+    [{ createdAt: c, ackedAt: '2026-12-06T00:00:00Z' }, 'ack after now'],
+    [{ createdAt: c, ackedAt: '' }, 'empty ackedAt'],
+  ]) assert.equal(ackStatus(args, now, 72, 'Forja'), 'ACK_INVALID', why);
+  assert.equal(ackStatus({ createdAt: c }, new Date('nope'), 72, 'Forja'), 'ACK_INVALID', 'invalid now');
+  assert.equal(ackStatus({ createdAt: c }, now, 0, 'Forja'), 'ACK_INVALID', 'sla 0');
+  assert.equal(ackStatus({ createdAt: '2026-12-01T01:00:00+01:00', ackedAt: '2026-12-01T00:30:00Z' }, now, 72, 'Forja'), 'ACKED', 'offsets compared as instants');
+});
+
 test('render never promises a deadline while the ack owner is unassigned', () => {
   const md = render(real, T);
   assert.ok(md.includes('responsable pendiente de asignar'));

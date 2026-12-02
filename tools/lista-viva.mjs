@@ -22,13 +22,27 @@ export const REQUIRED = ['id', 'title', 'kind', 'status', 'what_rudis_needs', 'w
   'scope_version', 'evidence_sources', 'may_build', 'must_not_build', 'dependencies', 'acceptance_properties',
   'who_may_claim', 'review_route', 'decision_route', 'after_delivery'];
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+// P170-H01: shape alone let 2026-02-31 / 2026-99-99 through and kept an item AVAILABLE by string comparison.
+// A real calendar day: the shape AND a UTC round trip that lands on the same Y-M-D.
+export function isDate(s) {
+  if (typeof s !== 'string' || !DATE.test(s)) return false;
+  const [y, m, d] = s.split('-').map(Number);
+  const t = new Date(Date.UTC(y, m - 1, d));
+  return t.getUTCFullYear() === y && t.getUTCMonth() === m - 1 && t.getUTCDate() === d;
+}
+// P170-H02: an ISO-8601 instant with an explicit zone (Z or +hh:mm), on a real calendar day. Returns ms or NaN.
+const INSTANT = /^(\d{4}-\d{2}-\d{2})T([01]\d|2[0-3]):[0-5]\d(:[0-5]\d(\.\d{1,9})?)?(Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/;
+export function instant(s) {
+  const m = typeof s === 'string' ? INSTANT.exec(s) : null;
+  return m && isDate(m[1]) ? Date.parse(s) : NaN;
+}
 const OPEN = new Set(['AVAILABLE', 'AVAILABLE_WITH_GATES', 'INTAKE_ONLY']);
 
 export function validate(doc, today) {
   const errors = [];
   if (!doc || typeof doc !== 'object') return ['document is not an object'];
   if (doc.schema !== 'rudis.pioneros.lista-viva/v2') errors.push(`unknown schema: ${doc.schema}`);
-  if (!DATE.test(doc.updated || '')) errors.push('updated must be YYYY-MM-DD');
+  if (!isDate(doc.updated)) errors.push('updated must be a real YYYY-MM-DD date');
   if (today && doc.updated > today) errors.push(`updated ${doc.updated} is in the future`);
   for (const k of ['canonical_basis', 'operational_decision']) {
     if (!Array.isArray(doc[k]) || doc[k].length === 0) errors.push(`${k} must be a non-empty array`);
@@ -57,7 +71,8 @@ export function validate(doc, today) {
     for (const k of ['kind', 'dependencies', 'acceptance_properties', 'evidence_sources']) {
       if (it?.[k] !== undefined && !Array.isArray(it[k])) errors.push(`${where}: ${k} must be an array`);
     }
-    for (const k of ['verified_at', 'review_due']) if (it?.[k] && !DATE.test(it[k])) errors.push(`${where}: ${k} must be YYYY-MM-DD`);
+    for (const k of ['verified_at', 'review_due']) if (it?.[k] && !isDate(it[k])) errors.push(`${where}: ${k} must be a real YYYY-MM-DD date`);
+    if (it?.scope_version !== undefined && !(Number.isInteger(it.scope_version) && it.scope_version > 0)) errors.push(`${where}: scope_version must be a positive integer`);
     if (it?.verified_at && it?.review_due && it.review_due < it.verified_at) errors.push(`${where}: review_due before verified_at`);
     for (const [j, e] of (Array.isArray(it?.evidence_sources) ? it.evidence_sources : []).entries()) {
       if (!e || !e.ref || !e.observed) errors.push(`${where}: evidence_sources[${j}] needs ref and observed`);
@@ -71,19 +86,28 @@ export function effective(it, today) {
   const reasons = [];
   if (it.superseded_by) reasons.push(`superseded by ${it.superseded_by}`);
   if (!Array.isArray(it.evidence_sources) || it.evidence_sources.length === 0) reasons.push('no evidence of currentness');
-  if (!DATE.test(it.verified_at || '')) reasons.push('verified_at missing');
+  if (!isDate(it.verified_at)) reasons.push('verified_at missing or not a real date');
   else if (today && it.verified_at > today) reasons.push(`verified_at ${it.verified_at} is in the future`);
-  if (!DATE.test(it.review_due || '')) reasons.push('review_due missing');
+  if (!isDate(it.review_due)) reasons.push('review_due missing or not a real date');
   else if (today && today > it.review_due) reasons.push(`review overdue since ${it.review_due}`);
   if (reasons.length && OPEN.has(it.status)) return { status: 'HOLD', reasons };
   return { status: it.status, reasons };
 }
 
 // ACK state of one claim/delivery issue. createdAt/ackedAt are ISO strings; now is a Date.
+// P170-H02: unreadable or out-of-order input is ACK_INVALID, never PENDING or ACKED:
+// createdAt must be a valid instant not after now; ackedAt, when present, a valid instant in [createdAt, now].
 export function ackStatus({ createdAt, ackedAt }, now, slaHours, owner) {
-  if (ackedAt) return 'ACKED';
+  const nowMs = now instanceof Date ? now.getTime() : NaN;
+  const created = instant(createdAt);
+  if (!Number.isFinite(nowMs) || !Number.isFinite(created) || created > nowMs) return 'ACK_INVALID';
+  if (!(Number.isFinite(slaHours) && slaHours > 0)) return 'ACK_INVALID';
+  if (ackedAt !== undefined && ackedAt !== null) {
+    const acked = instant(ackedAt);
+    return Number.isFinite(acked) && acked >= created && acked <= nowMs ? 'ACKED' : 'ACK_INVALID';
+  }
   if (!owner || owner === 'POLICY_REQUIRED') return 'ACK_UNASSIGNED';
-  return (now - new Date(createdAt)) / 3.6e6 > slaHours ? 'ACK_OVERDUE' : 'ACK_PENDING';
+  return (nowMs - created) / 3.6e6 > slaHours ? 'ACK_OVERDUE' : 'ACK_PENDING';
 }
 
 const esc = (s) => String(s).replace(/\|/g, '\\|');
@@ -187,7 +211,7 @@ function main() {
   const argv = process.argv;
   const ti = argv.indexOf('--today');
   const today = ti > 0 ? argv[ti + 1] : new Date().toISOString().slice(0, 10);
-  if (!DATE.test(today)) { console.error('ERROR --today must be YYYY-MM-DD'); process.exit(1); }
+  if (!isDate(today)) { console.error('ERROR --today must be a real YYYY-MM-DD date'); process.exit(1); }
   const fe = formsErrors();
   if (argv.includes('--forms')) { for (const e of fe) console.error('ERROR', e); if (fe.length) process.exit(1); console.log('OK forms'); return; }
   const doc = JSON.parse(readFileSync(JSON_PATH, 'utf8'));
