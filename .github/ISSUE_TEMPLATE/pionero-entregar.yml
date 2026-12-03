@@ -1,0 +1,66 @@
+name: "📦 Pionero — Entregar fruto"
+description: Entrega una aportación terminada para revisión y digestión competitiva.
+title: "[PIONERO · FRUTO] PIO-REC-___ — "
+labels: ["pionero", "pionero-fruto"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de enviar, lee el [aviso de privacidad, licencia y edad](https://github.com/Quebranto/Proyecto-Rudis/blob/main/pioneros/AVISO.md): repositorio público, cómo pedir el borrado, 14 años o más.
+        **Este formulario crea un issue PÚBLICO.** Incluye solo material que puedas publicar. Si tu aportación necesita revisión reservada, no pegues contenido ni enlaces privados aquí: elige abajo «Necesito un cauce reservado» y se te propondrá uno.
+        Si reclamaste antes, indica tu `PIO-REC-<número>`: esta entrega no crea una aportación nueva. Si no reclamaste, el número de este issue será tu `PIO-REC`.
+        Cadena: registro → revisión técnica por alguien distinto del autor → digestión → recomendación → Asamblea → disposición (`ACCEPT / ACCEPT_PARTIAL / RETURN_FOR_REWORK / REQUEST_REDIGESTION / HOLD / REJECT`). Rechazar el fruto no borra tu autoría.
+  - type: input
+    id: record
+    attributes:
+      label: PIO-REC de tu reclamación (si la hubo)
+      placeholder: PIO-REC-170
+    validations: { required: false }
+  - type: input
+    id: project
+    attributes:
+      label: Trabajo de la Lista Viva (PIO-NNN)
+      placeholder: PIO-002
+    validations: { required: true }
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Artefactos (enlaces, archivos, PR)
+    validations: { required: true }
+  - type: input
+    id: baseline
+    attributes:
+      label: Base sobre la que trabajaste (commit, versión o fecha del documento)
+    validations: { required: true }
+  - type: textarea
+    id: changed
+    attributes:
+      label: Qué cambia o qué aportas
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Pruebas, reproductores y resultados
+    validations: { required: true }
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limitaciones conocidas y lo que NO afirmas
+    validations: { required: true }
+  - type: textarea
+    id: claim
+    attributes:
+      label: Qué afirmas que es mejor
+  - type: input
+    id: provenance
+    attributes:
+      label: Procedencia y licencia
+    validations: { required: true }
+  - type: dropdown
+    id: publish
+    attributes:
+      label: Difusión
+      options:
+        - Autorizo publicar este fruto íntegro
+        - Necesito un cauce reservado (no he adjuntado nada reservado aquí)
+    validations: { required: true }

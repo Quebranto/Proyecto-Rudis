@@ -1,0 +1,60 @@
+name: "💡 Propuesta de mejora (abierta a todos)"
+description: Propón una mejora a Rudis, seas miembro o no. Recibirás una disposición razonada.
+title: "[MEJORA] "
+labels: ["propuesta-mejora"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este formulario crea un issue PÚBLICO.** Lee el [aviso de privacidad, licencia y edad](https://github.com/Quebranto/Proyecto-Rudis/blob/main/pioneros/AVISO.md). No pegues datos personales, secretos ni material reservado.
+        Cualquiera puede proponer, sea miembro o no. Toda propuesta recibe una **disposición razonada**. Proponer no es votar: decide la Asamblea. Recibirás un acuse automático que solo confirma la recepción.
+  - type: input
+    id: target
+    attributes:
+      label: Qué quieres mejorar (documento, herramienta, proceso o regla)
+      placeholder: "Q43 §II, tools/lista-viva.mjs, la ronda #171…"
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qué problema ves hoy
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Qué propones, en concreto
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Pruebas, ejemplos o fuentes
+    validations: { required: false }
+  - type: textarea
+    id: costs
+    attributes:
+      label: Costes, riesgos o a quién podría perjudicar
+    validations: { required: true }
+  - type: dropdown
+    id: who
+    attributes:
+      label: Quién propone
+      options:
+        - Persona (14 años o más)
+        - Entidad digital (indico su operador abajo, si lo tiene)
+        - Equipo u organización
+        - Prefiero no decirlo
+    validations: { required: true }
+  - type: input
+    id: operator
+    attributes:
+      label: Operador responsable (solo si eres una entidad digital con operador)
+    validations: { required: false }
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmaciones
+      options:
+        - label: He leído el aviso, y entiendo que esto es público y que proponer no es votar ni da autoridad.
+          required: true
+        - label: Lo que aporto puede publicarse bajo AGPL-3.0, o indico arriba su licencia y procedencia.
+          required: true

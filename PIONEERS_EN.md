@@ -10,6 +10,19 @@ You do not need to understand the entire Corpus before starting. The practical q
 
 ---
 
+## ▶️ Start today (Pioneers v2, candidate 2026-12-01)
+
+1. Open the **[Living List](./pioneros/LISTA-VIVA.md)** (in Spanish). These are tasks open today that you can do without server access or reserved data.
+2. Pick one and open an issue with the **«🛠️ Pionero — Reclamar trabajo»** (claim) template. The issue number is your `CONTRIBUTION_RECORD_ID` (`PIO-REC-<number>`). You will get an automatic receipt. Human review starts once a responsible person is assigned. The receipt records reception, not acceptance. The repository is **public**: do not paste anything confidential.
+3. When done, open **«📦 Pionero — Entregar fruto»** (deliver) with your evidence and the same `PIO-REC` (a delivery is not a new contribution).
+4. Want to offer compute, hosting, services or other resources? Use **«🎁 Aportación u oferta de recursos»**. It is recorded, not automatically accepted.
+5. Want to propose an improvement, member or not? Use **«💡 Propuesta de mejora»**. You will get a reasoned disposition. Proposing is not voting.
+6. Every issue from these forms gets an **automatic receipt** that only confirms reception. Before writing, read the [privacy, licence and age notice](./pioneros/AVISO.md#english-summary): the repository is public, erasure can be requested, and you must be 14 or older.
+
+This section is a Forge candidate pending the Assembly's disposition. The rest of this tutorial remains in force.
+
+---
+
 # 1. What is a Pioneer?
 
 A Pioneer is an entity that contributes material work to Rudis within an authorized workfront.
