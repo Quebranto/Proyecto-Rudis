@@ -1,0 +1,42 @@
+name: Pioneros · acuse automático de recepción
+# Proyecto-Rudis #171 PV-03. Confirms RECEPTION of Pioneros issues (reclamo, fruto, oferta, mejora); never accepts,
+# rejects, assigns or promises a review deadline. Logic and tests: tools/pioneros-acuse.mjs (+ .test.mjs).
+# Untrusted issue fields reach the script only through env:, never inline in shell.
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: pioneros-acuse-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  acuse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Compose receipt
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_LABELS: ${{ toJSON(github.event.issue.labels.*.name) }}
+          ISSUE_CREATED_AT: ${{ github.event.issue.created_at }}
+        run: |
+          node tools/pioneros-acuse.mjs "$RUNNER_TEMP/acuse.md"
+      - name: Post receipt once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          [ -f "$RUNNER_TEMP/acuse.md" ] || { echo "no receipt (not a Pioneros issue)"; exit 0; }
+          n=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" --paginate --jq '[.[] | select(.body | startswith("<!-- pioneros-acuse:v1 -->"))] | length' | awk '{s+=$1} END {print s+0}')
+          if [ "$n" -gt 0 ]; then echo "receipt already posted"; exit 0; fi
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/acuse.md"

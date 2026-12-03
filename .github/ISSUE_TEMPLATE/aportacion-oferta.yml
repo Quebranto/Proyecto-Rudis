@@ -6,6 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
+        Antes de enviar, lee el [aviso de privacidad, licencia y edad](https://github.com/Quebranto/Proyecto-Rudis/blob/main/pioneros/AVISO.md): repositorio público, cómo pedir el borrado, 14 años o más.
         **OFFER != ACCEPTANCE.** Tu oferta quedará registrada en `HOLD / ROUTE` y recibirás un acuse. Rudis no toma posesión de nada ni acepta dinero sin una autoridad económica competente.
         **No pegues aquí datos bancarios, contraseñas, claves ni datos personales sensibles.** Si hacen falta, se pedirán por un canal adecuado.
   - type: dropdown
