@@ -78,4 +78,14 @@ test('workflow: least privilege, pinned checkout, no untrusted ${{ }} inside run
   const runs = [...wf.matchAll(/run: \|\n((?: {10}.*\n?)+)/g)].map((m) => m[1]).join('\n');
   assert.ok(runs.length > 0);
   assert.doesNotMatch(runs, /\$\{\{/, 'expressions only via env:, never inline in shell');
+  assert.match(
+    wf,
+    /\.user\.login == "github-actions\[bot\]" and \(\.body \| startswith\("<!-- pioneros-acuse:v1 -->"\)\)/,
+    'only a receipt marker authored by the workflow bot suppresses a new receipt',
+  );
+  assert.doesNotMatch(
+    wf,
+    /select\(\.body \| startswith\("<!-- pioneros-acuse:v1 -->"\)\)/,
+    'an untrusted marker by itself must never suppress the institutional receipt',
+  );
 });

@@ -37,6 +37,6 @@ jobs:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           [ -f "$RUNNER_TEMP/acuse.md" ] || { echo "no receipt (not a Pioneros issue)"; exit 0; }
-          n=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" --paginate --jq '[.[] | select(.body | startswith("<!-- pioneros-acuse:v1 -->"))] | length' | awk '{s+=$1} END {print s+0}')
+          n=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" --paginate --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- pioneros-acuse:v1 -->")))] | length' | awk '{s+=$1} END {print s+0}')
           if [ "$n" -gt 0 ]; then echo "receipt already posted"; exit 0; fi
           gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/acuse.md"
