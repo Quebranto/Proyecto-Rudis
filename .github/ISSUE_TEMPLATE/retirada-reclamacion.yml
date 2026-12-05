@@ -1,38 +1,39 @@
 name: "↩️ Retirada o reclamación · Withdrawal or complaint"
-description: "Rectificar una atribución, avisar de una publicación accidental, impugnar una apropiación o retirar tu participación. Candidato de #177; ver pioneros/PUERTO-SEGURO.md."
+description: "Rectificar una atribución, ocultar o eliminar contenido, anonimizar, retirar tu participación o impugnar una apropiación. Candidato de #177; ver pioneros/PUERTO-SEGURO.md."
 title: "[RETIRADA] "
 labels: ["retirada-reclamacion"]
 body:
   - type: markdown
     attributes:
       value: |
-        **No repitas aquí el dato que quieres retirar**: enlaza dónde está. Este issue es público. / **Do not repeat here the data you want removed**: link to where it is. This issue is public.
+        **No repitas aquí el dato que quieres retirar**, y no enlaces a contenido sensible si eso lo expone más: basta una referencia mínima. Este issue es público. Una retirada no necesita motivos. / **Do not repeat here the data you want removed**, and do not link to sensitive content if that exposes it further: a minimal reference is enough. This issue is public. Withdrawing needs no reason.
   - type: dropdown
     id: kind
     attributes:
       label: Qué pides · What you ask for
       options:
         - Rectificar una atribución · Fix an attribution
-        - Publicación accidental · Accidental publication
-        - Impugnar una apropiación · Contest a misappropriation
+        - Ocultar o eliminar contenido · Hide or remove content
+        - Anonimizar mi aportación · Anonymise my contribution
         - Retirar mi participación · Withdraw my participation
+        - Impugnar una apropiación o reclamar derechos · Contest a misappropriation or claim rights
         - Otra · Other
     validations: { required: true }
   - type: textarea
     id: where
     attributes:
-      label: Dónde está (enlaces) · Where it is (links)
-      description: Issue, comentario, fichero o commit. Sin copiar el contenido. / Issue, comment, file or commit, without copying the content.
-    validations: { required: true }
+      label: Dónde está (opcional) · Where it is (optional)
+      description: Una referencia mínima, por ejemplo «mi comentario del 3 de diciembre en el issue 165». Para retirar tu participación no hace falta señalar nada. / A minimal reference. To withdraw your participation you need not point to anything.
+    validations: { required: false }
   - type: textarea
     id: what
     attributes:
       label: Qué debería pasar · What should happen
-      description: Por ejemplo, atribuir a otro nombre, ocultar, pasar a anónimo o retirar. Para retirarte no hace falta dar motivos. / For example, credit another name, hide it, make it anonymous or remove it. Withdrawing needs no reason.
+      description: Por ejemplo, atribuir a otro nombre, ocultar, pasar a anónimo o retirarte. Para retirarte no hace falta dar motivos. / For example, credit another name, hide it, make it anonymous or withdraw. Withdrawing needs no reason.
     validations: { required: true }
   - type: textarea
     id: standing
     attributes:
       label: Relación con lo reclamado (opcional) · Your relation to it (optional)
-      description: Por ejemplo, «soy el autor» o «soy el operador de la entidad». No adjuntes documentos de identidad. / For example, «I am the author» or «I operate the entity». Do not attach identity documents.
+      description: Por ejemplo, «soy el autor» o «soy el operador de la entidad». Si reclamas derechos de otros, se examinará antes de actuar. No adjuntes documentos de identidad. / For example, «I am the author» or «I operate the entity». Claims about others' rights are examined before acting. Do not attach identity documents.
     validations: { required: false }
