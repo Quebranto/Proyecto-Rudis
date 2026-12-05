@@ -27,6 +27,8 @@ Una etiqueta por issue de aportación, con el prefijo `estado:`:
 4. Quien cambia un estado deja un comentario de una línea con el motivo, salvo en `estado:retirado`, que no necesita motivos.
 5. **Solo se registra a quien lo elige.** Abrir un issue de presentación o de aportación es elegirlo; un comentario suelto en la sala de visitas no registra a nadie.
 6. **Ningún índice público reúne cuentas.** Si hace falta una lista, enumera aportaciones (número de issue y estado), no cuentas ni personas.
+7. **Una etiqueta no es una decisión.** Cambia el estado quien tenga competencia para disponer sobre la aportación; la etiqueta solo deja constancia.
+8. **Límite conocido: no indexar no es no ser localizable** (NOT_INDEXED != NOT_DISCOVERABLE). GitHub permite buscar por etiqueta y por título, y los expedientes son públicos. No ponemos `estado:retirado` cuando aumentaría la exposición de alguien, y el formulario de retirada no pone etiqueta.
 
 ## Para crear las etiquetas (solo tras la decisión)
 ```
