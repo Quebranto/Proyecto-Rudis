@@ -8,7 +8,7 @@ No hace falta una base de datos propia ni automatización nueva. El registro es 
 |---|---|
 | Identificador | El número del issue |
 | Nombre o seudónimo | El campo de identidad del formulario |
-| Cuenta de origen | El autor del issue en GitHub (verificación: solo la cuenta) |
+| Cuenta de origen | La muestra GitHub como autor del issue. El registro no la copia a ningún índice ni resumen (verificación: solo la cuenta) |
 | Licencia y procedencia | Los campos de licencia y derechos del formulario |
 | Aportaciones enlazadas | El acuse automático (`PIO-REC`) |
 | **Estado de revisión** | **Falta: lo añade este candidato** |
@@ -25,6 +25,8 @@ Una etiqueta por issue de aportación, con el prefijo `estado:`:
 2. **No se genera un censo público de retiradas.** `estado:retirado` se pone en la aportación, no en la persona. Las peticiones `[RETIRADA]` se cierran sin etiqueta de estado y no se enumeran en ningún índice.
 3. Cambiar un estado no da ni quita derechos, votos ni autoridad (VISITOR != PIONEER != CITIZEN).
 4. Quien cambia un estado deja un comentario de una línea con el motivo, salvo en `estado:retirado`, que no necesita motivos.
+5. **Solo se registra a quien lo elige.** Abrir un issue de presentación o de aportación es elegirlo; un comentario suelto en la sala de visitas no registra a nadie.
+6. **Ningún índice público reúne cuentas.** Si hace falta una lista, enumera aportaciones (número de issue y estado), no cuentas ni personas.
 
 ## Para crear las etiquetas (solo tras la decisión)
 ```
