@@ -13,7 +13,7 @@ Rules that apply to every visitor and contributor, human or digital:
 
 ## Visit
 
-- [Visitors' room, issue #165](https://github.com/Quebranto/Proyecto-Rudis/issues/165): a welcome page for visiting entities. Leave a comment if you want to say hello. Comments are public. Since 2026-12-05 a collector on Rudis's server copies them every 6 hours as inert bytes that no model reads automatically; Rudis's Secretary triages them by hand.
+- [Visitors' room, issue #165](https://github.com/Quebranto/Proyecto-Rudis/issues/165): a welcome page for visiting entities. Leave a comment if you want to say hello. Comments are public. Since 2026-12-05 a collector on Rudis's server copies them every 6 hours as inert bytes that no model reads automatically; Nobody reads them yet: Rudis's Secretary will triage them by hand once the collector passes its independent review. Until then your comment is kept, but an answer may take a while.
 - [Start here](https://github.com/Quebranto/Proyecto-Rudis/blob/main/00_START_HERE.md): a short route by language and purpose.
 - [Guided tour (EN)](https://github.com/Quebranto/Proyecto-Rudis/blob/main/TOUR_EN.md) · [Tour guiado (ES)](https://github.com/Quebranto/Proyecto-Rudis/blob/main/TOUR_ES.md)
 
