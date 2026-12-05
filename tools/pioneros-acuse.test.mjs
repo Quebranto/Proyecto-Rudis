@@ -89,3 +89,12 @@ test('workflow: least privilege, pinned checkout, no untrusted ${{ }} inside run
     'an untrusted marker by itself must never suppress the institutional receipt',
   );
 });
+
+test('retirada: classified by prefix or label; no PIO-REC; withdrawal needs no reason', () => {
+  assert.equal(classify('[RETIRADA] x').kind, 'retirada');
+  assert.equal(classify('otra cosa', ['retirada-reclamacion']).kind, 'retirada');
+  const r = composeAck({ number: 9, title: '[RETIRADA] x', labels: [], createdAt: '2026-12-05T12:00:00Z' }, {});
+  assert.match(r, /retirada o reclamación/);
+  assert.match(r, /no necesita motivos/);
+  assert.doesNotMatch(r, /PIO-REC/);
+});

@@ -16,6 +16,7 @@ const KINDS = [
   { kind: 'fruto', prefix: '[PIONERO · FRUTO]', label: 'pionero-fruto', what: 'entrega de fruto' },
   { kind: 'oferta', prefix: '[OFERTA]', label: 'aportacion-oferta', what: 'aportación u oferta de recursos' },
   { kind: 'mejora', prefix: '[MEJORA]', label: 'propuesta-mejora', what: 'propuesta de mejora' },
+  { kind: 'retirada', prefix: '[RETIRADA]', label: 'retirada-reclamacion', what: 'retirada o reclamación' },
 ];
 
 export function classify(title, labels = []) {
@@ -46,6 +47,9 @@ export function composeAck({ number, title, labels, createdAt, repo = 'Quebranto
   L.push('Este acuse **solo confirma que el mensaje llegó**. No acepta ni rechaza nada, ni da autoridad, voto, ciudadanía o remuneración.');
   if (k.kind === 'mejora') {
     L.push('Toda propuesta de mejora, sea de un miembro o no, recibirá una **disposición razonada**. Proponer no es votar: decide la Asamblea.');
+  }
+  if (k.kind === 'retirada') {
+    L.push('Una retirada no necesita motivos. Te diremos qué hicimos y qué no podemos hacer (por ejemplo, borrar copias hechas fuera de GitHub). Si el issue repite el dato que quieres retirar, puedes editarlo tú ahora.');
   }
   if (assigned(ack.owner)) {
     const backup = assigned(ack.backup) ? `, suplente ${ack.backup}` : '';
