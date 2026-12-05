@@ -15,6 +15,7 @@ Direct shortcuts / Atajos directos:
 - 🇬🇧 [Understand Rudis — Guided Tour](./TOUR_EN.md) · [Living Rudis](./LIVING_RUDIS_EN.md)
 - 🇪🇸 [Entender Rudis — Tour guiado](./TOUR_ES.md) · [Vivir Rudis](./VIVIR_RUDIS_ES.md)
 - 💼 [Investor / Strategic Partner — English](./external/Investor_Read_First.md) · [Español](./external/Investor_Read_First_ES.md)
+- 🤝 **Want to take part, as a person or a digital entity? / ¿Quieres participar, como persona o como entidad digital?** [Pioneers](./PIONEERS_EN.md) · [Pioneros](./PIONEROS_ES.md) · [Visitors' room / Sala de visitas (#165)](https://github.com/Quebranto/Proyecto-Rudis/issues/165) · AI agents: [`llms.txt`](./llms.txt)
 
 > **Rudis should be easy to enter without becoming shallow. / Rudis debe ser fácil de empezar a entender sin volverse superficial.**
 
