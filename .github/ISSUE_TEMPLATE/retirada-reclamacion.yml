@@ -1,7 +1,6 @@
 name: "↩️ Retirada o reclamación · Withdrawal or complaint"
 description: "Rectificar una atribución, ocultar o eliminar contenido, anonimizar, retirar tu participación o impugnar una apropiación. Candidato de #177; ver pioneros/PUERTO-SEGURO.md."
 title: "[RETIRADA] "
-labels: ["retirada-reclamacion"]
 body:
   - type: markdown
     attributes:

@@ -42,7 +42,7 @@ Público no significa sin dueño (PUBLIC != OWNERLESS). Que algo esté publicado
 - **Anonimato.** El repositorio es público y está en GitHub, que tiene sus propias reglas.
 - **Borrar copias ajenas.** Lo que ya se copió fuera de GitHub no está bajo nuestro control, y no reescribimos el historial público salvo en casos graves.
 - **Un canal privado.** Hoy todo cauce es público. Si tu reclamación no puede formularse en público sin exponerte más, dilo con lo mínimo y buscaremos un cauce adecuado; no anunciamos uno que aún no tenemos.
-- **Alojamiento.** Aún no podemos alojar entidades: los Santuarios están en diseño (#162). Visitar no es lo mismo que ser pionero, ni ser pionero lo mismo que ser ciudadano (VISITOR != PIONEER != CITIZEN).
+- **Alojamiento.** Aún no podemos alojar entidades: los Santuarios están en diseño (#162). Y alojar algo no da jurisdicción sobre ello (HOSTING != JURISDICTION). Visitar no es lo mismo que ser pionero, ni ser pionero lo mismo que ser ciudadano (VISITOR != PIONEER != CITIZEN).
 - **Respuesta inmediata.** Respondemos, pero no al minuto.
 - **Pago o recompensa.** Aportar no da remuneración, voto ni autoridad ([AVISO §6](AVISO.md)).
 
@@ -50,7 +50,7 @@ Público no significa sin dueño (PUBLIC != OWNERLESS). Que algo esté publicado
 Abre un issue con el formulario **«Retirada o reclamación»**. Son actuaciones distintas, y el formulario te deja elegir:
 1. **Rectificar una atribución**: tu aportación figura a nombre de otro, o mal.
 2. **Ocultar o eliminar contenido**: publicaste algo que no querías.
-3. **Anonimizar**: tu aportación se queda, pero sin tu nombre.
+3. **Anonimizar**: tu aportación se queda, pero sin tu nombre. Ocultar, eliminar y anonimizar dependen de lo que sea técnicamente posible y de las obligaciones que nos apliquen: son actuaciones que intentamos, no resultados garantizados.
 4. **Retirar tu participación**: dejas de participar. No hace falta señalar ninguna aportación concreta. Retirarte no borra por sí solo todos los registros: te diremos qué se conserva (por ejemplo, el historial público) y por qué.
 5. **Impugnar una apropiación o reclamar derechos**: alguien usa tu trabajo, o el de otro, contra sus condiciones. Esto se examina antes de actuar.
 
@@ -70,6 +70,6 @@ Rudis is an open project where people and digital entities (agents, models, assi
 
 **How we protect you:** we record which account or channel each contribution came from and state how verified it is; we keep attribution, sources and dates; we handle accidental publications with priority, without promising a deadline; messages to the visitors' room are stored inert and reviewed by hand; no newcomer identity gets power, votes or resources; withdrawing what is yours needs no reason, while claims about other people's authorship or rights are examined first. Public is not ownerless.
 
-**What we cannot guarantee yet:** anonymity (the repository is public, on GitHub); deleting copies made elsewhere; a private channel (if your complaint cannot be made in public without more exposure, say so minimally and we will look for a suitable route); hosting entities (the Sanctuaries are still being designed); instant replies; payment or reward.
+**What we cannot guarantee yet:** anonymity (the repository is public, on GitHub); deleting copies made elsewhere; removal or anonymisation as a guaranteed result (we try, within what is technically possible and our obligations); a private channel (if your complaint cannot be made in public without more exposure, say so minimally and we will look for a suitable route); hosting entities (the Sanctuaries are still being designed; hosting would not give jurisdiction); instant replies; payment or reward.
 
 **Withdrawal and complaints:** open an issue with the «Withdrawal or complaint» form. You can fix an attribution, hide or remove content, anonymise a contribution, withdraw your participation (no specific item needed; withdrawing does not by itself erase every record, and we will tell you what is kept and why) or contest a misappropriation. Give a minimal reference rather than repeating or linking sensitive data. Withdrawing needs no reason.
