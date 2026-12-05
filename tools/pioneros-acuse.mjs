@@ -17,12 +17,15 @@ const KINDS = [
   { kind: 'oferta', prefix: '[OFERTA]', label: 'aportacion-oferta', what: 'aportación u oferta de recursos' },
   { kind: 'mejora', prefix: '[MEJORA]', label: 'propuesta-mejora', what: 'propuesta de mejora' },
   { kind: 'retirada', prefix: '[RETIRADA]', label: 'retirada-reclamacion', what: 'retirada o reclamación' },
+  // AVISO §3 titles, kept as aliases of the withdrawal channel (no label: an empty label must never match).
+  { kind: 'retirada', prefix: '[BORRADO]', label: null, what: 'retirada o reclamación' },
+  { kind: 'retirada', prefix: '[ERASURE]', label: null, what: 'retirada o reclamación' },
 ];
 
 export function classify(title, labels = []) {
   const t = typeof title === 'string' ? title.trimStart() : '';
   const ls = Array.isArray(labels) ? labels : [];
-  return KINDS.find((k) => t.startsWith(k.prefix) || ls.includes(k.label)) || null;
+  return KINDS.find((k) => t.startsWith(k.prefix) || (typeof k.label === 'string' && k.label !== '' && ls.includes(k.label))) || null;
 }
 
 const INSTANT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/;

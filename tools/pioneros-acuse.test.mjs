@@ -93,6 +93,10 @@ test('workflow: least privilege, pinned checkout, no untrusted ${{ }} inside run
 test('retirada: classified by prefix or label; no PIO-REC; withdrawal needs no reason', () => {
   assert.equal(classify('[RETIRADA] x').kind, 'retirada');
   assert.equal(classify('otra cosa', ['retirada-reclamacion']).kind, 'retirada');
+  assert.equal(classify('[BORRADO] mi nombre').kind, 'retirada', 'AVISO §3 title is the same channel');
+  assert.equal(classify('[ERASURE] my name').kind, 'retirada');
+  assert.equal(classify('otra cosa', ['']), null, 'an empty label matches nothing');
+  assert.equal(classify('otra cosa', [null]), null);
   const r = composeAck({ number: 9, title: '[RETIRADA] x', labels: [], createdAt: '2026-12-05T12:00:00Z' }, {});
   assert.match(r, /retirada o reclamación/);
   assert.match(r, /no necesita motivos/);
