@@ -9,7 +9,7 @@ Cómo usarla:
 1. Elige un trabajo en estado `AVAILABLE` (o `AVAILABLE_WITH_GATES` si cumples sus requisitos). Un trabajo en `HOLD` no se ofrece: su vigencia no está comprobada.
 2. Abre un issue con **«Pionero — Reclamar trabajo»**. Su número es tu `CONTRIBUTION_RECORD_ID` (`PIO-REC-<número>`).
 3. Al terminar, abre **«Pionero — Entregar fruto»** e indica ese mismo `PIO-REC`. La entrega no crea una aportación nueva. Si no reclamaste antes, el número del issue de entrega será tu `PIO-REC`.
-4. Acuse de recibo: **responsable pendiente de asignar** (Proyecto-Rudis #171 PV-03). Mientras no haya responsable no se promete plazo. El acuse registra recepción; no acepta la contribución. Sin responsable asignado no se promete plazo. Un acuse vencido es ACK_OVERDUE: demora del canal, no rechazo ni aceptación.
+4. Acuse de recibo: **responsable pendiente de asignar** (Proyecto-Rudis #171 PV-03). El acuse registra recepción; no acepta la contribución. Sin responsable asignado no se promete plazo. Un acuse vencido es ACK_OVERDUE: demora del canal, no rechazo ni aceptación.
 
 ```text
 CONTRIBUCIÓN != AUTORIDAD · != VOTO · != CIUDADANÍA · != REMUNERACIÓN AUTOMÁTICA
