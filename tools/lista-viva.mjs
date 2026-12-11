@@ -115,7 +115,7 @@ const esc = (s) => String(s).replace(/\|/g, '\\|');
 export function render(doc, today) {
   const L = [];
   const ackLine = doc.ack.owner === 'POLICY_REQUIRED'
-    ? `Acuse de recibo: **responsable pendiente de asignar** (${doc.ack.decided_in}). Mientras no haya responsable no se promete plazo.`
+    ? `Acuse de recibo: **responsable pendiente de asignar** (${doc.ack.decided_in}).`  // the 'no plazo' sentence comes from doc.ack.rule (PIO-002 07-12: it was printed twice)
     : `Acuse de recibo: ${doc.ack.owner} (suplente ${doc.ack.backup}), objetivo ${doc.ack.sla_hours} h.`;
   L.push('# Lista Viva de Pioneros', '');
   L.push('> Archivo generado desde `pioneros/lista-viva.json` con `node tools/lista-viva.mjs`. No lo edites a mano.');

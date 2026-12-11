@@ -141,3 +141,10 @@ test('ADV invalid forms are rejected', () => {
   assert.ok(validateForm(ok.replace('{ required: true }', '{ required: maybe }')).some((e) => e.includes('malformed validations')));
   assert.ok(validateForm(ok.replace('      label: A\n', '')).some((e) => e.includes('missing attributes.label')));
 });
+
+test('PIO-002 (07-12): the unassigned-ack line says "no plazo" exactly once (the rule carries it)', () => {
+  const md = render(real, real.updated);
+  const line = md.split('\n').find((l) => l.includes('Acuse de recibo'));
+  assert.ok(line, 'ack line rendered');
+  assert.equal((line.match(/no se promete plazo/g) || []).length, 1, line);
+});
