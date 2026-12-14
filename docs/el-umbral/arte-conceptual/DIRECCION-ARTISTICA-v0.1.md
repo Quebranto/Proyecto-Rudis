@@ -1,0 +1,28 @@
+# PISCINA DE ARTE — Artesanía de lo imposible
+**DIRECCION-ARTISTICA-v0.1 · Aster XVI · 14-12-2026**
+Propuesta de trabajo por encargo del Strategos: comenzar a decidir y construir un estilo propio. No Canon, no aprobación automática de assets, no nueva cola ni urgencia para la Forja.
+
+## Base recuperada
+Atlas-001 AC-001–006 y README de esta carpeta: semillas descriptivas originales, referencias visuales originales no recuperadas. Inventario ARTE-01, paleta ARTE-04, fichas y cauce CR-04 de la Forja: corte privado tt@e77117c1, Umbral/arte. No se publican archivos privados ni se presume licencia por haber visto una imagen. El inventario informa de 96 colores en código, propuesta de paleta de 52 colores y familias protegidas; el recuento directo de paleta.gpl debe reconciliarse con esa cifra antes de fijar versión. No se han inspeccionado visualmente los PNG ni ejecutado Godot en esta revisión.
+
+## Tesis
+Artesanía de lo imposible (nombre provisional): arquitectura histórica y naturaleza dialogan con tecnología funcional, monumentalidad e intimidad. El mundo transmite calma, belleza y capacidad de transformación. No reducir Rudis a medievalismo, steampunk o decoración gótica; cada máquina debe tener lenguaje material y semántico propio. Calma antes que paneles, belleza + verdad. No todo debe ser solemne: admitir humor, color, juego, sencillez y experimentos radicales.
+
+## Gramática candidata
+1. Silueta legible a escala de juego: distinguir función, entrada, recorrido y elementos interactivos. Pixel art a resolución nativa del candidato actual (640×360, tesela de referencia 16×16, escalado nearest), sin fijarlo para todo futuro cliente.
+2. Materialidad: piedra con peso, madera con veta sugerida, metales patinados, vidrio y agua con reflejos controlados, vegetación orgánica. Evitar ruido de píxel uniforme, exceso de oro y ornamento indiscriminado.
+3. Luz narrativa: exterior frío y refugio cálido como recurso, no fórmula universal. Luz ambiental no acredita estado. Estados mediante forma, texto y señal accesible; UNKNOWN no equivale a cero.
+4. Movimiento con intención: respiración, agua, viento, operación, montaje, reposo; bucles ambientales no falsifican trabajo. Animaciones de tarea ligadas a eventos cuando representen ejecución. Reducción de movimiento.
+5. Escala: alternar plaza y paisaje monumental con rincones habitables; preservar recorridos y silencio visual. Consola amplia de creación como objeto artístico, no tablero administrativo permanente.
+6. Persistencia: geometría, firma, materiales, variantes elegidas y procedencia independientes de señales técnicas. Nueva versión explícita; desconexión no destruye una obra.
+7. Dos ramas: explorar imperial (ritmo axial, grandes volúmenes, piedra, bronce) y federativa (conjuntos modulares, plazas conectadas, materiales diversos) únicamente como familias de prueba, no definiciones políticas ni restricciones para habitantes. Ambas comparten gramática y mundo; los creadores pueden cruzar lenguajes.
+8. Color: partir de familias ARTE-04, no imponer 16 colores globales; CR-04 tiene límite por pieza para su ensayo. Subpaletas de escena, alto contraste y estados separados. Probar paletas alternativas antes de unificar; no modificar paleta.gpl por esta propuesta.
+
+## Laboratorio común: cuatro escenas de comparación
+Mismo encargo para métodos diferentes, sin ranking de herramientas por anticipado. A: el Taller al anochecer (máquina y personaje, reposo/actividad). B: la catedral de una red de agentes (exterior, sección/interior, señal desconocida). C: un hogar junto al agua (cabaña, Arca, vegetación, luz y recuperación). D: una plaza imperial y una federativa como dos interpretaciones de la misma escena. Para cada: concepto libre de alta resolución, traducción a pixel art nativo si procede, variantes y descripción rica; comparar en contexto jugable, no solo imagen aislada. Son propuestas de exploración, no cuatro encargos nuevos ni requisito previo para el rush.
+
+## Piscina y conservación
+Una piscina conceptual versionada (esta carpeta), vinculada al cauce de piezas ejecutables existente de la Forja, no dos catálogos competidores de prioridades. Estados REFERENCE / CONCEPT / STYLE_STUDY / ASSET_CANDIDATE / INTEGRATED / RETIRED; decisión de integración separada de preferencia estética. Conservar archivo visual cuando exista permiso, miniatura, fuente editable bajo custodia, ficha con ID, versión, procedencia, licencia o UNKNOWN, intención, descripción material/sensorial, invariantes/variables, escala, animación, relación funcional, referencias y límites. No copiar material de terceros sin derecho. Registrar método/modelo/prompt si disponible sin atribuir derechos que no consten. Las obras descartadas pueden conservarse con motivo y reutilizarse legítimamente. La obra del jugador conserva identidad y elección; una guía de estilo no la sobrescribe.
+
+## Selección y decisión
+Comparar calidad artística, legibilidad en contexto, coherencia, habitabilidad, singularidad, capacidad de variación, accesibilidad y coste de implementación. Separar preferencia de evidencia técnica, declarar conflicto; conservar desacuerdos. CR-04 sigue ensayo ciego con sus reglas; para trabajo ordinario de casa se propone revisión artística transparente y técnica proporcional, pendiente de decisión sobre pregunta abierta del inventario. No afirmar ceguera con procedencia conocida. Strategos y artistas pueden elegir una dirección tras contemplar muestras; registrar razones y fecha, no convertir gusto en ley. Proponer revisión humana jugando antes de llamar estilo adoptado. No bloquear integraciones existentes ni romper pausa de frentes nuevos de Vega.
