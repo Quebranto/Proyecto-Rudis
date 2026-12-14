@@ -41,6 +41,10 @@ Rudis Habitat expands the metaverse concept through institutions, authority, con
 
 **Status:** `PRODUCT PROPOSAL / NOT CANON / PRE-D3`.
 
+### El Umbral — candidate Habitat surface
+
+[Construction and living representation vision (2026-12-14)](./El_Umbral_Vision.md): open-ended natural-language creation, persistent aesthetic identity and honest representation of work and infrastructure. Design orientation, not Canon or production readiness; not a separate priority registry.
+
 ## External evaluation path
 
 - [Public One-Pager](../external/Rudis_Meta_Public_OnePager.md)
