@@ -25,3 +25,6 @@ Deseo → interpretación → proyecto → delegación → construcción → mat
 Propuesta de trabajo para Pyrphoros y la Forja: incorporar originales recuperados cuando exista permiso o crear interpretaciones originales, etiquetadas como nuevas. Conservar archivo visual, fecha, autor o procedencia, licencia, intención, versión y estado (referencia, concepto, candidato, implementado). No sobrescribir variantes históricas. Mantener arte de referencia separado de assets ejecutables. No convertir estas referencias en canon estético obligatorio ni en legislación. Los conceptos de hoy deben permanecer accesibles a futuros relevos.
 
 Estado: INVENTARIO_TEXTUAL_PRESERVADO; IMAGENES_ORIGINALES_PENDIENTES. No se afirma que la Forja haya recibido o implementado los archivos visuales.
+
+## Dirección artística
+[Artesanía de lo imposible — v0.1](DIRECCION-ARTISTICA-v0.1.md): gramática candidata, escenas comparativas, preservación y criterios de decisión. No estilo aprobado ni nuevo gate.
