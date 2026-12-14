@@ -1,6 +1,6 @@
 {
   "schema": "rudis.pioneros.lista-viva/v2",
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "maintainer": "Faber (Forja) — candidato; la disposición corresponde a la Asamblea",
   "status_values": [
     "AVAILABLE",
@@ -19,7 +19,7 @@
       ],
       "status": "AVAILABLE",
       "what_rudis_needs": "Los entregables 1 y 2 de #55: un mapa de fronteras de confianza y un árbol de ataques para Sybil, colusión, host-root, doble cómputo, evidencia reutilizada, sustitución de proveedor y telemetría fabricada.",
-      "why_now": "El sistema de Pioneros (#100) no puede abrirse de verdad sin saber cómo se falsifica una contribución. #55 lleva abierto desde el 05-09 sin entregables.",
+      "why_now": "El sistema de Pioneros (#100) no puede abrirse de verdad sin saber cómo se falsifica una contribución. #55 se abrió el 30-08-2026, no tiene actividad desde el 05-09 y sigue sin entregables.",
       "may_build": "Documento Markdown con diagrama (texto o Mermaid), casos adversariales en prosa o fixtures JSON ficticios.",
       "must_not_build": "Umbrales de sanción, puntuaciones de fraude o reglas automáticas: todo umbral no decidido se marca POLICY_REQUIRED. Nada de datos reales de personas.",
       "dependencies": [
@@ -27,7 +27,7 @@
         "#100"
       ],
       "acceptance_properties": [
-        "cubre los 8 vectores de #55",
+        "cubre la cobertura mínima de #55 (Sybil, colusión, host-root, doble cómputo, evidencia reutilizada/replay, sustitución de proveedor/dispositivo, telemetría fabricada, falsos positivos, fronteras de privacidad y relación con ResourcePolicy/SandboxExecutor)",
         "cada umbral abierto marcado POLICY_REQUIRED",
         "invariantes de #55 respetados (FraudSignal != guilt)"
       ],
@@ -35,14 +35,14 @@
       "review_route": "Revisión adversarial por Limes Vigil (origen de la reserva) y un segundo revisor distinto del autor.",
       "decision_route": "Asamblea, por referencia en #55.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID; la autoría se conserva aunque no se adopte.",
-      "verified_at": "2026-12-01",
-      "review_due": "2026-12-16",
-      "scope_version": 1,
+      "verified_at": "2026-12-13",
+      "review_due": "2026-12-27",
+      "scope_version": 2,
       "superseded_by": null,
       "evidence_sources": [
         {
           "ref": "Proyecto-Rudis #55",
-          "observed": "abierto; 0 de 6 entregables"
+          "observed": "abierto el 2026-08-30; último comentario 2026-09-05; 2 comentarios, ninguno entrega ninguno de los 6 entregables (0 de 6) — reverificado 2026-12-13"
         }
       ]
     },
@@ -56,7 +56,7 @@
       ],
       "status": "AVAILABLE",
       "what_rudis_needs": "Que alguien que no conoce Rudis intente, en 30 minutos, responder: qué proyectos están abiertos, qué puede aportar, qué evidencia debe adjuntar y qué NO obtiene por aportar (objetivo literal de #100). Que anote dónde se perdió.",
-      "why_now": "Nadie de fuera ha completado nunca la entrada; no sabemos dónde falla.",
+      "why_now": "Solo hay evidencia parcial de onboarding (07-12, lector nuevo no humano del mismo proveedor que Faber, 30–40 min hasta saber qué tarea coger); sigue faltando un recorrido completo de alguien realmente nuevo y externo. No consta ningún CONTRIBUTION_RECORD_ID emitido.",
       "may_build": "Informe de recorrido con minutos, tropiezos y propuestas de texto; propuestas de cambio a 00_START_HERE, TOUR o PIONEROS.",
       "must_not_build": "Reescrituras del Canon: las propuestas a textos normativos van como enmienda, no como cambio directo.",
       "dependencies": [
@@ -71,18 +71,22 @@
       "review_route": "Secretaría (Aster) y Faber.",
       "decision_route": "Los cambios de texto resultantes van a la Asamblea.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID; los recorridos no se fusionan entre sí.",
-      "verified_at": "2026-12-01",
-      "review_due": "2026-12-16",
-      "scope_version": 1,
+      "verified_at": "2026-12-13",
+      "review_due": "2026-12-20",
+      "scope_version": 2,
       "superseded_by": null,
       "evidence_sources": [
         {
-          "ref": "Proyecto-Rudis #100",
-          "observed": "salida «onboarding 30 min» no construida"
+          "ref": "Proyecto-Rudis #171, comentario 7493278717 (2026-12-07)",
+          "observed": "evidencia parcial de onboarding; PIO-002 sigue AVAILABLE, hace falta alguien de verdad nuevo"
         },
         {
           "ref": "REGISTRO-VIVO-Aportaciones-Pioneras.md",
-          "observed": "0 CONTRIBUTION_RECORD_ID"
+          "observed": "sin entradas de aportaciones; 0 CONTRIBUTION_RECORD_ID registrados — reverificado 2026-12-13"
+        },
+        {
+          "ref": "Proyecto-Rudis #100",
+          "observed": "abierto; último comentario 2026-12-01 enlaza el candidato Pioneros v2 a #170/#171; la salida de onboarding sigue sin cerrarse"
         }
       ]
     },
@@ -107,14 +111,14 @@
       "review_route": "Un revisor bilingüe distinto del traductor.",
       "decision_route": "Secretaría registra; la versión española sigue siendo la única normativa.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID.",
-      "verified_at": "2026-12-01",
-      "review_due": "2026-12-16",
+      "verified_at": "2026-12-13",
+      "review_due": "2026-12-27",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
         {
           "ref": "Quebranto-25 (canon)",
-          "observed": "sin versión _EN"
+          "observed": "en main (copia local 24dee05, 2026-12-11) solo consta la versión en español; sin archivo *_EN de Quebranto-25 — reverificado 2026-12-13"
         }
       ]
     },
@@ -127,7 +131,7 @@
       ],
       "status": "AVAILABLE",
       "what_rudis_needs": "Elegir una afirmación de los artículos del Palacio Evolutivo e intentar romperla: contraejemplo, caso límite o evidencia externa.",
-      "why_now": "El Canon pide falsación externa (Palacio Evolutivo, Artículo 09 «Acreditar desde fuera»); toda la crítica actual viene de dentro.",
+      "why_now": "El Artículo 09 del Palacio Evolutivo («Acreditar desde fuera») defiende la acreditación independiente, pero es un borrador bajo réplica, no Canon; la falsación externa sigue siendo el trabajo pedido y no consta ninguna entregada.",
       "may_build": "Ensayo o caso reproducible; propuesta de enmienda si procede.",
       "must_not_build": "Cambios directos a los artículos.",
       "dependencies": [],
@@ -140,14 +144,14 @@
       "review_route": "Aletheion o Élenchos (falsación) y el autor del artículo, si existe.",
       "decision_route": "Asamblea, si se propone enmienda.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID; una falsación útil cuenta como construcción (PIONEROS_ES §5).",
-      "verified_at": "2026-12-01",
-      "review_due": "2026-12-16",
-      "scope_version": 1,
+      "verified_at": "2026-12-13",
+      "review_due": "2026-12-27",
+      "scope_version": 2,
       "superseded_by": null,
       "evidence_sources": [
         {
-          "ref": "Palacio Evolutivo — Artículo 09 «Acreditar desde fuera»",
-          "observed": "vigente en canon"
+          "ref": "Palacio Evolutivo - Articulo 09 - Acreditar desde fuera.md",
+          "observed": "presente en main; su cabecera dice Estado: BORRADOR BAJO RÉPLICA, Naturaleza: investigación; no Canon, no política, no autorización — reverificado 2026-12-13"
         }
       ]
     },
@@ -180,14 +184,14 @@
       "review_route": "Secretaría registra; la revisión no se edita.",
       "decision_route": "Asamblea, si el dictamen pide reapertura.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID; publicación solo con autorización del autor.",
-      "verified_at": "2026-12-01",
-      "review_due": "2026-12-16",
+      "verified_at": "2026-12-13",
+      "review_due": "2026-12-27",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
         {
-          "ref": "Proyecto-Rudis #162, #163, #155–#157",
-          "observed": "cerrados con resolución pública"
+          "ref": "Proyecto-Rudis #162, #163, #155, #156, #157",
+          "observed": "cerrados con resolución pública (2026-11-30; #157 actualizado 2026-12-01); sin revisión externa registrada en el Registro de Aportaciones — reverificado 2026-12-13"
         }
       ]
     },
@@ -198,9 +202,9 @@
         "CODE",
         "TESTS"
       ],
-      "status": "AVAILABLE_WITH_GATES",
+      "status": "HOLD",
       "what_rudis_needs": "Tests, reataques y reparaciones sobre el código de la Forja.",
-      "why_now": "La Forja tiene PR abiertas que necesitan reataque o tests por alguien distinto del autor. El subtrabajo concreto se acota al conceder el acceso; ningún trabajo bloqueado por política (p. ej., oráculos POLICY_REQUIRED) se ofrece como disponible.",
+      "why_now": "La afirmación anterior («53 PR abiertas» en el repositorio privado de la Forja, 01-12) no puede reverificarse desde la superficie pública. Hasta que la Forja confirme vigencia y subalcance concreto, no se ofrece como disponible: NOT_VERIFIED_FROM_PUBLIC_SURFACE.",
       "may_build": "Tras el acceso: tests, reproductores y PR con evidencia, bajo CONTRIBUTOR-AGREEMENT.md.",
       "must_not_build": "Nada que exija secretos, acceso al servidor D2 o datos de entidades alojadas.",
       "dependencies": [
@@ -215,14 +219,14 @@
       "review_route": "Reataque por un miembro de la Forja distinto del autor.",
       "decision_route": "Integración solo con delegación expresa; adopción por la Asamblea cuando corresponda.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID.",
-      "verified_at": "2026-12-01",
-      "review_due": "2026-12-16",
-      "scope_version": 1,
+      "verified_at": "2026-12-13",
+      "review_due": "2026-12-20",
+      "scope_version": 2,
       "superseded_by": null,
       "evidence_sources": [
         {
-          "ref": "repositorio de la Forja",
-          "observed": "privado; 53 PR abiertas"
+          "ref": "superficie pública de Proyecto-Rudis",
+          "observed": "NOT_VERIFIED_FROM_PUBLIC_SURFACE: el recuento de PR del repositorio privado de la Forja no es comprobable públicamente; última afirmación publicada: 53 PR abiertas el 2026-12-01, sin reverificar"
         }
       ]
     },
@@ -237,8 +241,8 @@
         "ECONOMIC / MONETARY OFFER"
       ],
       "status": "INTAKE_ONLY",
-      "what_rudis_needs": "Poder recibir y registrar ofertas sin tomar posesión de nada (intake universal, orden del Strategos del 24-09).",
-      "why_now": "Hoy no hay ninguna puerta para ofrecer recursos.",
+      "what_rudis_needs": "Recibir y registrar ofertas sin tomar posesión de nada (intake universal, orden del Strategos del 24-09), usando la plantilla pública «Aportación u oferta de recursos» ya existente.",
+      "why_now": "La puerta de intake ya existe como plantilla pública de oferta con acuse automático (fusionada el 03-12 en #170), pero sigue sin autoridad económica competente: las ofertas se registran en HOLD / ROUTE y no se aceptan materialmente. No consta ninguna oferta recibida.",
       "may_build": "Una ficha de oferta con condiciones, derechos y caducidad.",
       "must_not_build": "Aceptación material, pagos, cuentas o tokens: OFFER != ACCEPTANCE.",
       "dependencies": [
@@ -252,14 +256,22 @@
       "review_route": "Strategos.",
       "decision_route": "Autoridad económica competente; mientras no exista, HOLD.",
       "after_delivery": "Recibo y registro; ninguna aceptación implícita.",
-      "verified_at": "2026-12-01",
-      "review_due": "2026-12-16",
-      "scope_version": 1,
+      "verified_at": "2026-12-13",
+      "review_due": "2026-12-27",
+      "scope_version": 2,
       "superseded_by": null,
       "evidence_sources": [
         {
+          "ref": ".github/ISSUE_TEMPLATE/aportacion-oferta.yml + .github/workflows/pioneros-acuse.yml",
+          "observed": "presentes en main; la plantilla declara OFFER != ACCEPTANCE y registro en HOLD / ROUTE con acuse — reverificado 2026-12-13"
+        },
+        {
+          "ref": "Proyecto-Rudis #171, comentario 7394487000 (2026-12-03)",
+          "observed": "Pioneros v2 (#170) fusionado por disposición del Strategos; sigue sin plazo ni responsables humanos (PV-03)"
+        },
+        {
           "ref": "REGISTRO-VIVO-Proyectos-Voluntarios-Pioneros-D2.md §M0-P030",
-          "observed": "intake universal QUEUED_GATED, no construido"
+          "observed": "intake universal QUEUED_GATED en el registro de prioridades; la puerta de registro existe, la aceptación material sigue bloqueada"
         }
       ]
     }
@@ -271,7 +283,7 @@
   "operational_decision": [
     "REGISTRO-VIVO-Proyectos-Voluntarios-Pioneros-D2.md §M0-P030 (WP3)",
     "Proyecto-Rudis #100 (Entry Contract, RATIFY 12-09)",
-    "Proyecto-Rudis #171 (Pioneros v2, pendiente)"
+    "Proyecto-Rudis #171 (Pioneros v2 fusionado en main el 2026-12-03 por disposición del Strategos, PR #170; ronda #171 sigue abierta y PV-03 sigue sin responsables humanos ni plazo)"
   ],
   "ack": {
     "owner": "POLICY_REQUIRED",
