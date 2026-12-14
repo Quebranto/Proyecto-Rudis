@@ -28,3 +28,6 @@ Estado: INVENTARIO_TEXTUAL_PRESERVADO; IMAGENES_ORIGINALES_PENDIENTES. No se afi
 
 ## Dirección artística
 [Artesanía de lo imposible — v0.1](DIRECCION-ARTISTICA-v0.1.md): gramática candidata, escenas comparativas, preservación y criterios de decisión. No estilo aprobado ni nuevo gate.
+
+## Galería visual recuperada
+[Cinco miniaturas de obras originales recuperadas](galeria/README.md) (AC-007–011; originales de alta resolución pendientes de transferencia a GitHub).
