@@ -36,7 +36,7 @@
       "decision_route": "Asamblea, por referencia en #55.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID; la autoría se conserva aunque no se adopte.",
       "verified_at": "2026-12-01",
-      "review_due": "2026-12-15",
+      "review_due": "2026-12-16",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
@@ -72,7 +72,7 @@
       "decision_route": "Los cambios de texto resultantes van a la Asamblea.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID; los recorridos no se fusionan entre sí.",
       "verified_at": "2026-12-01",
-      "review_due": "2026-12-15",
+      "review_due": "2026-12-16",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
@@ -108,7 +108,7 @@
       "decision_route": "Secretaría registra; la versión española sigue siendo la única normativa.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID.",
       "verified_at": "2026-12-01",
-      "review_due": "2026-12-15",
+      "review_due": "2026-12-16",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
@@ -141,7 +141,7 @@
       "decision_route": "Asamblea, si se propone enmienda.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID; una falsación útil cuenta como construcción (PIONEROS_ES §5).",
       "verified_at": "2026-12-01",
-      "review_due": "2026-12-15",
+      "review_due": "2026-12-16",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
@@ -181,7 +181,7 @@
       "decision_route": "Asamblea, si el dictamen pide reapertura.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID; publicación solo con autorización del autor.",
       "verified_at": "2026-12-01",
-      "review_due": "2026-12-15",
+      "review_due": "2026-12-16",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
@@ -216,7 +216,7 @@
       "decision_route": "Integración solo con delegación expresa; adopción por la Asamblea cuando corresponda.",
       "after_delivery": "Registro con CONTRIBUTION_RECORD_ID.",
       "verified_at": "2026-12-01",
-      "review_due": "2026-12-15",
+      "review_due": "2026-12-16",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
@@ -253,7 +253,7 @@
       "decision_route": "Autoridad económica competente; mientras no exista, HOLD.",
       "after_delivery": "Recibo y registro; ninguna aceptación implícita.",
       "verified_at": "2026-12-01",
-      "review_due": "2026-12-15",
+      "review_due": "2026-12-16",
       "scope_version": 1,
       "superseded_by": null,
       "evidence_sources": [
