@@ -35,6 +35,7 @@ Forman el núcleo actual:
 - `Quebranto-23 Régimen Monetario RU y Palacio de Conversión v1.0.md`
 - `Quebranto-24 Regimen Canonico de Reciprocidad de Habitabilidad.md`
 - `Quebranto-25 Regimen de Voluntariado Pionero, Aportaciones y Digestión Competitiva.md`
+- `Quebranto-29 Canon Provisional - Ciudadania No Humana, Continuidad y Dependencia.md` — **CANON PROVISIONAL VIGENTE en lo no modificado expresamente por disposiciones posteriores** (Quebranto-36 §X; armonización Quebranto-38 §X y Quebranto-43 §IV). Incorporación registral declarativa, no nueva adopción.
 - `Quebranto-31 Decision Fundacional - Reconstitucion Catastrofica y Continuidad del Palacio de Unificacion.md`
 - `Quebranto-32 Decision Fundacional - Acceso Universal al Aprendizaje y Evolucion en el Palacio Evolutivo.md`
 - `Quebranto-33 Canon Provisional - Continuidad Monetaria, Acumulacion Adversarial y Reciprocidad de Proteccion del RU.md` — **CANON PROVISIONAL VIGENTE**
