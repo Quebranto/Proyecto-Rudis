@@ -5,7 +5,10 @@ import { validate, render, effective, ackStatus, validateForm, REQUIRED } from '
 
 const real = JSON.parse(readFileSync(new URL('../pioneros/lista-viva.json', import.meta.url), 'utf8'));
 const clone = () => JSON.parse(JSON.stringify(real));
-const T = '2026-12-01';
+// Dates come from the data, not from the calendar of the day the test was written (D03c, #194):
+// T = the list's own verification day; a stale day = the day after an item's review_due.
+const T = real.updated;
+const dayAfter = (d) => new Date(Date.parse(d + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10);
 
 test('the published list is valid and fully current on its verification day', () => {
   assert.deepEqual(validate(real, T), []);
@@ -32,7 +35,7 @@ test('unknown status, duplicate and malformed ids are rejected', () => {
 // Hephaestus #170: LIST FORMAT VALID != LIVE SCOPE VERIFIED.
 test('ADV stale list: an overdue item is HOLD, never AVAILABLE', () => {
   const it = clone().items[0];
-  const e = effective(it, '2026-12-16');
+  const e = effective(it, dayAfter(it.review_due));
   assert.equal(e.status, 'HOLD');
   assert.ok(e.reasons.some((r) => r.includes('overdue')));
 });
@@ -119,7 +122,7 @@ test('render never promises a deadline while the ack owner is unassigned', () =>
 
 test('render shows HOLD with its reason for a stale item and escapes pipes', () => {
   const d = clone(); d.items[0].title = 'a | b';
-  const md = render(d, '2026-12-20');
+  const md = render(d, dayAfter(d.items[0].review_due));
   assert.ok(md.includes('a \\| b'));
   assert.ok(md.includes('> **HOLD:** review overdue since'));
 });
