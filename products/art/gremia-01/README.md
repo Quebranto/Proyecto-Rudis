@@ -1,0 +1,14 @@
+# GREMIA-01 — Dirección artística candidata: ciberpunk victoriano
+15-12-2026 · Aster XVI · Concept art original esquemático, no assets finales ni estilo impuesto.
+## Hábitat
+![Hábitat](habitat.svg)
+Una estación de llegada acogedora: ladrillo, latón, faroles cálidos, vegetación, terminales de cobre y cristal. El rincón personal permanece tranquilo, incluso si el exterior está activo.
+## Construcción
+![Construcción](construction.svg)
+Yunque: ladrillo, grúas, raíles, hornos ámbar y maquinaria reparable. Telar: cristal, cobre, conductos de datos cian y telares luminosos. Obreros consultan planos, trasladan piezas, ensamblan, inspeccionan, descansan. La luz señala actividad observada o simulación explícita, nunca autoridad.
+## Tormentas
+![Tormentas](storms.svg)
+Observatorio con cúpula de cristal, torres de instrumentos, mapas de señales, cámaras de pruebas. Relámpagos abstractos y pulsos cian como metáfora de evidencia; sin destellos rápidos, alternativa estática y textual. Cielo despejado no equivale a seguridad.
+## Gramática común
+Paleta candidata 16 colores: #151923, #222c38, #344652, #53656a, #82918a, #c8c0a0, #e6d9b2, #5c4142, #995c44, #bf884e, #e8bb6a, #f6e5a0, #305a64, #4b9b9b, #83ddd1, #ac748c. Siluetas de arquitectura victoriana, cableado visible, tecnología distribuida; no copiar franquicias. Pixel art a resolución nativa; tesela 16x16, figura de referencia 16x24, escalado entero nearest-neighbor; adaptar al sistema existente antes de cambiarlo. Materiales comunes: piedra, hierro, cobre, latón, vidrio, madera, vegetación. Ámbar = iluminación material, cian = representación de información, magenta como acento opcional; estados siempre con texto/icono, nunca solo color. Animación de trabajo: 2–6 cuadros de reposo, lectura, traslado, operación y mantenimiento, sincronización con hitos reales cuando proceda. Humo, partículas y movimiento opcionales; sin obligar a GPU ni generar actividad ficticia. Imperial: monumentalidad y simetría; federativa: talleres de escala variada y diversidad local; solo perfiles estéticos, no diferencias jurídicas. Preservar cada obra con autoría, perfil, versión, manifestación y posibilidades de retorno. Otras direcciones artísticas pueden coexistir. No sustituir estilo ya aprobado sin prueba humana.
+Estas tres imágenes SVG vectoriales de cuadrícula son originales de esta intervención, guardadas como archivos de referencia renderizables, no sprites PNG listos para Godot. Las referencias externas vistas durante el estudio no se redistribuyen sin verificar derechos. La Forja puede reinterpretar, convertir a PNG y elaborar variantes; mantener procedencia y revisar licencias antes de uso comercial.
