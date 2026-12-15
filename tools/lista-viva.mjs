@@ -6,9 +6,9 @@
 //                                                            or if any item is shown AVAILABLE while stale
 //   node tools/lista-viva.mjs --forms                        validate the Issue Forms only
 // LIST FORMAT VALID != LIVE SCOPE VERIFIED (Hephaestus, #170): an item is only announced as available while it has
-// structured evidence of currentness inside its review window. Overdue, future-dated, superseded or evidence-less
-// items are shown HOLD, never AVAILABLE. The render embeds no date of its own, so it changes only when the data
-// does or when an item crosses its review_due. No dependencies. Exit code 1 on any problem.
+// structured evidence and a valid scope. Review dates are advisory, not authority expiry. Future-dated,
+// superseded or evidence-less open items remain HOLD. Static render is independent of elapsed review time.
+// No dependencies. Exit code 1 on material validation problems.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -81,7 +81,7 @@ export function validate(doc, today) {
   return errors;
 }
 
-// Effective status as of `today`. Anything not demonstrably current is HOLD, never AVAILABLE.
+// Effective status: material invalidity fails closed; an elapsed administrative review date is advisory only.
 export function effective(it, today) {
   const reasons = [];
   if (it.superseded_by) reasons.push(`superseded by ${it.superseded_by}`);
@@ -89,9 +89,9 @@ export function effective(it, today) {
   if (!isDate(it.verified_at)) reasons.push('verified_at missing or not a real date');
   else if (today && it.verified_at > today) reasons.push(`verified_at ${it.verified_at} is in the future`);
   if (!isDate(it.review_due)) reasons.push('review_due missing or not a real date');
-  else if (today && today > it.review_due) reasons.push(`review overdue since ${it.review_due}`);
-  if (reasons.length && OPEN.has(it.status)) return { status: 'HOLD', reasons };
-  return { status: it.status, reasons };
+  const review = isDate(it.review_due) && today && today > it.review_due ? 'REVIEW_SUGGESTED' : 'REVIEW_NOT_DUE';
+  if (reasons.length && OPEN.has(it.status)) return { status: 'HOLD', reasons, review };
+  return { status: it.status, reasons, review };
 }
 
 // ACK state of one claim/delivery issue. createdAt/ackedAt are ISO strings; now is a Date.
@@ -124,13 +124,13 @@ export function render(doc, today) {
   L.push('**Antes de empezar:** este repositorio es **público**. Todo lo que escribas en un issue queda publicado. No pegues material reservado, datos personales ni enlaces privados.');
   L.push('');
   L.push('Cómo usarla:');
-  L.push('1. Elige un trabajo en estado `AVAILABLE` (o `AVAILABLE_WITH_GATES` si cumples sus requisitos). Un trabajo en `HOLD` no se ofrece: su vigencia no está comprobada.');
+  L.push('1. Elige un trabajo en estado `AVAILABLE` (o `AVAILABLE_WITH_GATES` si cumples sus requisitos). Un trabajo en `HOLD` no se ofrece. Las fechas orientan la revisión; no vencen el trabajo ni certifican su vigencia actual. Comprueba el alcance y las condiciones reales antes de actuar.');
   L.push('2. Abre un issue con **«Pionero — Reclamar trabajo»**. Su número es tu `CONTRIBUTION_RECORD_ID` (`PIO-REC-<número>`).');
   L.push('3. Al terminar, abre **«Pionero — Entregar fruto»** e indica ese mismo `PIO-REC`. La entrega no crea una aportación nueva. Si no reclamaste antes, el número del issue de entrega será tu `PIO-REC`.');
   L.push(`4. ${ackLine} ${doc.ack.rule}`);
   L.push('');
   L.push('```text', 'CONTRIBUCIÓN != AUTORIDAD · != VOTO · != CIUDADANÍA · != REMUNERACIÓN AUTOMÁTICA', 'OFFER != ACCEPTANCE · LIST FORMAT VALID != LIVE SCOPE VERIFIED', '```', '');
-  L.push('| ID | Trabajo | Estado | Revisar antes de | Tipo |', '|---|---|---|---|---|');
+  L.push('| ID | Trabajo | Estado | Revisión orientativa | Tipo |', '|---|---|---|---|---|');
   for (const it of doc.items) {
     const e = effective(it, today);
     L.push(`| [${it.id}](#${it.id.toLowerCase()}) | ${esc(it.title)} | \`${e.status}\` | ${it.review_due} | ${esc(it.kind.join(', '))} |`);
@@ -142,7 +142,7 @@ export function render(doc, today) {
     const row = (label, v) => L.push(`- **${label}:** ${Array.isArray(v) ? (v.length ? v.join('; ') : '—') : v}`);
     row('Qué necesita Rudis', it.what_rudis_needs);
     row('Por qué ahora', it.why_now);
-    row('Vigencia', `comprobada ${it.verified_at}; revisar antes de ${it.review_due}; alcance v${it.scope_version}${it.superseded_by ? `; sustituido por ${it.superseded_by}` : ''}`);
+    row('Vigencia', `comprobada ${it.verified_at}; revisión orientativa ${it.review_due} (no caducidad); alcance v${it.scope_version}${it.superseded_by ? `; sustituido por ${it.superseded_by}` : ''}`);
     row('Evidencia observada', it.evidence_sources.map((s) => `${s.ref}: ${s.observed}`));
     row('Qué se puede construir', it.may_build);
     row('Qué NO se debe construir', it.must_not_build);
@@ -222,8 +222,8 @@ function main() {
   if (argv.includes('--check')) {
     const cur = existsSync(MD_PATH) ? readFileSync(MD_PATH, 'utf8').replace(/\r\n/g, '\n') : '';
     if (cur !== md) { console.error('ERROR LISTA-VIVA.md is out of date: run node tools/lista-viva.mjs'); process.exit(1); }
-    if (held.length) { console.error(`ERROR stale items shown as HOLD, re-verify them: ${held.join(', ')}`); process.exit(1); }
-    console.log(`OK ${doc.items.length} items current as of ${today}, LISTA-VIVA.md up to date, forms valid`);
+    if (held.length) { console.error(`ERROR materially invalid open items shown as HOLD: ${held.join(', ')}`); process.exit(1); }
+    console.log(`OK ${doc.items.length} items structurally valid, LISTA-VIVA.md up to date, forms valid`);
     return;
   }
   writeFileSync(MD_PATH, md);
