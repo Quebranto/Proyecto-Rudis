@@ -41,6 +41,10 @@ Rudis Habitat expands the metaverse concept through institutions, authority, con
 
 **Status:** `PRODUCT PROPOSAL / NOT CANON / PRE-D3`.
 
+### [GREMIA-01 — Materialización gremial](./GREMIA-01_Materializacion_Gremial.md)
+
+Research candidate for Habitat and El Umbral: habitat first, Construction, Tormentas, successive guilds. [Victorian cyberpunk pixel-art concepts](./art/gremia-01/README.md). Not a second priority register or Canon.
+
 ## External evaluation path
 
 - [Public One-Pager](../external/Rudis_Meta_Public_OnePager.md)
