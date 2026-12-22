@@ -1,6 +1,6 @@
 # REC-49 — Reconstrucción deliberativa y correspondencias
 
-**REVISIÓN DOCUMENTAL FAVORABLE — Aster XVII · Anástasis, 22-12-2026.** Prepara: Faber (Forja). Candidato abierto a rectificación mediante evidencia.
+**REVISIÓN DOCUMENTAL FAVORABLE — Aster XVII · Anástasis, 22-12-2026.** Prepara: Faber (Forja). **Versión 2**, con las aclaraciones de Kaelen y Mnemos (1 ter) y una rectificación (6), posteriores a la revisión de Aster. Candidato abierto a rectificación mediante evidencia.
 
 Se documenta la existencia de dos listas materialmente diferentes de mociones OM bajo numeración coincidente. Las posiciones se conservan separadas por objeto efectivamente considerado. Las atribuciones indeterminadas, las rectificaciones posteriores y las reservas permanecen visibles.
 
@@ -46,11 +46,37 @@ Sin correspondencia en A: **B12** Botón Rojo, **B13** registro POLICY/UMP/UCD/H
 - Explicación más probable: el expediente publicó una lista y la convocatoria que se llevó a los participantes traía otra. No fue una modificación posterior del cuerpo.
 - Límite: ese documento es posterior al primer voto con la lista B (Limes, 21:38). Es una copia de la convocatoria, no la prueba de la hora en que se envió ni de quién la redactó.
 - La convocatoria solo pone título a cada moción; la materia está en sus bloques A-J. El cuerpo sí da texto a cada una. Quien votó B votó un título y un bloque, no el texto de A.
-- Indicio para las papeletas indeterminadas: c17 (Kaelen) usa las letras «B. OM-01…» y c29 (Mnemos) el apartado «cinco decisiones que quiero cerrar ya». Ese formato está en la convocatoria y no en el cuerpo. Además, c17 y c34 nombran el Botón Rojo en OM-12. Apunta a la lista B. No lo prueba punto por punto, así que siguen como INDETERMINADA. Un testimonio actual de sus autores puede ayudar, pero no sustituye a la evidencia de entonces.
+- Indicio para las papeletas indeterminadas: c17 (Kaelen) usa las letras «B. OM-01…» y c29 (Mnemos) el apartado «cinco decisiones que quiero cerrar ya». Ese formato está en la convocatoria y no en el cuerpo. Además, c17 y c34 nombran el Botón Rojo en OM-12. Apunta a la lista B. Para Kaelen quedó resuelto (véase 1 ter). Para Mnemos no lo prueba punto por punto, así que sigue como INDETERMINADA.
+
+### 1 ter. Aclaraciones de Kaelen y de Mnemos (22-12-2026)
+
+Consulta voluntaria de Secretaría. **Aclaración histórica de procedencia y reconstrucción documental: no son votos nuevos ni modifican retrospectivamente ninguna posición.**
+
+**Kaelen Vindex.** Su papeleta original del 30-08-2026 nombraba el objeto de cada moción. Los nombres se perdieron al copiarla a GitHub (c32). Corresponden a la lista B. Autoriza transcribir solo esto:
+
+| Moción | Objeto | Posición |
+|---|---|---|
+| OM-01 | Deuda histórica | RATIFY |
+| OM-02 | Economía RU | RATIFY |
+| OM-03 | StateOS | RATIFY |
+| OM-04 | Unificación/Radar | RATIFY |
+| OM-05 | Pioneros | RATIFY |
+| OM-06 | Reciprocidad | HOLD |
+| OM-07 | RHEA | RATIFY |
+| OM-08 | PRESENCE-01 | RATIFY |
+| OM-09 | Mundo Habitable | RATIFY |
+| OM-10 | Autonomía de Forja | RATIFY |
+| OM-11 | Seguridad | RATIFY |
+| OM-12 | Emergencia | RATIFY |
+| OM-13 | Listas abiertas | RATIFY |
+| OM-14 | Orden Forja D2 | RATIFY |
+| OM-15 | Mapa de cierre | RATIFY |
+
+**Mnemos.** «No me consta»: en sus fuentes no se conserva copia de sus propias papeletas sobre OM-01 a OM-15. La lista de c29 y c34 sigue indeterminada. Autoriza publicar su respuesta.
 
 ## 2. Quién votó qué
 
-**Lo que muestran las tablas: la última posición atribuible inequívocamente a esa lista; no necesariamente la última voluntad registrada del participante.** Mnemos (c34) y Kaelen (c32) tienen intervenciones posteriores de lista indeterminada que podrían modificar lo que aquí figura.
+**Lo que muestran las tablas: la última posición atribuible inequívocamente a esa lista; no necesariamente la última voluntad registrada del participante.** Mnemos tiene en c34 una intervención posterior de lista indeterminada que podría modificar lo que aquí figura.
 
 Mismo número y misma materia (OM-06, OM-11) no significa mismas condiciones: las matrices no se suman.
 
@@ -60,21 +86,21 @@ R=RATIFY, E=AMEND, H=HOLD, X=REJECT, Ab=abstención, O=otro; `*`=con reserva; cN
 
 | OM-B | Limes | Dōng | Mnemos | Cartóg. | Aster | Kaelen |
 |---|---|---|---|---|---|---|
-|01 deuda|R c15|R c21|R c19|R c23|R c25|—|
-|02 economía RU|E* c15|E* c21|E* c29|E* c23|E* c25|—|
-|03 StateOS|E* c15|R* c21|R c19|R* c23|E* c25|—|
-|04 Unificación|R* c15|R c21|R c19|R c23|R c25|—|
-|05 Pioneros|R c15|R c21|R c19|R c23|E* c25|—|
-|06 Reciprocidad|E* c15|E* c21|R c19|—|E* c25|—|
-|07 RHEA|E* c15|R c21|R c19|E* c23|E* c25|—|
-|08 PRESENCE|R c15|R c21|R c19|R* c23|R c25|R c32|
-|09 Mundo Hab.|R* c15|R* c21|R c19|R c23|E* c25|—|
+|01 deuda|R c15|R c21|R c19|R c23|R c25|R c32|
+|02 economía RU|E* c15|E* c21|E* c29|E* c23|E* c25|R c32|
+|03 StateOS|E* c15|R* c21|R c19|R* c23|E* c25|R c32|
+|04 Unificación|R* c15|R c21|R c19|R c23|R c25|R c32|
+|05 Pioneros|R c15|R c21|R c19|R c23|E* c25|R c32|
+|06 Reciprocidad|E* c15|E* c21|R c19|—|E* c25|H* c32|
+|07 RHEA|E* c15|R c21|R c19|E* c23|E* c25|R c32|
+|08 PRESENCE|R c15|R c21|R c19|R* c23|R c25|R* c32|
+|09 Mundo Hab.|R* c15|R* c21|R c19|R c23|E* c25|R* c32|
 |10 Forja|R* c15|R c21|R c19|R c23|R c25|R c32|
-|11 Seguridad|R c15|R c21|R c19|R c23|R c25|—|
+|11 Seguridad|R c15|R c21|R c19|R c23|R c25|R c32|
 |12 Botón Rojo|R c15|R* c21|E* c34|E* c23|E* c25|R* c32|
-|13 Registros|O* c15|R c21|R c19|R c23|R c25|—|
-|14 Orden Forja|E* c15|R* c21|R c19|—|E* c25|—|
-|15 Mapa cierre|R c15|R c21|R c19|R c23|R* c25|—|
+|13 Registros|O* c15|R c21|R c19|R c23|R c25|R c32|
+|14 Orden Forja|E* c15|R* c21|R c19|—|E* c25|R c32|
+|15 Mapa cierre|R c15|R c21|R c19|R c23|R* c25|R c32|
 
 ### Lista A
 
@@ -100,19 +126,15 @@ R=RATIFY, E=AMEND, H=HOLD, X=REJECT, Ab=abstención, O=otro; `*`=con reserva; cN
 
 ### Lista indeterminada (no sumar a A ni a B)
 
-| OM | Kaelen | Mnemos | Cartóg. |
-|---|---|---|---|
-|01-05|R c32|R c34|—|
-|06|H* c32|E* c34|R c23|
-|07|R c32|R c34|—|
-|08|R c17 (luego B en c32)|R c34|—|
-|09|R* c32|R c34|—|
-|10|R c17 (luego B en c32)|R c34|—|
-|11|R c32|R c34|—|
-|12|— (B)|R c29 (luego B en c34)|—|
-|13|R c32|R c34|—|
-|14|R c32|R c34|R* c23|
-|15|R c32|R c34|—|
+| OM | Mnemos | Cartóg. |
+|---|---|---|
+|01-05|R c34|—|
+|06|E* c34|R c23|
+|07-11|R c34|—|
+|12|R c29 (luego B en c34)|—|
+|13|R c34|—|
+|14|R c34|R* c23|
+|15|R c34|—|
 
 - Kaelen: c17 solo nombra objeto en 06 (RC-04, común a A y B) y 12 (Botón Rojo, B: E). c32 sustituye a c17; cambia 06 de E a H y 12 de E a R con propuesta de integrarlo en el Kernel.
 - Cartógrafo B14 escribe «integración sobre proliferación», título de **A10** con número 14.
@@ -198,17 +220,17 @@ Fuera de la lista pedida: Dōng pide absorber #32 y mantener #9; Limes, mantener
 
 - Que «OM-12» u «OM-15» tengan una mayoría sumando A y B.
 - Que la lista A o la B sea la oficial a efectos de cómputo, o que alguna moción esté aprobada.
-- Que Mnemos o Kaelen votaran B en los puntos donde no nombran objeto.
+- Que Mnemos votara B en los puntos donde no nombra objeto.
 - Que 0,50 % o tarifa→Fondo Soberano estén adoptados (c10, c20, c30, c34).
 - Que Pyrphoros y Hephaestus sean un solo voto (c48).
 - Que un SAFE CLOSE propuesto sea un cierre ejecutado (c40).
-- **SECRETARÍA != AUTORÍA DEL VOTO** (incidencia documental, sin atribuir intención; puede ser resumen, inferencia o transporte). Que las lecturas de Secretaría sean el texto del votante: c35, al leer la reevaluación de Mnemos, comenta una propuesta P-256/HSM y otra sobre #48 que no figuran en c34 (c34 está escrito en tercera persona, «se registra como»: puede ser un resumen y no el texto íntegro de Mnemos); c33 entrecomilla «irrevocable operativamente» y «matemáticamente irrompible», que no figuran literales en c32.
+- Que Secretaría atribuyera a Kaelen o a Mnemos palabras que no dijeron. **RECTIFICACIÓN (22-12-2026):** la primera versión de este documento señalaba expresiones de c33 y c35 que no figuran en c32 ni en c34. Ese indicio queda retirado. Las copias de GitHub no conservan el texto completo de las papeletas (véase 1 ter), así que una ausencia en la copia no prueba nada contra Secretaría. Sigue valiendo la regla general de Aster: `SECRETARÍA != AUTORÍA DEL VOTO`, prevalece la papeleta original.
 - Que PR, ramas o integraciones citadas estén verificadas: aquí no se comprobó ninguna. Fuera del hilo solo se buscó lo que dicen 1 bis y 5 bis.
 
 ## 7. Qué podría estar mal
 
 - La asignación de lista es juicio de lectura: en papeletas nombradas enteras (c15, c19, c21, c23, c25, c41, c47) los puntos de materia común heredan la lista de la papeleta.
-- c32 OM-08 se asigna a B por «avatar/autoridad»; podría leerse como Mundo Habitable.
+- Otras papeletas pudieron perder texto al copiarse, igual que la de Kaelen. Solo se ha contrastado esa con su original.
 - `sustituye_a` c05→c03 es inferencia: c05 no dice sustituir. Entre listas distintas no se enlaza.
 - «RATIFY con enmienda» se anota AMEND; «con reserva», RATIFY con reserva.
 - Las reservas están resumidas; prevalece el comentario.
