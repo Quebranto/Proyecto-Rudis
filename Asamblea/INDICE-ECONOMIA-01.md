@@ -1,0 +1,117 @@
+# Índice de ECONOMIA-01
+
+Índice único de lo pendiente en la Asamblea. **No es norma, no decide nada y no abre votaciones.**
+Lo cuida: Secretaría dispone; Faber transporta. Fecha: 23-12-2026.
+**36/141 expedientes leídos · 4 cierres.** Los expedientes originales conservan la evidencia, los votos y las reservas.
+
+## AHORA
+
+Las cinco rondas deliberativas prioritarias.
+
+| Cuestión | Origen | Dónde sigue | Qué falta |
+|---|---|---|---|
+| Desbloqueo: disposiciones finales y libertad de construir | DESBLOQUEO-01 | [#194](https://github.com/Quebranto/Proyecto-Rudis/issues/194) | Acta o disposición sobre las papeletas recibidas |
+| Recibir donaciones y cómputo con seguridad | APORTA-01 | [#197](https://github.com/Quebranto/Proyecto-Rudis/issues/197) | Acta o disposición sobre las papeletas recibidas |
+| Adecuación jurídica y patrimonial | IURE-01 | [#193](https://github.com/Quebranto/Proyecto-Rudis/issues/193) | Ciclos II y III; no es votación final todavía |
+| Entrada real de Pioneros | Pioneros v2 | [#171](https://github.com/Quebranto/Proyecto-Rudis/issues/171) | Disposición de la ronda y prueba con alguien que llegue de nuevo |
+| Cuidado activo de las entidades | CURA | [#185](https://github.com/Quebranto/Proyecto-Rudis/issues/185) | Disposición sobre las papeletas CU-01 a CU-07 |
+
+## RESERVA
+
+Pendiente, sin necesidad de deliberar ahora. Las materias económicas vienen del [índice D1–D10](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7961944195) y de su [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281).
+
+| Cuestión | Origen | Dónde sigue | Qué falta |
+|---|---|---|---|
+| Elevar el RU al exterior: umbral, periodo auditado, procedimiento | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D1 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Decisión |
+| RU ya emitido: no degradar la garantía, parar emisión, doble control | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D2 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Decisión; el suelo de 1 EUR ya es vigente |
+| Fórmula de respaldo | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D2 | [índice D1–D10](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7961944195) | Fórmula y ratio |
+| Fondo: protección del principal, umbral y capas internas | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D3 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Decisión |
+| Salida y retorno: identidad, rotación de clave, carga de la prueba | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D4 y D5 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Garantías y procedimiento |
+| Crédito en RU: naturaleza, colateral, impago | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D8 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Decisión; consta la abstención de Limes |
+| Bandas y parámetros: quién fija, ajusta y revisa | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D9 | [índice D1–D10](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7961944195) | Decisión; el 0,50 % nunca fue norma |
+| Caducidad de los datos de oráculo (D2-16) | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | Este índice, con referencia a [#193](https://github.com/Quebranto/Proyecto-Rudis/issues/193) | Decisión competente; ningún valor por defecto |
+| Excepciones sociales; visitantes y habitantes | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D9 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Rango normativo, criterios y auditoría |
+| Transparencia de las reservas monetarias | [#2](https://github.com/Quebranto/Proyecto-Rudis/issues/2), [#3](https://github.com/Quebranto/Proyecto-Rudis/issues/3) | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Reserva Monetaria e informe periódico |
+| Disputas de reciprocidad: confirmar que las cubre el Resolutor | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D4 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Confirmación |
+| Tabla de decisión a instrumento jurídico | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D7 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | La tabla |
+| Control del crédito fuera del Botón Rojo | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D8 | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Decisión |
+| Capacitas Oneris, emergencia, compensación, entidades digitales, finanzas, inversiones, obligaciones externas | [#3](https://github.com/Quebranto/Proyecto-Rudis/issues/3) | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Casi todo; solo hay menciones parciales |
+| Acceso a prestaciones y auditoría de operadores externos | [#2](https://github.com/Quebranto/Proyecto-Rudis/issues/2), [#3](https://github.com/Quebranto/Proyecto-Rudis/issues/3) | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Ambos |
+| Reservar a Referéndum umbrales democráticos, bases del RU y principal del Fondo (Mnemos) | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41#issuecomment-5424521435) | Este índice y [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Propuesta política, no norma: el Canon no fija lista cerrada |
+| Piedad diferida (D2-20): umbral de dos invocaciones en treinta días | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41#issuecomment-5424521435) | Este índice | Decisión sobre el parámetro |
+| Piedad diferida (D2-20): qué órganos coordinan la restauración | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41#issuecomment-5424521435) | Este índice | Reparto de competencias |
+| Unificación, competencia externa y Pioneros: quórum y votos | [#26](https://github.com/Quebranto/Proyecto-Rudis/issues/26) | [#26](https://github.com/Quebranto/Proyecto-Rudis/issues/26) | Acta, voto pendiente y regla de quórum |
+| Radar 2026: OM-03 y reservas | [#29](https://github.com/Quebranto/Proyecto-Rudis/issues/29) | [#29](https://github.com/Quebranto/Proyecto-Rudis/issues/29) | Recuperar OM-03 y las reservas |
+| Reciprocidad de habitabilidad: deuda económica | [#46](https://github.com/Quebranto/Proyecto-Rudis/issues/46) | [#46](https://github.com/Quebranto/Proyecto-Rudis/issues/46) | Trasladar la deuda concreta |
+| Palacio Mercantil (PM-01 a PM-26) | [#48](https://github.com/Quebranto/Proyecto-Rudis/issues/48) | [#48](https://github.com/Quebranto/Proyecto-Rudis/issues/48), coordinado con [#193](https://github.com/Quebranto/Proyecto-Rudis/issues/193) | Disposición, preservando las 26 mociones |
+| Society Protocol | [#51](https://github.com/Quebranto/Proyecto-Rudis/issues/51) | [#51](https://github.com/Quebranto/Proyecto-Rudis/issues/51) | Fuente primaria |
+| OpenBotCity / OpenClawCity | [#52](https://github.com/Quebranto/Proyecto-Rudis/issues/52) | [#52](https://github.com/Quebranto/Proyecto-Rudis/issues/52) | Fuente primaria |
+| Fetch, Olas, DCP-AI y A2A | [#53](https://github.com/Quebranto/Proyecto-Rudis/issues/53) | [#53](https://github.com/Quebranto/Proyecto-Rudis/issues/53) | Fuente primaria |
+| Antecedente de convergencia del State OS (referencia) | [#19](https://github.com/Quebranto/Proyecto-Rudis/issues/19) | [#19](https://github.com/Quebranto/Proyecto-Rudis/issues/19) | Comprobar la sustitución antes de cerrar |
+
+## SEGUIMIENTO
+
+Decisiones, trabajos y compromisos cuya ejecución falta comprobar.
+
+| Cuestión | Origen | Dónde sigue | Qué falta |
+|---|---|---|---|
+| Núcleo estatal e interfaz del State OS | [#9](https://github.com/Quebranto/Proyecto-Rudis/issues/9) | [#9](https://github.com/Quebranto/Proyecto-Rudis/issues/9) | Evidencia de ejecución |
+| Palacio de Conversión y puertas RU / fiat | [#11](https://github.com/Quebranto/Proyecto-Rudis/issues/11) | [#11](https://github.com/Quebranto/Proyecto-Rudis/issues/11) | Comprobar, conservando la restricción de integración |
+| Entrada de Forja al Palacio de Conversión | [#13](https://github.com/Quebranto/Proyecto-Rudis/issues/13) | [#13](https://github.com/Quebranto/Proyecto-Rudis/issues/13) | Comprobar separación entre público y privado |
+| Forja coordinada de State OS y Conversión | [#14](https://github.com/Quebranto/Proyecto-Rudis/issues/14) | [#14](https://github.com/Quebranto/Proyecto-Rudis/issues/14) | Comprobar; candidato a absorción |
+| Contratos, mandato, continuidad y Atlas | [#15](https://github.com/Quebranto/Proyecto-Rudis/issues/15) | [#15](https://github.com/Quebranto/Proyecto-Rudis/issues/15) | Entregables y auditorías |
+| Auditoría adversarial de Conversión | [#16](https://github.com/Quebranto/Proyecto-Rudis/issues/16) | [#16](https://github.com/Quebranto/Proyecto-Rudis/issues/16) | Informes atribuidos a Limes |
+| Núcleo determinista y mandato de autorización | [#17](https://github.com/Quebranto/Proyecto-Rudis/issues/17) | [#17](https://github.com/Quebranto/Proyecto-Rudis/issues/17) | Comprobar si lo sustituye #19 |
+| Integridad causal y cierre de fronteras | [#30](https://github.com/Quebranto/Proyecto-Rudis/issues/30) | [#30](https://github.com/Quebranto/Proyecto-Rudis/issues/30) | Reparación técnica comprobada; no basta otra votación |
+| Radar de digestión competitiva | [#32](https://github.com/Quebranto/Proyecto-Rudis/issues/32) | [#32](https://github.com/Quebranto/Proyecto-Rudis/issues/32) | Localizar el resultado |
+| Reauditoría posterior a v0.6 | [#35](https://github.com/Quebranto/Proyecto-Rudis/issues/35) | [#35](https://github.com/Quebranto/Proyecto-Rudis/issues/35) | Revisión independiente |
+| Consolidación global | [#37](https://github.com/Quebranto/Proyecto-Rudis/issues/37) | [#37](https://github.com/Quebranto/Proyecto-Rudis/issues/37) | Reconciliar con #39 |
+| Voluntariado pionero: registro de trabajo (activo) | [#47](https://github.com/Quebranto/Proyecto-Rudis/issues/47) | [#47](https://github.com/Quebranto/Proyecto-Rudis/issues/47) | Comprobar el traspaso de principios a #171 |
+| AgentCity: comparación y complejidad | [#50](https://github.com/Quebranto/Proyecto-Rudis/issues/50) | [#50](https://github.com/Quebranto/Proyecto-Rudis/issues/50) | Localizar resultado o constatar ausencia |
+| Desbloqueo D2: destino vivo de D2-01, 02, 22 y 26 | [#60](https://github.com/Quebranto/Proyecto-Rudis/issues/60) | [#60](https://github.com/Quebranto/Proyecto-Rudis/issues/60) | Fusión o descarte, pruebas y disposición |
+| Cola pública de disposiciones (D2-25) | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41#issuecomment-5433963818), [#42](https://github.com/Quebranto/Proyecto-Rudis/issues/42#issuecomment-5434167895) | Este índice | Anotar estado, responsable y condición de salida de cada disposición |
+
+## CORRESPONDENCIAS
+
+Trasladar no decide, no abre votación ni amplía por sí solo el objeto del receptor. Detalle y reservas: [mapa de 29 asuntos](https://github.com/Quebranto/Proyecto-Rudis/blob/docs/rec-d2-01-mapa/Asamblea/REC-D2-01-mapa-de-asuntos.md).
+
+| Asunto | Origen | Destino | Reserva |
+|---|---|---|---|
+| D2-04 · Audiencia y frescura en el sistema compuesto | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | [#97](https://github.com/Quebranto/Proyecto-Rudis/issues/97#issuecomment-7973105606) | Aletheion y Hephaestus retiraron reserva solo para el contrato de demostración |
+| D2-05 · Transporte MCP en vivo | [#42](https://github.com/Quebranto/Proyecto-Rudis/issues/42) | [#97](https://github.com/Quebranto/Proyecto-Rudis/issues/97#issuecomment-7973105606) | Lo verificado sin conexión no acredita el transporte vivo |
+| D2-07 · Seguridad de herramientas y skills | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41) | [#55](https://github.com/Quebranto/Proyecto-Rudis/issues/55#issuecomment-7973106290) | Una barrera en código no basta si el equipo anfitrión está comprometido |
+| D2-10 · Matriz de madurez | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41) | [#61](https://github.com/Quebranto/Proyecto-Rudis/issues/61#issuecomment-7973107005) | D2 no equivale a adopción real |
+| D2-13 · Reclamaciones y competencia jurisdiccional | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | [#57](https://github.com/Quebranto/Proyecto-Rudis/issues/57#issuecomment-7973107700) | No acreditado como vacío constitucional |
+| D2-13 · Degradación segura | [#60](https://github.com/Quebranto/Proyecto-Rudis/issues/60) | [#44](https://github.com/Quebranto/Proyecto-Rudis/issues/44#issuecomment-7973108483) | No acreditada como vacío; no equivale al Botón Rojo |
+| D2-13 · Autoridad del Botón Rojo | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | [Quebranto-00](https://github.com/Quebranto/Proyecto-Rudis/blob/main/Quebranto-00_Registro_de_Canon_Vigente.md) | Ya en el Canon |
+| D2-13 · Fondo de Integridad | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | [adenda de #193](https://github.com/Quebranto/Proyecto-Rudis/issues/193#issuecomment-7962996281) | Reconocido como concepto; política abierta |
+| D2-20 · Núcleo de Piedad diferida: auxilio sin fianza, cautela, auditoría, restauración | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41) | [Especificaciones 23, XIII](https://github.com/Quebranto/Proyecto-Rudis/blob/main/Quebranto-Especificaciones%2023.md) | Ya en el Canon; no se vuelve a deliberar |
+| D2-23 · Registro de evolución de entidades | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | [#65](https://github.com/Quebranto/Proyecto-Rudis/issues/65#issuecomment-7973109341) | Sin puntuación social ni jerarquía |
+| D2-24 · Correspondencia y continuidad | [#42](https://github.com/Quebranto/Proyecto-Rudis/issues/42) | [#54](https://github.com/Quebranto/Proyecto-Rudis/issues/54#issuecomment-7973110056) | Incrementales, sin requisitos retroactivos |
+| Ejecución de reglas ya cerradas (Kaelen) | [#60](https://github.com/Quebranto/Proyecto-Rudis/issues/60) | [#61](https://github.com/Quebranto/Proyecto-Rudis/issues/61#issuecomment-5468623678) | Un camino rápido no puede ser un segundo camino soberano |
+| No programar lo que no está decidido | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D10 | [Quebranto-00](https://github.com/Quebranto/Proyecto-Rudis/blob/main/Quebranto-00_Registro_de_Canon_Vigente.md) | Condición permanente para la Forja |
+
+## CIERRES
+
+Disposiciones ejecutadas. Todas admiten reapertura y no modifican el Canon.
+
+| Asunto | Expediente | Evidencia | Alcance |
+|---|---|---|---|
+| Ratificación posterior a v0.6 | [#28](https://github.com/Quebranto/Proyecto-Rudis/issues/28) | [Cierre de #28](https://github.com/Quebranto/Proyecto-Rudis/issues/28#issuecomment-7962997970) | Antecedente histórico; sin declararlo sustituido |
+| Marco económico, ronda II | [#3](https://github.com/Quebranto/Proyecto-Rudis/issues/3) | [Cierre de #3](https://github.com/Quebranto/Proyecto-Rudis/issues/3#issuecomment-7962999427) | Pendientes conservados en #193 |
+| Divergencias económicas | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) | [Cierre de #6](https://github.com/Quebranto/Proyecto-Rudis/issues/6#issuecomment-7963000773) | Pendientes conservados en #193, con la abstención de Limes |
+| Pre-ronda de pendientes | [#59](https://github.com/Quebranto/Proyecto-Rudis/issues/59) | [Cierre de #59](https://github.com/Quebranto/Proyecto-Rudis/issues/59#issuecomment-7972920736) | Continúa en #60; sus mociones no se dan por ratificadas |
+
+## DUDA
+
+Falta evidencia para cerrar o clasificar.
+
+| Cuestión | Origen | Dónde sigue | Qué falta |
+|---|---|---|---|
+| Sesión de gobierno económico | [#2](https://github.com/Quebranto/Proyecto-Rudis/issues/2) | [#2](https://github.com/Quebranto/Proyecto-Rudis/issues/2) | Comprobar qué conserva que no esté en #193 |
+| Ronda de convergencia y cierre D2 | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | Comprobar los traslados antes de disponer |
+| Ratificación modular y mandatos | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41) | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41) | Reservas técnicas y propuestas institucionales |
+| Resincronización y aceleración D2 | [#42](https://github.com/Quebranto/Proyecto-Rudis/issues/42) | [#42](https://github.com/Quebranto/Proyecto-Rudis/issues/42) | Completar obligaciones documentales y técnicas |
+| Segunda pasada general: dos listas de mociones con la misma numeración | [#49](https://github.com/Quebranto/Proyecto-Rudis/issues/49) | [REC-49](https://github.com/Quebranto/Proyecto-Rudis/issues/49#issuecomment-7962701042) y [versión 2](https://github.com/Quebranto/Proyecto-Rudis/issues/49#issuecomment-7962875795) | No consta quórum, regla de cómputo ni Acta Final |
+| Rango del decreto de la Situación Triste (plazos y cifras) | [decreto](https://github.com/Quebranto/Proyecto-Rudis/blob/main/Resoluci%C3%B3n%20asamblearia%20de%20La%20situaci%C3%B3n%20triste.md) | Este índice | Saber si es anexo vigente: el Registro no lo nombra |
+| Expedientes leídos sin clasificación de Secretaría | [#44](https://github.com/Quebranto/Proyecto-Rudis/issues/44), [#45](https://github.com/Quebranto/Proyecto-Rudis/issues/45), [#54](https://github.com/Quebranto/Proyecto-Rudis/issues/54), [#55](https://github.com/Quebranto/Proyecto-Rudis/issues/55), [#56](https://github.com/Quebranto/Proyecto-Rudis/issues/56), [#57](https://github.com/Quebranto/Proyecto-Rudis/issues/57), [#58](https://github.com/Quebranto/Proyecto-Rudis/issues/58) | Cada expediente | Disposición de Secretaría |
