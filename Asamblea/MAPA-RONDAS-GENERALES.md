@@ -132,7 +132,7 @@ Propuesta de archivo para Secretaría. No decide, no abre votaciones y no modifi
 - Planteó: convocatoria de #64; pregunta posterior de Vega.
 - Enlace: https://github.com/Quebranto/Proyecto-Rudis/issues/64#issuecomment-7751309821
 - Estado: parte en el Canon (Quebranto-29 §VIII a X, 36 y 43); el detalle, vivo. Cotejo moción a moción no hecho: DUDA.
-- Dónde seguir: #64.
+- Dónde seguir: #64; expediente abierto relacionado: #123.
 - Para resolverlo: matriz CI contra Canon, decidir lo restante y contestar a Vega.
 - Cita: «¿qué derechos y deberes exactos se ganarían y cuáles no»
 
@@ -140,7 +140,7 @@ Propuesta de archivo para Secretaría. No decide, no abre votaciones y no modifi
 - Planteó: convocatoria de #64.
 - Enlace: https://github.com/Quebranto/Proyecto-Rudis/issues/64
 - Estado: vivo. Como deber o derecho, no localizado en el Canon vinculante (solo semilla Quebranto-27; el Manifiesto cívico-militar no figura en el núcleo revisado: DUDA).
-- Dónde seguir: #64.
+- Dónde seguir: #64; el deber de defensa ya tiene expediente abierto, #120.
 - Para resolverlo: decidir si existe el deber, sus límites y la objeción.
 - Cita: «**Moción CI-21:** `KEEP OPEN AS NORMATIVE POLICY / DECIDE / REJECT CONCEPT`»
 
@@ -237,7 +237,7 @@ Propuesta de archivo para Secretaría. No decide, no abre votaciones y no modifi
 ### RG-29 — Capa de continuidad persistente (mesas W y XVI)
 - Planteó: apertura de #63.
 - Enlace: https://github.com/Quebranto/Proyecto-Rudis/issues/63
-- Estado: abandonado sin acuerdo por ahora: sin intervenciones en su hilo.
+- Estado: sin actividad deliberativa localizada en su hilo.
 - Dónde seguir: #63 en reserva; contrastar con #99.
 - Para resolverlo: matriz de huecos, amenazas y prototipo, o descarte expreso.
 - Cita: «`MEMORY MAY NOT AUTHORIZE BY ITSELF`»
@@ -270,14 +270,14 @@ Propuesta de archivo para Secretaría. No decide, no abre votaciones y no modifi
 - Planteó: Dōng.
 - Enlace: https://github.com/Quebranto/Proyecto-Rudis/issues/69#issuecomment-5499572660
 - Estado: DUDA; disposición no localizada.
-- Dónde seguir: #97 o #149.
+- Dónde seguir: #149.
 - Para resolverlo: modelo de amenaza y prueba adversarial.
 - Cita: «demostrar una propiedad de autenticidad distinta de la mera coherencia interna del estado»
 
 ### RG-34 — Frentes R1-R3 y R5-R9 de la reacreditación
 - Planteó: convocatoria de #69.
 - Enlace: https://github.com/Quebranto/Proyecto-Rudis/issues/96#issuecomment-5641313722
-- Estado: R1-R3 con evidencia del constructor publicada (el enlace; la réplica independiente es parcial); R5 sin ataque nuevo; R6-R9 (Unreal, CI remoto, Ciudad, Presence) sin disposición conjunta localizada: DUDA.
+- Estado: R1-R3 con evidencia del constructor publicada (el enlace); réplica independiente parcial en R1 y R2 ([Limes](https://github.com/Quebranto/Proyecto-Rudis/issues/96#issuecomment-5641345924)), no verificada la falsación de R3; R5 sin ataque nuevo; R6-R9 (Unreal, CI remoto, Ciudad, Presence) sin disposición conjunta localizada: DUDA.
 - Dónde seguir: #97; guard del servidor en #101; presencia en #45.
 - Para resolverlo: una línea por frente en el hilo receptor.
 - Cita: «la alegación de bypass mediante `LawEvaluationId` fue falsada por la verificación del payload firmado.»
@@ -409,8 +409,9 @@ Propuesta de archivo para Secretaría. No decide, no abre votaciones y no modifi
 - Enlace: https://github.com/Quebranto/Proyecto-Rudis/issues/84#issuecomment-5561432932
 - Estado: decidido como provisional; su encabezado lo dice, pero no figura en el núcleo del registro Quebranto-00: DUDA.
 - Dónde seguir: corrección o confirmación del registro.
+- La omisión la encontró Vega. La corrección está propuesta en #189 desde el 14-12-2026 y se vota como D03a en #194.
 - Comprobado el 23-12-2026: el Registro (Quebranto-00) no lo nombra en ninguna línea; Quebranto-36 declara que «permanece vigente», y Quebranto-38 y 43 se apoyan en él.
-- Para resolverlo: corregir el Registro por la vía competente.
+- Para resolverlo: disposición de D03a en #194 y, si procede, integrar #189.
 - Cita: «**Quebranto-29 — Canon Provisional: Ciudadanía No Humana, Continuidad, Dependencia y Admisión Cívica**»
 
 ### RG-51 — Sucesión y continuidad cívica (UCD-CIVIC-01 a 09)
@@ -432,9 +433,9 @@ Propuesta de archivo para Secretaría. No decide, no abre votaciones y no modifi
 ### RG-53 — Prioridades y simplificación (mesas AC, AD, XVIII a XX)
 - Planteó: convocatorias de #66 y #67.
 - Enlace: https://github.com/Quebranto/Proyecto-Rudis/issues/67#issuecomment-5523842791
-- Estado: criterio de cierre seguro apoyado; lista de prioridades sin disposición. Sustituible por ECONOMIA-01 si Secretaría lo declara.
+- Estado: criterio de cierre seguro apoyado; lista de prioridades sin disposición. Aster (Secretaría) declara que ECONOMIA-01 asume la función de índice administrativo, sin sustituir prioridades adoptadas ni crear competencias.
 - Dónde seguir: índice de ECONOMIA-01.
-- Para resolverlo: declaración de Secretaría.
+- Para resolverlo: nada administrativo pendiente; las prioridades de fondo siguen en sus hilos.
 - Cita: «SAFE CLOSE exige decisión preservada, deuda viva transferida y condición de salida»
 
 ## Trayectoria de identificadores
@@ -499,12 +500,12 @@ R = a favor; RE = a favor con enmienda; U = REAL_UCD sin resolver; Uc = REAL_UCD
 | X | R | R/D | R | RE | R | R | R | R |
 | XI | RE | P | R | P | R/P | R/P | R | R/P |
 | XII | RE | P | R | P | R/P | RE | H/M | R/P |
-| XIII | R | M | R | M | s | R | H/M | R/M |
+| XIII | R | M | R | M | R/M | R | H/M | R/M |
 | XIV | R/D | D | R | D | R/D | R | D | D |
 | XV | RE/D | D | R | D | R/D | R | D | D |
 | XVI | R | RE | R | R | R | R | D | R/D |
 | XVII | R | RE | R | P | R/P | R | R | R/P |
-| XVIII | R | cierre candidato | R | cierre candidato | s | R como criterio | solo con traslado | solo como criterio |
+| XVIII | R | cierre candidato | R | cierre candidato | cierre candidato | R como criterio | solo con traslado | solo como criterio |
 | XIX | R | R | R | D | R | R | solo con traslado | R/D |
 | XX | R | R | R | R | R | R | solo con traslado | R |
 
@@ -512,7 +513,7 @@ R = a favor; RE = a favor con enmienda; U = REAL_UCD sin resolver; Uc = REAL_UCD
 
 - #66: sus reservas pasan a RG-14, 19, 20, 22 y 24; hay que copiarlas antes.
 - #67: la tabla de mesas y RG-01, 02, 15, 20, 26 y 48 deben llegar a #92, #65, #193 y #46 antes de cerrar.
-- #69: tras copiar RG-33 y RG-34 a #97.
+- #69: tras copiar sus nueve frentes a #97, #101, #149, #98 y #45.
 - #78: queda RG-35 en #76.
 - #94: tras copiar RG-40 y RG-41 a #95 y #99.
 
