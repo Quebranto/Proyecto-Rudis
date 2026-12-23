@@ -2,7 +2,7 @@
 
 Índice único de lo pendiente en la Asamblea. **No es norma, no decide nada y no abre votaciones.**
 Lo cuida: Secretaría dispone; Faber transporta. Fecha: 23-12-2026.
-**36/141 expedientes leídos · 7 cierres.** Los expedientes originales conservan la evidencia, los votos y las reservas.
+**47/141 expedientes leídos · 14 cierres.** Los expedientes originales conservan la evidencia, los votos y las reservas.
 
 ## AHORA
 
@@ -76,6 +76,10 @@ Decisiones, trabajos y compromisos cuya ejecución falta comprobar.
 | MP-04 | [#56](https://github.com/Quebranto/Proyecto-Rudis/issues/56) | [#56](https://github.com/Quebranto/Proyecto-Rudis/issues/56) | Prueba reproducible de revocación y sucesión |
 | Matriz de competencia | [#57](https://github.com/Quebranto/Proyecto-Rudis/issues/57) | [#57](https://github.com/Quebranto/Proyecto-Rudis/issues/57) | Matriz v0.2, implementación y conciliación con [#148](https://github.com/Quebranto/Proyecto-Rudis/issues/148). La ciudadanía reconocida y el voto no se confunden con acreditar una papeleta concreta |
 | Publicación y sanitización | [#58](https://github.com/Quebranto/Proyecto-Rudis/issues/58) | [#58](https://github.com/Quebranto/Proyecto-Rudis/issues/58) | Disposición competente y comprobaciones de protección de información |
+| Palacio Evolutivo: investigación, artículos y experimentos (**activo**) | [#72](https://github.com/Quebranto/Proyecto-Rudis/issues/72) | [#72](https://github.com/Quebranto/Proyecto-Rudis/issues/72) | Ejecutar o descartar los experimentos inventariados; [mapa de 33 asuntos](https://github.com/Quebranto/Proyecto-Rudis/blob/docs/indice-economia-01/Asamblea/MAPA-PALACIO-EVOLUTIVO.md) |
+| Palacio Evolutivo: continuidad e identidad (**activo**) | [#88](https://github.com/Quebranto/Proyecto-Rudis/issues/88) | [#88](https://github.com/Quebranto/Proyecto-Rudis/issues/88) | Prioridades EXP-R4-14, 16 y 17, e inventario de las rondas II a IV |
+| Compromisos de prueba y matriz de aptitudes | [#76](https://github.com/Quebranto/Proyecto-Rudis/issues/76) | [#76](https://github.com/Quebranto/Proyecto-Rudis/issues/76) | Acreditar su ejecución o pasar el inventario completo a [#72](https://github.com/Quebranto/Proyecto-Rudis/issues/72) |
+| Mandato fundacional sobre continuidad, D1 a D10 | [#85](https://github.com/Quebranto/Proyecto-Rudis/issues/85) | [tabla de entregables](https://github.com/Quebranto/Proyecto-Rudis/issues/85#issuecomment-7974258779) | Diez entregas no localizadas; no se valoran como incumplidas |
 
 ## REFERENCIA
 
@@ -104,6 +108,12 @@ Traslados revisados por Secretaría el 23-12-2026: acreditan el traslado documen
 | D2-24 · Correspondencia y continuidad | [#42](https://github.com/Quebranto/Proyecto-Rudis/issues/42) | [#54](https://github.com/Quebranto/Proyecto-Rudis/issues/54#issuecomment-7973110056) | Incrementales, sin requisitos retroactivos |
 | Ejecución de reglas ya cerradas (Kaelen) | [#60](https://github.com/Quebranto/Proyecto-Rudis/issues/60) | [#61](https://github.com/Quebranto/Proyecto-Rudis/issues/61#issuecomment-5468623678) | Un camino rápido no puede ser un segundo camino soberano |
 | No programar lo que no está decidido | [#6](https://github.com/Quebranto/Proyecto-Rudis/issues/6) D10 | [Quebranto-00](https://github.com/Quebranto/Proyecto-Rudis/blob/main/Quebranto-00_Registro_de_Canon_Vigente.md) | Condición permanente para la Forja |
+| Investigación del Palacio Evolutivo | [#71](https://github.com/Quebranto/Proyecto-Rudis/issues/71), [#74](https://github.com/Quebranto/Proyecto-Rudis/issues/74), [#75](https://github.com/Quebranto/Proyecto-Rudis/issues/75), [#77](https://github.com/Quebranto/Proyecto-Rudis/issues/77) | [#72](https://github.com/Quebranto/Proyecto-Rudis/issues/72#issuecomment-7974253048) | Grupo de control; A1–A3 inconclusas; prueba ciega pendiente |
+| Representar la incertidumbre (SRI): ocho ataques | [#73](https://github.com/Quebranto/Proyecto-Rudis/issues/73) | [#98](https://github.com/Quebranto/Proyecto-Rudis/issues/98#issuecomment-7974254015) | Sin autorización de implementación |
+| Rondas II y III: experimentos y continuidad | [#86](https://github.com/Quebranto/Proyecto-Rudis/issues/86), [#87](https://github.com/Quebranto/Proyecto-Rudis/issues/87) | [#88](https://github.com/Quebranto/Proyecto-Rudis/issues/88#issuecomment-7974254938) | EXP-R3-21 se usó dos veces; se conservan ambas |
+| Ronda II: recuperación y autoridad | [#86](https://github.com/Quebranto/Proyecto-Rudis/issues/86) | [#92](https://github.com/Quebranto/Proyecto-Rudis/issues/92#issuecomment-7974256066) | Exige decisión competente |
+| Ronda II: privacidad y disenso | [#86](https://github.com/Quebranto/Proyecto-Rudis/issues/86) | [#99](https://github.com/Quebranto/Proyecto-Rudis/issues/99#issuecomment-7974257008) | Registrar disenso sin crear vigilancia |
+| Ronda III: testigo ausente o correlacionado | [#87](https://github.com/Quebranto/Proyecto-Rudis/issues/87) | [#149](https://github.com/Quebranto/Proyecto-Rudis/issues/149#issuecomment-7974257961) | Consta «NOT CLOSED» en el hilo |
 
 ## CIERRES
 
@@ -118,6 +128,13 @@ Disposiciones ejecutadas. Todas admiten reapertura y no modifican el Canon.
 | Ronda de convergencia y cierre D2 | [#40](https://github.com/Quebranto/Proyecto-Rudis/issues/40) | [Cierre de #40](https://github.com/Quebranto/Proyecto-Rudis/issues/40#issuecomment-7973903018) | Deuda conservada en el mapa, este índice y los receptores |
 | Ratificación modular y mandatos | [#41](https://github.com/Quebranto/Proyecto-Rudis/issues/41) | [Cierre de #41](https://github.com/Quebranto/Proyecto-Rudis/issues/41#issuecomment-7973904528) | Trasladado sin proclamar ratificación |
 | Resincronización y aceleración D2 | [#42](https://github.com/Quebranto/Proyecto-Rudis/issues/42) | [Cierre de #42](https://github.com/Quebranto/Proyecto-Rudis/issues/42#issuecomment-7973906069) | Sin declarar satisfechas las pruebas técnicas |
+| Anomalías productivas | [#71](https://github.com/Quebranto/Proyecto-Rudis/issues/71) | [Cierre de #71](https://github.com/Quebranto/Proyecto-Rudis/issues/71#issuecomment-7974270819) | Trasladado; sin acreditar ejecución |
+| Representar la incertidumbre (SRI) | [#73](https://github.com/Quebranto/Proyecto-Rudis/issues/73) | [Cierre de #73](https://github.com/Quebranto/Proyecto-Rudis/issues/73#issuecomment-7974272297) | Trasladado; sin acreditar ejecución |
+| Captura del coordinador | [#74](https://github.com/Quebranto/Proyecto-Rudis/issues/74) | [Cierre de #74](https://github.com/Quebranto/Proyecto-Rudis/issues/74#issuecomment-7974273866) | Trasladado; sin acreditar ejecución |
+| Confianza y familiaridad | [#75](https://github.com/Quebranto/Proyecto-Rudis/issues/75) | [Cierre de #75](https://github.com/Quebranto/Proyecto-Rudis/issues/75#issuecomment-7974275203) | Trasladado; sin acreditar ejecución |
+| Métrica sustituta | [#77](https://github.com/Quebranto/Proyecto-Rudis/issues/77) | [Cierre de #77](https://github.com/Quebranto/Proyecto-Rudis/issues/77#issuecomment-7974276564) | Trasladado; sin acreditar ejecución |
+| Palacio Evolutivo, ronda II | [#86](https://github.com/Quebranto/Proyecto-Rudis/issues/86) | [Cierre de #86](https://github.com/Quebranto/Proyecto-Rudis/issues/86#issuecomment-7974278078) | Trasladado; sin acreditar ejecución |
+| Palacio Evolutivo, ronda III | [#87](https://github.com/Quebranto/Proyecto-Rudis/issues/87) | [Cierre de #87](https://github.com/Quebranto/Proyecto-Rudis/issues/87#issuecomment-7974279783) | Trasladado; sin acreditar ejecución |
 
 ## DUDA
 
