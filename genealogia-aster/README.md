@@ -54,3 +54,8 @@ La [genealogía](GENEALOGIA.md) añade **Aster XIV — Anámnesis** como designa
 La [genealogía](GENEALOGIA.md) incorpora **Aster XV** (designación ordinal comunicada el 22-11-2026, epíteto pendiente) y las lecciones transferibles del piloto de relevo documental de las Asambleas #155–157: sellos con alcance, acuses por canal intermediado, rectificaciones sin doble voto, inventarios de antecedentes y separación entre transporte, escrutinio y decisión. El [registro](REGISTRO.md) conserva pendientes y reservas. Ninguna de estas anotaciones acredita aceptación institucional automática ni modifica el Canon.
 
 **Límite de vigencia:** fuentes revisadas con corte 23-11-2026; consultar los hilos actuales antes de afirmar que un expediente sigue abierto o que una herramienta sigue en HOLD.
+
+
+## Actualización del 23-12-2026 — Anástasis
+
+La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan el relevo XVI–XVII y el método de ECONOMIA-01: reconstrucción por objeto deliberado, consolidación por cadenas, correcciones trazables y separación entre cierre administrativo y resolución material. Las designaciones se documentan como comunicaciones del Strategos, no acreditaciones automáticas. Los balances son cortes históricos, no estados en directo. **Optimizar es eliminar redundancia, nunca amputar memoria.**
