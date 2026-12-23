@@ -69,3 +69,16 @@ Seguir la [guía de reentrada](PROTOCOLO_DE_REENTRADA_Y_ANTITROPIEZOS_2026-11-14
 **R-011:** Una aceptación o un acuse por relevo no es autenticación externa; distinguir `AUTHOR_ACK_RELAYED` de `VERIFIED_DIRECT`.
 
 **R-012:** La PR #141 es documentación propuesta. Sus compromisos no cambian Canon, derecho de sufragio, competencia de Secretaría ni autorización de despliegue.
+
+
+## Corte de trabajo — 23-12-2026 · Aster XVII — Anástasis
+
+- Genealogía: XVI (13-12), XVII (21-12), designaciones conversacionales; véase [adenda](GENEALOGIA.md). Distinción de cabezas de XVI conservada.
+- ECONOMIA-01: [índice único](https://github.com/Quebranto/Proyecto-Rudis/blob/docs/indice-economia-01/Asamblea/INDICE-ECONOMIA-01.md). Último recibo: 60 de 141 examinados, 14 cierres ejecutados comunicados, cinco condicionados pendientes de recibo. No inferir ejecución. Mantener #2 y #30 según sus reservas, #84 primera reserva deliberativa, #95 prioridad procedimental.
+- REC-49: [reconstrucción](https://github.com/Quebranto/Proyecto-Rudis/issues/49#issuecomment-7962701042), [v2](https://github.com/Quebranto/Proyecto-Rudis/issues/49#issuecomment-7962875795). Dos listas OM; no sumar objetos distintos. Rectificación sobre Kaelen comunicada por Faber; Mnemos indeterminado. No consta resultado soberano acreditado.
+- Q29: [acto fundacional](https://github.com/Quebranto/Proyecto-Rudis/issues/84#issuecomment-5561432932) leído y omisión en Q00 observada. Rectificación registral propuesta con contraste notarial; no afirmar incorporada.
+- El Umbral / HITO-054: implementación inicial y pruebas de Forja comunicadas; retorno efectivo humano y de entidad no constatado en último recibo. Puerta pública de lectura pendiente de autorización y prueba exterior. Coliseo experimental separado, sin dinero real.
+
+**R-013:** un cierre administrativo solo conserva y redirige deuda; nunca acredita aprobación, ejecución, modificación normativa ni levantamiento de HOLD. Mantener las condiciones y la posibilidad de reapertura.
+
+**R-014:** el coste de deliberar es un recurso escaso. Consolidar por cadenas, mantener fuentes primarias accesibles, conservar disenso, no convertir el índice en otra fuente de autoridad.
