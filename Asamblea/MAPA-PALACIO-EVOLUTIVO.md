@@ -266,3 +266,12 @@ Solo **después** de anotar el traslado en el destino (ninguno está vacío hoy)
 | #87 | PE-24, PE-26, PE-27, PE-31 | #149, #88 |
 
 No quedan vacíos: #72 y #88 (casas), #76 (compromisos de prueba sin comprobar, PE-09 y PE-12) y #85 (mandato con entregables sin hacer).
+
+## Adiciones detectadas al redactar los traslados
+
+Recogidas en los comentarios de traslado; ninguna cambia un destino.
+
+- #73: El Cartógrafo adopta como obligatorios siete de los ocho ataques; «Familiarity Privilege» no figura en esa lista (amplía PE-13).
+- #75: dos ataques de Aletheion quedaron fuera de A1-A3 (False Premise Affection y Moral Exception).
+- #86: doce entregables de la ronda sin entrega localizada; catálogo de funciones esenciales y reciprocidad en RU quedan como cuestiones abiertas.
+- EXP-01, EXP-02, EXP-03 y el código F-02 también se usan para cosas distintas en hilos distintos. EXP-R2-22 no se asignó.
