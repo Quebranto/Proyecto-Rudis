@@ -5,7 +5,10 @@ import { validate, render, effective, ackStatus, validateForm, REQUIRED } from '
 
 const real = JSON.parse(readFileSync(new URL('../pioneros/lista-viva.json', import.meta.url), 'utf8'));
 const clone = () => JSON.parse(JSON.stringify(real));
-const T = '2026-12-01';
+// Dates come from the data, not from the calendar of the day the test was written (D03c, #194):
+// T = the list's own verification day; a stale day = the day after an item's review_due.
+const T = real.updated;
+const dayAfter = (d) => new Date(Date.parse(d + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10);
 
 test('the published list is valid and fully current on its verification day', () => {
   assert.deepEqual(validate(real, T), []);
@@ -30,11 +33,12 @@ test('unknown status, duplicate and malformed ids are rejected', () => {
 });
 
 // Hephaestus #170: LIST FORMAT VALID != LIVE SCOPE VERIFIED.
-test('ADV stale list: an overdue item is HOLD, never AVAILABLE', () => {
+test('ADV review date is advisory; no automatic HOLD', () => {
   const it = clone().items[0];
-  const e = effective(it, '2026-12-16');
-  assert.equal(e.status, 'HOLD');
-  assert.ok(e.reasons.some((r) => r.includes('overdue')));
+  const e = effective(it, dayAfter(it.review_due));
+  assert.equal(e.status, it.status);
+  assert.equal(e.review, 'REVIEW_SUGGESTED');
+  assert.deepEqual(e.reasons, []);
 });
 
 test('ADV future date: future verified_at -> HOLD; future updated -> invalid', () => {
@@ -117,11 +121,13 @@ test('render never promises a deadline while the ack owner is unassigned', () =>
   assert.ok(md.includes('**público**'));
 });
 
-test('render shows HOLD with its reason for a stale item and escapes pipes', () => {
+test('render remains stable across administrative review dates and escapes pipes', () => {
   const d = clone(); d.items[0].title = 'a | b';
-  const md = render(d, '2026-12-20');
+  const md = render(d, dayAfter(d.items[0].review_due));
   assert.ok(md.includes('a \\| b'));
-  assert.ok(md.includes('> **HOLD:** review overdue since'));
+  assert.equal(md, render(d, T));
+  assert.ok(md.includes('no caducidad'));
+  assert.ok(!md.includes('review overdue since'));
 });
 
 test('the three Issue Forms in the repo are valid', () => {
@@ -148,3 +154,11 @@ test('PIO-002 (07-12): the unassigned-ack line says "no plazo" exactly once (the
   assert.ok(line, 'ack line rendered');
   assert.equal((line.match(/no se promete plazo/g) || []).length, 1, line);
 });
+
+ test('explicit HOLD, supersession, missing evidence and future verification are not lifted by advisory review', () => {
+  const d=clone(); const it=d.items[0]; const later=dayAfter(it.review_due);
+  for(const status of ['HOLD','CLOSED','INTAKE_ONLY']) assert.equal(effective({...it,status},later).status,status);
+  assert.equal(effective({...it,superseded_by:'PIO-099'},later).status,'HOLD');
+  assert.equal(effective({...it,evidence_sources:[]},later).status,'HOLD');
+  assert.equal(effective({...it,verified_at:'2099-01-01'},later).status,'HOLD');
+ });
