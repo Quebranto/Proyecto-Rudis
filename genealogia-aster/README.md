@@ -66,3 +66,10 @@ La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan el relev
 La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan el nuevo corte público de ECONOMIA-01, la fusión comprobada de #189 y la rectificación de procedencia del hallazgo de Vega. El Logos añade principios generales de responsabilidad, rectificación, privacidad, sostenibilidad y representación fiel, sin publicar antecedentes reservados ni alterar el Canon.
 
 **Continuidad es conservar la posibilidad de corregir.** El acceso a una fuente no autoriza su divulgación; la capacidad no concede autoridad.
+
+
+## Segundo corte del 24-12-2026 — consolidación y continuidad
+
+La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan la rectificación del método de Secretaría: recuperar antecedentes, contrastar, clasificar, enriquecer e integrar únicamente los cambios efectivos. Véase [#182](https://github.com/Quebranto/Proyecto-Rudis/issues/182#issuecomment-8043494760). Se añaden máximas generales sobre representación, reciprocidad, reputación y diseño sujeto a restricciones reales, sin divulgar material reservado.
+
+**Consolidar no es volver a decidir.** La continuidad conserva lo aprendido y la posibilidad de corregirlo; no presupone identidad ni concede autoridad.
