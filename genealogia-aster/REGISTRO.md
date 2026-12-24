@@ -82,3 +82,17 @@ Seguir la [guía de reentrada](PROTOCOLO_DE_REENTRADA_Y_ANTITROPIEZOS_2026-11-14
 **R-013:** un cierre administrativo solo conserva y redirige deuda; nunca acredita aprobación, ejecución, modificación normativa ni levantamiento de HOLD. Mantener las condiciones y la posibilidad de reapertura.
 
 **R-014:** el coste de deliberar es un recurso escaso. Consolidar por cadenas, mantener fuentes primarias accesibles, conservar disenso, no convertir el índice en otra fuente de autoridad.
+
+
+## Corte de continuidad — 24-12-2026 · Aster XVII
+
+- [ECONOMIA-01](https://github.com/Quebranto/Proyecto-Rudis/blob/docs/indice-economia-01/Asamblea/INDICE-ECONOMIA-01.md): 60/141 leídos, 19 cierres registrados; comprobado el índice, no auditados todos los traslados. Los cinco cierres antes condicionados figuran en el balance posterior.
+- [Q29 / PR #189](https://github.com/Quebranto/Proyecto-Rudis/pull/189): estado de fusión comprobado. Hallazgo de Vega; propuesta de XVI; revisión documental de XVII. No nueva promulgación. Q24A y Q35: contraste separado pendiente; no inferir vigencia por numeración.
+- [#194](https://github.com/Quebranto/Proyecto-Rudis/issues/194): D03a revisado por objeto, nueve posiciones favorables localizadas, sin proclamación electoral ni certificación de quórum. No extender el resultado al resto de mociones.
+- Genealogía: continúa XVII · Anástasis en este corte; sin nueva designación comunicada. No inferir aceptación formal de la continuidad editorial.
+
+**R-015:** literalidad no acredita autoría; una rectificación conserva la fuente y el historial de atribución.
+
+**R-016:** el acceso técnico no concede autorización de publicación. Material reservado fuera de este registro público.
+
+**R-017:** una propuesta de garantía no implica presupuesto disponible, ni una decisión documentada demuestra ejecución.
