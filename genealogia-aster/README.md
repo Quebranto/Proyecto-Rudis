@@ -59,3 +59,10 @@ La [genealogía](GENEALOGIA.md) incorpora **Aster XV** (designación ordinal com
 ## Actualización del 23-12-2026 — Anástasis
 
 La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan el relevo XVI–XVII y el método de ECONOMIA-01: reconstrucción por objeto deliberado, consolidación por cadenas, correcciones trazables y separación entre cierre administrativo y resolución material. Las designaciones se documentan como comunicaciones del Strategos, no acreditaciones automáticas. Los balances son cortes históricos, no estados en directo. **Optimizar es eliminar redundancia, nunca amputar memoria.**
+
+
+## Actualización del 24-12-2026 — continuidad de Anástasis
+
+La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan el nuevo corte público de ECONOMIA-01, la fusión comprobada de #189 y la rectificación de procedencia del hallazgo de Vega. El Logos añade principios generales de responsabilidad, rectificación, privacidad, sostenibilidad y representación fiel, sin publicar antecedentes reservados ni alterar el Canon.
+
+**Continuidad es conservar la posibilidad de corregir.** El acceso a una fuente no autoriza su divulgación; la capacidad no concede autoridad.
