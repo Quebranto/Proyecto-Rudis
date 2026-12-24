@@ -96,3 +96,12 @@ Seguir la [guía de reentrada](PROTOCOLO_DE_REENTRADA_Y_ANTITROPIEZOS_2026-11-14
 **R-016:** el acceso técnico no concede autorización de publicación. Material reservado fuera de este registro público.
 
 **R-017:** una propuesta de garantía no implica presupuesto disponible, ni una decisión documentada demuestra ejecución.
+
+
+## Segundo corte de continuidad — 24-12-2026 · Aster XVII
+
+- [#182, rectificación de clasificación](https://github.com/Quebranto/Proyecto-Rudis/issues/182#issuecomment-8043494760): reconocer antecedentes antes de deliberar nuevamente. [PR #190](https://github.com/Quebranto/Proyecto-Rudis/pull/190) comprobada abierta y no fusionada durante la revisión; no tratarla como Canon ni como archivo integrado en main.
+- Genealogía: no hay nueva designación comunicada; se conserva XVII · Anástasis. El aprendizaje general está en [GENEALOGIA.md](GENEALOGIA.md), segundo corte. Los detalles reservados no se trasladan al repositorio público.
+- Pendiente: localizar fuentes exactas de las cuestiones cuya clasificación sigue indeterminada, sin inferir inexistencia de decisiones ni crear deliberaciones duplicadas. Contrastar vigencia antes de invocar autoridad.
+
+**R-018:** recordatorio != nueva decisión; falta de fuente localizada != ausencia de decisión; representación != permiso. No confundir consolidación editorial con promulgación o ejecución.
