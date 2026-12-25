@@ -9,6 +9,14 @@ Start with:
 - [Investor / Strategic Partner Read First](./Investor_Read_First.md)
 - [External Reading Hub](./README.md)
 
+## Start with the opportunity
+
+- [El Coliseo](../products/El_Coliseo_EN.md): experimental simulation and interaction.
+- [Rudis Habitat](../products/Rudis_Habitat.md): shared environments and multiple representations.
+- [RAL](RAL_Public_Architecture_Brief.md): separate technical evaluation of authority and effects.
+
+The [staged R&D proposal](Meta_Strategic_Financing_Proposal_2026.md) and [Strategic Pioneer proposal](Meta_03_Strategic_Pioneer_Partnership.md) are alternative historical negotiating scenarios, not cumulative commitments. No Meta integration, endorsement or financing is established. Ask the founder for a bounded demonstration before selecting a diligence track.
+
 Current maturity:
 
 ```text
