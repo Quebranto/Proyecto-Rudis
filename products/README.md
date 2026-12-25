@@ -1,56 +1,13 @@
-# Project Rudis — Product Surface
+# Rudis — Products / Productos
 
-This directory groups public product definitions derived from the Rudis architecture, Canon dependencies and research program.
+**Digital worlds and trusted infrastructure for human–AI collaboration.**
 
-If you are evaluating Rudis as an investor or strategic partner, begin with the [Investor Read First](../external/Investor_Read_First.md) rather than treating product documents as a complete diligence package.
+| Product | Opportunity |
+|---|---|
+| El Coliseo | Strategy, social simulation and emergent storytelling. [ES](El_Coliseo_ES.md) · [EN](El_Coliseo_EN.md) |
+| El Umbral / Rudis Habitat | Shared digital spaces for creation, learning and collaboration. [Product overview](Rudis_Habitat.md) |
+| StateOS / RAL | Verifiable execution, permissions and accountability for digital systems and AI agents. [Architecture](../external/RAL_Public_Architecture_Brief.md) |
 
-```text
-PRODUCT PACKAGING != CANON CHANGE
-PRODUCT PROPOSAL != PRODUCTION READINESS
-```
+Early-stage products and research. No commercial launch or validated revenue.
 
-Products may expose, combine or package capabilities already grounded in Rudis, but they do not create constitutional authority by being named, marketed or implemented.
-
-## Product architecture
-
-```text
-PROJECT RUDIS
-├── StateOS
-│   └── RAL / Authority Layer
-└── Rudis Habitat
-```
-
-- **StateOS** is the broader causal institutional-state and authority architecture.
-- **RAL / Rudis Authority Layer** is a specialized authority boundary for consequential execution within the wider StateOS thesis.
-- **Rudis Habitat** is the habitable, persistent institutional expression of StateOS across multiple legitimate representations.
-
-## Playable-world product direction / Mundos jugables
-
-- El Coliseo — [Español](El_Coliseo_ES.md) · [English](El_Coliseo_EN.md). Experimental social simulation and strategy; controlled prototype testing.
-- El Umbral — complementary shared habitat; independent access and persistence remain under validation.
-
-## Current product definitions
-
-### 1. [Rudis Habitat](./Rudis_Habitat.md)
-
-The habitable layer of StateOS: a persistent institutional world represented across multiple external Systems, clients and devices while preserving one causal institutional state.
-
-Core thesis:
-
-```text
-ONE CAUSAL INSTITUTIONAL STATE
--> MANY LEGITIMATE REPRESENTATIONS
-```
-
-Rudis Habitat expands the metaverse concept through institutions, authority, continuity, habitability, education, agentic participation, provenance, justice, economic reciprocity and provider-neutral interoperability.
-
-**Status:** `PRODUCT PROPOSAL / NOT CANON / PRE-D3`.
-
-## External evaluation path
-
-- [Public One-Pager](../external/Rudis_Meta_Public_OnePager.md)
-- [Investor & Strategic Partner Dossier — EN / ES](../external/Rudis_Investor_Introduction_ES_EN.md)
-- [Maturity & Limits Statement](../external/Maturity_and_Limits_Statement.md)
-- [External Reading Hub](../external/README.md)
-
-Future product entries should state their Canon dependencies, maturity, non-goals, evidence boundary and authority boundaries explicitly.
+[Investors — Español](../external/Investor_Read_First_ES.md) · [English](../external/Investor_Read_First.md) · [Home](../README.md)
