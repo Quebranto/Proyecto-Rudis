@@ -6,6 +6,17 @@ El Coliseo is an experimental social simulation and strategy game. El Umbral is 
 
 [Discover El Coliseo](../products/El_Coliseo_EN.md)
 
+## Choose the opportunity that interests you
+
+| Area | What to evaluate | Next step |
+|---|---|---|
+| El Coliseo | Entertainment, simulation and emergent narrative | [Discover the game](../products/El_Coliseo_EN.md) |
+| El Umbral / Habitat | Shared spaces, continuity and collaboration | [Habitat definition](../products/Rudis_Habitat.md) |
+| StateOS / RAL | Authority, verifiable execution and agent integration | [RAL architecture](RAL_Public_Architecture_Brief.md) |
+| Strategic Rudis | Learning, continuity and human-digital collaboration | [Full thesis](Investor_Strategic_Background_EN.md) |
+
+Existing strategic proposals: [Microsoft](Microsoft_Strategic_Investment_Proposal_2026.md) · [Meta](Meta_Read_First.md). These are Rudis proposals, not confirmed partnerships.
+
 ## The opportunity
 
 Explore whether emerging stories, natural-language interaction and human/digital participation can support an attractive, sustainable product. Potential business models to validate include game sales, additional content and hosting services. No validated revenue forecast exists.
