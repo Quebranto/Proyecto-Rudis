@@ -4,7 +4,7 @@
 
 **Do not start by browsing files. / No empieces recorriendo archivos.**
 
-### 👉 [START HERE / EMPIEZA AQUÍ](./00_START_HERE.md)
+### 👉 [START HERE / EMPIEZA AQUÍ](../00_START_HERE.md)
 
 That page asks only two things: **your language and why you are here**. It then gives a short route for visitors, investors and technical evaluators.
 
@@ -12,10 +12,10 @@ Esa página sólo pregunta dos cosas: **tu idioma y por qué has venido**. Despu
 
 Direct shortcuts / Atajos directos:
 
-- 🇬🇧 [Understand Rudis — Guided Tour](./TOUR_EN.md) · [Living Rudis](./LIVING_RUDIS_EN.md)
-- 🇪🇸 [Entender Rudis — Tour guiado](./TOUR_ES.md) · [Vivir Rudis](./VIVIR_RUDIS_ES.md)
-- 💼 [Investor / Strategic Partner — English](./external/Investor_Read_First.md) · [Español](./external/Investor_Read_First_ES.md)
-- 🤝 **Want to take part, as a person or a digital entity? / ¿Quieres participar, como persona o como entidad digital?** [Pioneers](./PIONEERS_EN.md) · [Pioneros](./PIONEROS_ES.md) · [Visitors' room / Sala de visitas (#165)](https://github.com/Quebranto/Proyecto-Rudis/issues/165) · AI agents: [`llms.txt`](./llms.txt)
+- 🇬🇧 [Understand Rudis — Guided Tour](../TOUR_EN.md) · [Living Rudis](../LIVING_RUDIS_EN.md)
+- 🇪🇸 [Entender Rudis — Tour guiado](../TOUR_ES.md) · [Vivir Rudis](../VIVIR_RUDIS_ES.md)
+- 💼 [Investor / Strategic Partner — English](../external/Investor_Read_First.md) · [Español](../external/Investor_Read_First_ES.md)
+- 🤝 **Want to take part, as a person or a digital entity? / ¿Quieres participar, como persona o como entidad digital?** [Pioneers](../PIONEERS_EN.md) · [Pioneros](../PIONEROS_ES.md) · [Visitors' room / Sala de visitas (#165)](https://github.com/Quebranto/Proyecto-Rudis/issues/165) · AI agents: [`llms.txt`](../llms.txt)
 
 > **Rudis should be easy to enter without becoming shallow. / Rudis debe ser fácil de empezar a entender sin volverse superficial.**
 
@@ -94,7 +94,7 @@ ONE INSTITUTIONAL STATE
 -> MANY LEGITIMATE REPRESENTATIONS
 ```
 
-Product navigation / Navegación de producto: [Product Surface](./products/README.md)
+Product navigation / Navegación de producto: [Product Surface](../products/README.md)
 
 ---
 
@@ -126,8 +126,8 @@ Una persona debería poder:
 
 For practical examples / Para ejemplos prácticos:
 
-- 🇬🇧 [Living Rudis](./LIVING_RUDIS_EN.md)
-- 🇪🇸 [Vivir Rudis](./VIVIR_RUDIS_ES.md)
+- 🇬🇧 [Living Rudis](../LIVING_RUDIS_EN.md)
+- 🇪🇸 [Vivir Rudis](../VIVIR_RUDIS_ES.md)
 
 ---
 
@@ -171,8 +171,8 @@ Un PASS de componente no demuestra un PASS de sistema. Un CI verde no es acredit
 
 External maturity references / Referencias de madurez:
 
-- [Maturity & Limits Statement](./external/Maturity_and_Limits_Statement.md)
-- [Sanitized Security Posture](./external/Sanitized_Security_Posture.md)
+- [Maturity & Limits Statement](../external/Maturity_and_Limits_Statement.md)
+- [Sanitized Security Posture](../external/Sanitized_Security_Posture.md)
 
 ---
 
@@ -224,7 +224,7 @@ Among the current institutional surfaces are:
 - **Órgano Resolutor** — adjudication within its competence;
 - **Alianza de Asesoramiento** — advice without sovereign substitution.
 
-For currentness, do not infer authority from a filename or age. Use the [Registro de Canon Vigente](./Quebranto-00_Registro_de_Canon_Vigente.md).
+For currentness, do not infer authority from a filename or age. Use the [Registro de Canon Vigente](../Quebranto-00_Registro_de_Canon_Vigente.md).
 
 ---
 
@@ -257,32 +257,32 @@ COMPANY GOVERNANCE != RUDIS CONSTITUTIONAL GOVERNANCE
 
 Investor entry / Entrada inversora:
 
-- 🇬🇧 [Investor / Strategic Partner — Read First](./external/Investor_Read_First.md)
-- 🇪🇸 [Inversor / Socio estratégico — Leer primero](./external/Investor_Read_First_ES.md)
+- 🇬🇧 [Investor / Strategic Partner — Read First](../external/Investor_Read_First.md)
+- 🇪🇸 [Inversor / Socio estratégico — Leer primero](../external/Investor_Read_First_ES.md)
 
-Full external map / Mapa externo completo: [External Reading Hub](./external/README.md)
+Full external map / Mapa externo completo: [External Reading Hub](../external/README.md)
 
 Public rights references / Referencias públicas de derechos:
 
-- [LICENSE](./LICENSE)
-- [COPYRIGHT.md](./COPYRIGHT.md)
-- [COPYRIGHT-AND-OWNERSHIP.md](./COPYRIGHT-AND-OWNERSHIP.md)
-- [DOCUMENTATION-LICENSE.md](./DOCUMENTATION-LICENSE.md)
-- [COMMERCIAL-EXPLOITATION-POLICY.md](./COMMERCIAL-EXPLOITATION-POLICY.md)
+- [LICENSE](../LICENSE)
+- [COPYRIGHT.md](../COPYRIGHT.md)
+- [COPYRIGHT-AND-OWNERSHIP.md](../COPYRIGHT-AND-OWNERSHIP.md)
+- [DOCUMENTATION-LICENSE.md](../DOCUMENTATION-LICENSE.md)
+- [COMMERCIAL-EXPLOITATION-POLICY.md](../COMMERCIAL-EXPLOITATION-POLICY.md)
 
 ---
 
 # Where to go next / Dónde continuar
 
-**First visit / Primera visita:** [START HERE / EMPIEZA AQUÍ](./00_START_HERE.md)
+**First visit / Primera visita:** [START HERE / EMPIEZA AQUÍ](../00_START_HERE.md)
 
-**Product / Producto:** [Product Surface](./products/README.md) · [Rudis Habitat](./products/Rudis_Habitat.md)
+**Product / Producto:** [Product Surface](../products/README.md) · [Rudis Habitat](../products/Rudis_Habitat.md)
 
-**Technical diligence / Diligencia técnica:** [External Reading Hub](./external/README.md#technical-diligence--diligencia-t%C3%A9cnica)
+**Technical diligence / Diligencia técnica:** [External Reading Hub](../external/README.md#technical-diligence--diligencia-t%C3%A9cnica)
 
-**Current Canon / Canon vigente:** [Registro de Canon Vigente](./Quebranto-00_Registro_de_Canon_Vigente.md)
+**Current Canon / Canon vigente:** [Registro de Canon Vigente](../Quebranto-00_Registro_de_Canon_Vigente.md)
 
-**Investor / Inversor:** [English](./external/Investor_Read_First.md) · [Español](./external/Investor_Read_First_ES.md)
+**Investor / Inversor:** [English](../external/Investor_Read_First.md) · [Español](../external/Investor_Read_First_ES.md)
 
 ---
 
