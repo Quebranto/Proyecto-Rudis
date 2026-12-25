@@ -9,8 +9,8 @@ Rudis combina entretenimiento, espacios digitales compartidos e infraestructura 
 | Producto | Mercado objetivo | Modelo comercial a validar |
 |---|---|---|
 | [El Coliseo](../products/El_Coliseo_ES.md) | Videojuegos de estrategia y simulación | Venta del juego y contenido adicional |
-| [El Umbral / Habitat](../products/Rudis_Habitat.md) | Creadores, comunidades y colaboración digital | Servicios, alojamiento y suscripciones |
-| [StateOS / RAL](RAL_Public_Architecture_Brief.md) | Empresas y sistemas de IA | Integración, soporte y licencias cuando procedan |
+| [El Umbral / Habitat](../products/Rudis_Habitat_ES.md) | Creadores, comunidades y colaboración digital | Servicios, alojamiento y suscripciones |
+| [Rudis Ecosystem](Rudis_Ecosystem_ES.md) | Empresas y sistemas de IA | Integración, soporte y licencias cuando procedan |
 
 ## Por qué ahora
 
