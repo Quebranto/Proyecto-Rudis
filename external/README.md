@@ -53,7 +53,7 @@ Use this route when you want to test claims rather than understand the narrative
 
 Usa esta ruta cuando quieras poner a prueba afirmaciones, no simplemente entender el relato.
 
-1. [RAL Public Architecture Brief](./RAL_Public_Architecture_Brief.md)
+1. RAL: [Español](./RAL_Public_Architecture_Brief.md) · [English](./RAL_Public_Architecture_Brief_EN.md)
 2. [Maturity & Limits Statement](./Maturity_and_Limits_Statement.md)
 3. [Sanitized Security Posture](./Sanitized_Security_Posture.md)
 4. [Disclosure Classification Matrix](./Disclosure_Classification_Matrix.md)
