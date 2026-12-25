@@ -1,6 +1,14 @@
 # Project Rudis / Rudis Authority Layer
 ## Strategic R&D and Financing Proposal for Meta
 
+## Commercial update — 25 December 2026
+
+The project now offers product-led entry points tailored to each reader. [Investor overview](Investor_Read_First.md) · [El Coliseo](../products/El_Coliseo_EN.md) · [Product map](../products/README.md).
+
+El Coliseo and El Umbral provide a controlled demonstration track for simulation, interaction and habitability. They do not establish enterprise integration, production security or market demand. StateOS, RAL and the Evolutionary Palace retain their distinct theses and validation criteria. The proposed next step is a demonstration and bounded evaluation with agreed deliverables and costs; historical economic terms in this document remain non-binding proposals, not agreements or secured funding. Expansion requires separate diligence and authorization. No recipient endorsement is implied.
+
+For Meta, the relevant exploration is shared worlds, multiple interfaces and governed agentic action. No Quest, Horizon or Meta AI integration is claimed. The staged R&D proposal below is a distinct negotiating scenario, not cumulative with the Strategic Pioneer proposal.
+
 **Prepared for:** Meta — Meta Superintelligence Labs / Meta AI / Reality Labs / Strategic Partnerships  
 **Prepared by:** José Ángel Moreno Cabezas — Founder / Strategos Fundacional, Project Rudis  
 **Status:** Non-binding strategic proposal for discussion and diligence  
