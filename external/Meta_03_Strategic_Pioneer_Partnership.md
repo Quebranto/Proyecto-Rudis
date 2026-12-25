@@ -1,5 +1,13 @@
 # Rudis × Meta — Strategic Pioneer Partnership
 
+## Commercial update — 25 December 2026
+
+The project now offers product-led entry points tailored to each reader. [Investor overview](Investor_Read_First.md) · [El Coliseo](../products/El_Coliseo_EN.md) · [Product map](../products/README.md).
+
+El Coliseo and El Umbral provide a controlled demonstration track for simulation, interaction and habitability. They do not establish enterprise integration, production security or market demand. StateOS, RAL and the Evolutionary Palace retain their distinct theses and validation criteria. The proposed next step is a demonstration and bounded evaluation with agreed deliverables and costs; historical economic terms in this document remain non-binding proposals, not agreements or secured funding. Expansion requires separate diligence and authorization. No recipient endorsement is implied.
+
+This Pioneer scenario and the separate staged R&D financing proposal are alternative negotiating tracks pending reconciliation; their headline amounts and economic rights must not be added together. No contribution or partnership is represented as agreed.
+
 **Purpose:** detailed strategic and financial follow-up after initial technical interest.
 
 **Public repository:** https://github.com/Quebranto/Proyecto-Rudis

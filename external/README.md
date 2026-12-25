@@ -32,22 +32,18 @@ Puedes detenerte ahí. Leer el Corpus es opcional salvo que quieras profundidad 
 
 # 💼 Investor / Strategic Partner — Inversor / Socio estratégico
 
-Do not start with financing terms. First establish whether the problem and architecture matter.
+Start with the three-minute overview, then choose the depth that fits your interest.
 
-No empieces por términos financieros. Primero determina si el problema y la arquitectura importan.
+Empieza por el resumen de tres minutos y profundiza sólo cuando te resulte útil.
 
-Recommended route:
+- [Español](./Investor_Read_First_ES.md) · [English](./Investor_Read_First.md)
+- El Coliseo: [Español](../products/El_Coliseo_ES.md) · [English](../products/El_Coliseo_EN.md)
+- [Investor & Strategic Partner Dossier — EN / ES](./Rudis_Investor_Introduction_ES_EN.md)
+- [Maturity & Limits Statement](./Maturity_and_Limits_Statement.md)
 
-1. 🇬🇧 [Understand Rudis — Guided Tour](../TOUR_EN.md) · 🇪🇸 [Entender Rudis — Tour guiado](../TOUR_ES.md)
-2. 🇬🇧 [Investor / Strategic Partner — Read First](./Investor_Read_First.md) · 🇪🇸 [Inversor / Socio estratégico — Leer primero](./Investor_Read_First_ES.md)
-3. 🇬🇧 [Living Rudis](../LIVING_RUDIS_EN.md) · 🇪🇸 [Vivir Rudis](../VIVIR_RUDIS_ES.md)
-4. [Investor & Strategic Partner Dossier — EN / ES](./Rudis_Investor_Introduction_ES_EN.md)
-5. [Maturity & Limits Statement](./Maturity_and_Limits_Statement.md)
-6. Continue into technical diligence only if there is real fit.
+A controlled demonstration and private conversation may precede deeper diligence. No public payment or binding offer.
 
-The purpose of the first route is to reach a decision such as **NO FIT / WATCH / DILIGENCE / FUND A TEST**, not to force every reader toward a transaction.
-
-El objetivo del primer recorrido es llegar a una decisión como **NO FIT / WATCH / DILIGENCE / FUND A TEST**, no empujar a todo lector hacia una operación.
+Una demostración controlada y conversación privada pueden preceder a la diligencia profunda. No hay pago público ni oferta vinculante.
 
 ---
 

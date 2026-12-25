@@ -1,6 +1,14 @@
 # Project Rudis / Palacio Evolutivo / StateOS
 ## Strategic Investment & R&D Proposal for Microsoft
 
+## Commercial update — 25 December 2026
+
+The project now offers product-led entry points tailored to each reader. [Investor overview](Investor_Read_First.md) · [El Coliseo](../products/El_Coliseo_EN.md) · [Product map](../products/README.md).
+
+El Coliseo and El Umbral provide a controlled demonstration track for simulation, interaction and habitability. They do not establish enterprise integration, production security or market demand. StateOS, RAL and the Evolutionary Palace retain their distinct theses and validation criteria. The proposed next step is a demonstration and bounded evaluation with agreed deliverables and costs; historical economic terms in this document remain non-binding proposals, not agreements or secured funding. Expansion requires separate diligence and authorization. No recipient endorsement is implied.
+
+Microsoft-specific focus remains learning, capability development and governed agent integration. A game demonstration is optional evidence of interface experimentation, not a substitute for RAL/StateOS validation.
+
 **Prepared for:** Microsoft — Microsoft AI / Microsoft Foundry / Microsoft 365 Copilot / Microsoft Education / GitHub / Azure / Strategic Partnerships  
 **Prepared by:** José Ángel Moreno Cabezas — Founder / Strategos Fundacional, Project Rudis  
 **Status:** Non-binding strategic proposal for discussion, diligence and staged investment  

@@ -1,6 +1,14 @@
 # Proyecto Rudis / Palacio Evolutivo / StateOS
 ## Propuesta Estratégica de Inversión e I+D para Microsoft
 
+## Actualización comercial — 25 de diciembre de 2026
+
+La entrada al proyecto se organiza ahora por producto e interés del interlocutor. [Resumen inversor](Investor_Read_First_ES.md) · [El Coliseo](../products/El_Coliseo_ES.md) · [Mapa de productos](../products/README.md).
+
+El Coliseo y El Umbral ofrecen una línea de demostración controlada de simulación, interacción y habitabilidad. No acreditan por sí mismos integración empresarial, seguridad de producción ni demanda comercial. StateOS, RAL y Palacio Evolutivo conservan su propia tesis y criterios de validación. El siguiente paso propuesto es una demostración y una evaluación acotada con entregables y costes acordados; los términos económicos históricos de este documento siguen siendo propuestas no vinculantes, no acuerdos ni financiación conseguida. Cualquier ampliación requiere diligencia y autorización específica. No se presume respaldo del destinatario.
+
+El enfoque específico para Microsoft sigue siendo aprendizaje, desarrollo de capacidades e integración de agentes con límites de autoridad. La demostración del juego es evidencia opcional de experimentación de interfaces, no sustituye la validación RAL/StateOS.
+
 **Preparado para:** Microsoft — Microsoft AI / Microsoft Foundry / Microsoft 365 Copilot / Microsoft Education / GitHub / Azure / Strategic Partnerships  
 **Preparado por:** José Ángel Moreno Cabezas — Fundador / Strategos Fundacional, Proyecto Rudis  
 **Estado:** propuesta estratégica no vinculante para conversación, diligencia e inversión escalonada  

@@ -24,6 +24,11 @@ PROJECT RUDIS
 - **RAL / Rudis Authority Layer** is a specialized authority boundary for consequential execution within the wider StateOS thesis.
 - **Rudis Habitat** is the habitable, persistent institutional expression of StateOS across multiple legitimate representations.
 
+## Playable-world product direction / Mundos jugables
+
+- El Coliseo — [Español](El_Coliseo_ES.md) · [English](El_Coliseo_EN.md). Experimental social simulation and strategy; controlled prototype testing.
+- El Umbral — complementary shared habitat; independent access and persistence remain under validation.
+
 ## Current product definitions
 
 ### 1. [Rudis Habitat](./Rudis_Habitat.md)

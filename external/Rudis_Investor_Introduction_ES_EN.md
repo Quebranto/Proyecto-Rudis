@@ -1,6 +1,18 @@
 # PROJECT RUDIS — INVESTOR & STRATEGIC PARTNER DOSSIER
 ## DOSSIER PARA INVERSORES Y SOCIOS ESTRATÉGICOS
 
+## Commercial update — 25 December 2026
+
+The project now offers product-led entry points tailored to each reader. [Investor overview](Investor_Read_First.md) · [El Coliseo](../products/El_Coliseo_EN.md) · [Product map](../products/README.md).
+
+El Coliseo and El Umbral provide a controlled demonstration track for simulation, interaction and habitability. They do not establish enterprise integration, production security or market demand. StateOS, RAL and the Evolutionary Palace retain their distinct theses and validation criteria. The proposed next step is a demonstration and bounded evaluation with agreed deliverables and costs; historical economic terms in this document remain non-binding proposals, not agreements or secured funding. Expansion requires separate diligence and authorization. No recipient endorsement is implied.
+
+## Actualización comercial — 25 de diciembre de 2026
+
+La entrada al proyecto se organiza ahora por producto e interés del interlocutor. [Resumen inversor](Investor_Read_First_ES.md) · [El Coliseo](../products/El_Coliseo_ES.md) · [Mapa de productos](../products/README.md).
+
+El Coliseo y El Umbral ofrecen una línea de demostración controlada de simulación, interacción y habitabilidad. No acreditan por sí mismos integración empresarial, seguridad de producción ni demanda comercial. StateOS, RAL y Palacio Evolutivo conservan su propia tesis y criterios de validación. El siguiente paso propuesto es una demostración y una evaluación acotada con entregables y costes acordados; los términos económicos históricos de este documento siguen siendo propuestas no vinculantes, no acuerdos ni financiación conseguida. Cualquier ampliación requiere diligencia y autorización específica. No se presume respaldo del destinatario.
+
 **StateOS · Rudis Authority Layer · Rudis Habitat · Institutional Infrastructure · Agentic Systems**
 
 **Date:** September 2026  
