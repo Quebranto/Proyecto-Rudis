@@ -6,6 +6,17 @@ El Coliseo es un videojuego experimental de simulación social y estrategia. El 
 
 [Descubrir El Coliseo](../products/El_Coliseo_ES.md)
 
+## Elige la oportunidad que te interesa
+
+| Área | Qué evaluar | Siguiente paso |
+|---|---|---|
+| El Coliseo | Entretenimiento, simulación y narrativa emergente | [Conocer el juego](../products/El_Coliseo_ES.md) |
+| El Umbral / Habitat | Espacios compartidos, continuidad y colaboración | [Definición de Habitat](../products/Rudis_Habitat.md) |
+| StateOS / RAL | Autoridad, ejecución verificable e integración de agentes | [Arquitectura RAL](RAL_Public_Architecture_Brief.md) |
+| Rudis estratégico | Aprendizaje, continuidad y colaboración humano-digital | [Tesis completa](Investor_Strategic_Background_ES.md) |
+
+Propuestas estratégicas existentes: [Microsoft](Microsoft_Strategic_Investment_Proposal_2026_ES.md) · [Meta](Meta_Read_First.md). Son propuestas de Rudis, no alianzas confirmadas.
+
 ## La oportunidad
 
 Explorar si una simulación con historias emergentes, interacción en lenguaje natural y acceso humano/digital puede convertirse en un producto atractivo y sostenible. Posibles vías comerciales a validar: venta del juego, contenido adicional y servicios de alojamiento. No existe previsión de ingresos validada.
