@@ -13,7 +13,7 @@ Start with:
 
 - [El Coliseo](../products/El_Coliseo_EN.md): experimental simulation and interaction.
 - [Rudis Habitat](../products/Rudis_Habitat.md): shared environments and multiple representations.
-- [RAL](RAL_Public_Architecture_Brief.md): separate technical evaluation of authority and effects.
+- [RAL](RAL_Public_Architecture_Brief_EN.md): separate technical evaluation of authority and effects.
 
 The [staged R&D proposal](Meta_Strategic_Financing_Proposal_2026.md) and [Strategic Pioneer proposal](Meta_03_Strategic_Pioneer_Partnership.md) are alternative historical negotiating scenarios, not cumulative commitments. No Meta integration, endorsement or financing is established. Ask the founder for a bounded demonstration before selecting a diligence track.
 
@@ -53,7 +53,7 @@ N REPRESENTATIONS != N SOVEREIGN STATES
 
 3. [Rudis Investor Introduction — ES / EN](./Rudis_Investor_Introduction_ES_EN.md)
 4. [Public One-Pager](./Rudis_Meta_Public_OnePager.md)
-5. [RAL Public Architecture Brief](./RAL_Public_Architecture_Brief.md)
+5. [RAL Public Architecture Brief](./RAL_Public_Architecture_Brief_EN.md)
 
 These are the best documents for understanding what Meta would actually be evaluating: StateOS, Rudis Habitat, authority/currentness/continuity boundaries, product hypotheses and maturity.
 
