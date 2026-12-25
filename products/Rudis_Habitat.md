@@ -2,15 +2,13 @@
 
 **Status:** PRODUCT PROPOSAL / NOT CANON / PRE-D3
 
-**Purpose:** define a provider-neutral Rudis product derived from the digestion of the metaverse concept and aligned with the existing StateOS architecture.
+**Purpose:** define a provider-neutral digital habitat for human and AI collaboration, grounded in StateOS.
 
 ---
 
 ## 0. Product thesis
 
 **Rudis Habitat** is the habitable layer of StateOS: a persistent institutional world capable of being represented across multiple external Systems without making any rendering platform, device, client, account provider or AI agent the source of sovereignty.
-
-It is not "the Rudis metaverse" in the narrow platform sense.
 
 It is a **persistent institutional habitat** that can use VR, MR, mobile, web, game engines, spatial devices and agentic interfaces as bodies or windows.
 
@@ -36,9 +34,9 @@ The product makes StateOS inhabitable.
 
 ---
 
-## 2. What Rudis digests from the metaverse concept
+## 2. Product capabilities
 
-Rudis adopts and transforms the useful capabilities commonly associated with metaverse platforms:
+The product direction includes:
 
 - persistent shared worlds;
 - embodied and spatial interaction;
@@ -57,7 +55,7 @@ Rudis adopts and transforms the useful capabilities commonly associated with met
 - events, culture and entertainment;
 - links between physical and digital contexts.
 
-Rudis does not merely copy these capabilities. It places them under institutional, causal and evidentiary structure.
+These capabilities are designed around continuity, collaboration and accountable operation.
 
 ---
 
@@ -90,7 +88,7 @@ Rudis Habitat rejects as foundational assumptions:
 
 ## 4. What Rudis adds
 
-Rudis expands the metaverse concept with:
+Rudis Habitat is differentiated by:
 
 ### 4.1 Institutional continuity
 
@@ -305,7 +303,6 @@ Rudis Habitat does not currently claim to be:
 - a universal identity provider;
 - an automatically recognized professional accreditation system;
 - a finalized monetary system;
-- a completed metaverse;
 - D3 authorized.
 
 Current maturity remains PRE-D3.
@@ -335,7 +332,7 @@ Names and packaging may evolve.
 
 ## 14. Product principle
 
-> **The metaverse built places we could enter. Rudis Habitat attempts to build institutional worlds that can continue, remember, govern legitimately, teach, trade, protect, evolve and survive the disappearance of any single window through which we enter them.**
+> **Rudis Habitat aims to build lasting digital worlds where people and AI can create, learn, collaborate and return across devices and providers.**
 
 And:
 
