@@ -10,7 +10,7 @@ Rudis brings together entertainment, shared digital spaces and technology infras
 |---|---|---|
 | [El Coliseo](../products/El_Coliseo_EN.md) | Strategy and simulation games | Game sales and additional content |
 | [El Umbral / Habitat](../products/Rudis_Habitat.md) | Creators, communities and digital collaboration | Services, hosting and subscriptions |
-| [StateOS / RAL](RAL_Public_Architecture_Brief.md) | Enterprises and AI systems | Integration, support and licensing where applicable |
+| [Rudis Ecosystem](Rudis_Ecosystem_EN.md) | Enterprises and AI systems | Integration, support and licensing where applicable |
 
 ## Why now
 
