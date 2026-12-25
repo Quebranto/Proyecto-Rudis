@@ -9,7 +9,7 @@
 ---
 
 # ONE STATE, MANY WINDOWS
-## A day in a Rudis ecosystem that has digested and expanded the Metaverse
+## A day in the future Rudis Habitat
 
 It is 08:12.
 
@@ -383,9 +383,9 @@ WHAT CAN BE REVIEWED
 
 Tomorrow Lucía may return through another device.
 
-## What Rudis has digested from the Metaverse
+## The Rudis Habitat proposition
 
-The traditional Metaverse asks:
+A basic question for digital experiences is:
 
 > How do we build digital worlds people can enter?
 
