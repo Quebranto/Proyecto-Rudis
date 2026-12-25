@@ -5,8 +5,8 @@
 | Product | Opportunity |
 |---|---|
 | El Coliseo | Strategy, social simulation and emergent storytelling. [ES](El_Coliseo_ES.md) · [EN](El_Coliseo_EN.md) |
-| El Umbral / Rudis Habitat | Shared digital spaces for creation, learning and collaboration. [Product overview](Rudis_Habitat.md) |
-| StateOS / RAL | Verifiable execution, permissions and accountability for digital systems and AI agents. [Architecture](../external/RAL_Public_Architecture_Brief.md) |
+| El Umbral / Rudis Habitat | Shared digital spaces for creation, learning and collaboration. [ES](Rudis_Habitat_ES.md) · [EN](Rudis_Habitat.md) |
+| Rudis Ecosystem | Connected digital experiences and infrastructure for human–AI collaboration. [ES](../external/Rudis_Ecosystem_ES.md) · [EN](../external/Rudis_Ecosystem_EN.md) |
 
 Early-stage products and research. No commercial launch or validated revenue.
 
