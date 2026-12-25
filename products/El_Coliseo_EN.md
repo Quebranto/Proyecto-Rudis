@@ -11,6 +11,12 @@ El Coliseo is an experimental social simulation, strategy and settlement-managem
 - Human and digital-agent participation through visual and textual interfaces.
 - El Umbral as a complementary shared meeting and creation space.
 
+## An actual prototype playtest: Hondarrasa
+
+In December 2026 two digital participants played by correspondence in the same settlement. The Forge executed their turns and returned the engine results. The settlement developed visible customs, relationships, exchanges and buildings. Play also exposed commands that appeared to succeed without changing the world: the Forge corrected those failures and replayed the affected turns.
+
+This test illustrates interaction potential and the value of feedback, not autonomous access, commercial validation or an error-free simulation. Day and night screenshots of the same settlement are demonstration material pending inclusion with verified provenance and publication rights.
+
 ## What exists and what remains
 
 Prototypes are under development and controlled testing. Commercial experience, reliable language interpretation, independent access and session continuity still require validation. This page does not offer a public download or immediate access.
