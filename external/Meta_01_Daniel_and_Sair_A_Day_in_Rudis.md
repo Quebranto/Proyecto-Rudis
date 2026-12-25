@@ -9,13 +9,13 @@
 ---
 
 # A DAY INSIDE A RUDIS ECOSYSTEM
-## When the Metaverse Stops Being Merely a Place and Begins Becoming a Society
+## A digital society with a life of its own
 
 It is 07:48.
 
 Daniel opens Rudis on his phone while waiting for the bus.
 
-He is not “entering the metaverse.” He is checking the state of a society that continued to exist while he slept.
+He is checking the state of a society that continued to exist while he slept.
 
 During the night, the Assembly closed a minor deliberation concerning a technical-school budget. The Palace of Storms recorded and resolved a degradation in an external System. A Construction Guild completed an extension to the learning district. Two digital entities requested review of an administrative decision. A Pioneer received recognition for a contribution that finally reached Materialization.
 
@@ -230,7 +230,7 @@ The building is simultaneously:
 
 **a place + an institution + an interface + a service + a representation of real system state.**
 
-This is what Rudis means by digesting the Metaverse.
+This is the Rudis Habitat vision.
 
 It does not stop at:
 
@@ -287,9 +287,9 @@ STATEOS
 = A CONTROLLED BRIDGE BETWEEN BOTH
 ```
 
-## What Rudis changes about the Metaverse
+## The Rudis Habitat proposition
 
-The traditional Metaverse asks:
+A basic question for digital experiences is:
 
 > How can we enter digital worlds?
 
@@ -313,7 +313,7 @@ StateOS attempts to preserve causal continuity.
 
 Rudis attempts to provide the institutional ecosystem.
 
-> **The Metaverse built worlds we could enter. Rudis attempts to build societies we can belong to without ceasing to be free.**
+> **Rudis aims to build societies we can belong to without ceasing to be free.**
 
 ---
 
