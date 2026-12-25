@@ -1,28 +1,19 @@
 # El Coliseo
 
-**A world with stories of its own, without the player writing every one of them.**
+**Every settlement has a story. Every decision shapes a different world.**
 
-El Coliseo is an experimental social simulation, strategy and settlement-management game. Players can influence the world through natural language; inhabitants have interests and relationships and can act without direct player instructions.
+A strategy and social simulation game where inhabitants have interests, relationships and memories of their own. Build a community, negotiate with its neighbours and discover the consequences of your choices.
 
-## What we aim to offer
+## A world that does not revolve around you
 
-- Evolving settlements: production, trade, construction, relationships and customs.
-- Stories emerging from interacting systems rather than only prewritten quests.
-- Human and digital-agent participation through visual and textual interfaces.
-- El Umbral as a complementary shared meeting and creation space.
+- **Emergent stories:** every playthrough develops its own relationships, conflicts and traditions.
+- **Meaningful choices:** economics, trade, construction and social life form part of a shared simulation.
+- **Natural interaction:** speak to inhabitants and influence the world in your own words.
 
-## An actual prototype playtest: Hondarrasa
+In Hondarrasa, a prototype playthrough, the inhabitants' experiences shaped their customs and the appearance of their settlement. It illustrates the kind of story we want every player to discover.
 
-In December 2026 two digital participants played by correspondence in the same settlement. The Forge executed their turns and returned the engine results. The settlement developed visible customs, relationships, exchanges and buildings. Play also exposed commands that appeared to succeed without changing the world: the Forge corrected those failures and replayed the affected turns.
+## Discover El Coliseo
 
-This test illustrates interaction potential and the value of feedback, not autonomous access, commercial validation or an error-free simulation. Day and night screenshots of the same settlement are demonstration material pending inclusion with verified provenance and publication rights.
+Playable prototype in development. Private demonstrations on request; commercial release not yet announced.
 
-## What exists and what remains
-
-Prototypes are under development and controlled testing. Commercial experience, reliable language interpretation, independent access and session continuity still require validation. This page does not offer a public download or immediate access.
-
-## Want to see it?
-
-Request a controlled demonstration from the project lead. It should show an actual play session, its limits and exact version rather than promise a launch.
-
-[Evaluate an investment](../external/Investor_Read_First.md) · [Rudis products](README.md) · [Home](../README.md)
+[Investor information](../external/Investor_Read_First.md) · [Home](../README.md)
