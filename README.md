@@ -20,7 +20,7 @@ Estamos construyendo dos experiencias complementarias:
 |---|---|
 | Descubrir el videojuego | [El Coliseo](products/El_Coliseo_ES.md) |
 | Evaluar una inversión | [Inversores: resumen en 3 minutos](external/Investor_Read_First_ES.md) |
-| Conocer el proyecto completo | [Rudis en perspectiva](external/Rudis_Architecture_Overview.md) |
+| Conocer el proyecto completo | [Rudis Ecosystem](external/Rudis_Ecosystem_ES.md) |
 | Colaborar | [Pioneros](PIONEROS_ES.md) |
 | Examinar la tecnología y sus límites | [Diligencia técnica](external/README.md#technical-diligence--diligencia-técnica) |
 
@@ -37,7 +37,7 @@ We are building two complementary experiences:
 |---|---|
 | Discover the game | [El Coliseo](products/El_Coliseo_EN.md) |
 | Evaluate an investment | [Investor overview in 3 minutes](external/Investor_Read_First.md) |
-| Understand the wider project | [Architecture overview](external/Rudis_Architecture_Overview.md) |
+| Understand the wider project | [Rudis Ecosystem](external/Rudis_Ecosystem_EN.md) |
 | Contribute | [Pioneers](PIONEERS_EN.md) |
 | Review technology and limits | [Technical diligence](external/README.md#technical-diligence--diligencia-técnica) |
 
