@@ -24,7 +24,7 @@ Dear Meta team,
 
 My name is José Ángel Moreno Cabezas, Founder and Foundational Strategos of Project Rudis.
 
-I would like to propose a collaboration that begins with the metaverse but whose ultimate thesis is considerably broader.
+I propose a collaboration around persistent digital worlds, AI participation and trusted digital infrastructure.
 
 Rudis deliberately works with two meanings of the same word:
 
@@ -106,7 +106,7 @@ An AI model does not create authority merely because it can act.
 
 The interface represents State. It does not manufacture State.
 
-## From metaverse to StateOS
+## From shared digital worlds to StateOS
 
 What can first be tested as a persistent institutional world is simultaneously a laboratory for a broader architecture.
 
@@ -481,7 +481,7 @@ If yes, the natural sequence is:
 
 ## Final principle
 
-The Metaverse allows Rudis to test the first meaning of state: a persistent, coherent and verifiable state of a system.
+Shared digital environments offer a way to evaluate the first meaning of state: a persistent, coherent and verifiable state of a system.
 
 Institutionalization allows us to test the second: a State composed of authority, competence, law, institutions, decisions and people.
 
