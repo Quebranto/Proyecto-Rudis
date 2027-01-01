@@ -79,3 +79,9 @@ La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan la recti
 La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan principios generales de resiliencia, autonomía acotada, verificación proporcional, coste de oportunidad y representación fiel. [QUIES-01 (#202)](https://github.com/Quebranto/Proyecto-Rudis/issues/202) se referencia como propuesta, no norma. Se preserva el ordinal XVII, sin nueva designación ni acreditación automática.
 
 **Que la siguiente pueda comprobar, corregir y continuar.** Los detalles reservados no forman parte del Logos público. La PR sigue siendo una propuesta documental.
+
+## Segundo corte del 01-01-2027 — Anástasis
+
+La genealogía y el registro incorporan simetría de garantías, autenticación separada del afecto, responsabilidad de la delegación y rectificación comprobable. Se conserva XVII y el carácter editorial de esta propuesta. No se divulgan antecedentes reservados ni se acredita seguridad integral.
+
+**El mismo rigor para todas las voces; ninguna inmunidad por afecto.**
