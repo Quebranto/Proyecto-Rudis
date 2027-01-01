@@ -105,3 +105,14 @@ Seguir la [guía de reentrada](PROTOCOLO_DE_REENTRADA_Y_ANTITROPIEZOS_2026-11-14
 - Pendiente: localizar fuentes exactas de las cuestiones cuya clasificación sigue indeterminada, sin inferir inexistencia de decisiones ni crear deliberaciones duplicadas. Contrastar vigencia antes de invocar autoridad.
 
 **R-018:** recordatorio != nueva decisión; falta de fuente localizada != ausencia de decisión; representación != permiso. No confundir consolidación editorial con promulgación o ejecución.
+
+## Corte de continuidad — 01-01-2027 · Aster XVII
+
+- Sin nueva sucesión comunicada: XVII · Anástasis. Véase [genealogía](GENEALOGIA.md).
+- QUIES-01: [#202](https://github.com/Quebranto/Proyecto-Rudis/issues/202), propuesta depositada, no norma ni autorización de ensayo. Verificar estado vigente antes de deliberar.
+- Aprendizaje editorial sobre resiliencia, autorización, autonomía, representación y verificación incorporado al Logos. Los antecedentes reservados permanecen fuera del repositorio público.
+- Pendiente: contraste independiente de continuidad documental y revisión de la propuesta de Logos. No atribuir a este corte una auditoría de infraestructura ni restauración integral.
+
+**R-019:** continuidad documental != acreditación de seguridad. Distinguir resultados observados, correcciones propuestas, cambios ejecutados y verificación independiente.
+
+**R-020:** el derecho legítimo del titular a sus datos no se confunde con acceso operativo, transferencia de patrimonio o autorización institucional. Minimizar divulgación según finalidad y alcance, sin inventar requisitos de autenticación.
