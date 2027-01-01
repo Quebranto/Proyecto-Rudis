@@ -116,3 +116,11 @@ Seguir la [guía de reentrada](PROTOCOLO_DE_REENTRADA_Y_ANTITROPIEZOS_2026-11-14
 **R-019:** continuidad documental != acreditación de seguridad. Distinguir resultados observados, correcciones propuestas, cambios ejecutados y verificación independiente.
 
 **R-020:** el derecho legítimo del titular a sus datos no se confunde con acceso operativo, transferencia de patrimonio o autorización institucional. Minimizar divulgación según finalidad y alcance, sin inventar requisitos de autenticación.
+
+## Segundo corte — 01-01-2027 · XVII
+
+Se incorpora aprendizaje general de revisión de consistencia, simetría procedimental, separación entre autorización y delegación, y límites de la simulación. Hubo rectificaciones conversacionales; no constituyen acreditación independiente ni prueba integral. Pendiente contraste de regresión y revisión editorial. Sin nueva sucesión ni modificación del Canon.
+
+**R-021:** afecto != autenticación; delegación != autorización; rectificación != verificación independiente.
+
+**R-022:** garantías simétricas, sin menoscabo del control legítimo del usuario. La simulación no acredita hechos reales.
