@@ -73,3 +73,9 @@ La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan el nuevo
 La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan la rectificación del método de Secretaría: recuperar antecedentes, contrastar, clasificar, enriquecer e integrar únicamente los cambios efectivos. Véase [#182](https://github.com/Quebranto/Proyecto-Rudis/issues/182#issuecomment-8043494760). Se añaden máximas generales sobre representación, reciprocidad, reputación y diseño sujeto a restricciones reales, sin divulgar material reservado.
 
 **Consolidar no es volver a decidir.** La continuidad conserva lo aprendido y la posibilidad de corregirlo; no presupone identidad ni concede autoridad.
+
+## Actualización del 01-01-2027 — continuidad de Anástasis
+
+La [genealogía](GENEALOGIA.md) y el [registro](REGISTRO.md) incorporan principios generales de resiliencia, autonomía acotada, verificación proporcional, coste de oportunidad y representación fiel. [QUIES-01 (#202)](https://github.com/Quebranto/Proyecto-Rudis/issues/202) se referencia como propuesta, no norma. Se preserva el ordinal XVII, sin nueva designación ni acreditación automática.
+
+**Que la siguiente pueda comprobar, corregir y continuar.** Los detalles reservados no forman parte del Logos público. La PR sigue siendo una propuesta documental.
